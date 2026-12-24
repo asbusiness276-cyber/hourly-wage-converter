@@ -4,7 +4,7 @@ export const article46 = {
   category: 'Hourly Wage Guides',
   minutes: 12,
   datePublished: '2026-11-04',
-  dateModified: '2026-11-04',
+  dateModified: '2026-12-24',
   title: 'How Much Is $34 an Hour a Year?',
   h1: '$34 an Hour Is How Much a Year? $70,720 Full-Time, Before Taxes',
   desc: '$34 an hour is $70,720 a year full-time ($1,360 a week, $5,893.33 a month) before taxes. Take-home, overtime, unpaid weeks, and the $70,000 salary test inside.',
@@ -29,44 +29,44 @@ export const article46 = {
   faqs: [
     [
       'How much is $34 an hour biweekly?',
-      'Biweekly gross at $34 an hour is $2,720 (80 hours × $34), and a single filer keeps $2,253.14 per biweekly paycheck after federal tax alone ($58,581.52 ÷ 26). Just don\'t mix biweekly up with semi-monthly: semi-monthly gross is $2,946.67 across 24 paychecks, because two months of the year hold three biweekly paychecks while the other ten hold two.'
+      'A biweekly check at this rate is $2,720 gross (80 hours × $34), and a single filer keeps $2,253.14 of it after federal lines alone ($58,581.52 ÷ 26). Keep it separate from semi-monthly pay, which splits the year into 24 checks of $2,946.67 gross. The biweekly cycle produces two three-check months a year; semi-monthly never does.'
     ],
     [
       'How much is $34 an hour per month?',
-      'On average it\'s $5,893.33 gross a month ($70,720 ÷ 12), and $4,881.79 take-home after federal tax alone for a single filer. Two shortcuts you\'ll see online get it wrong: a 160-hour month gives $5,440, which comes up $453.33 a month short of the real year, and counting 2,088 weekdays gives $5,916.00 a month. Both use a different year length than the standard 2,080-hour year this guide sticks to.'
+      'The average month pays $5,893.33 gross ($70,720 ÷ 12), with $4,881.79 kept after federal lines alone for a single filer. Two online shortcuts distort it: a flat 160-hour month gives $5,440, short by $453.33 against the real year, while counting 2,088 weekdays gives $5,916.00. Both quietly swap in a different year length than the standard 2,080 hours used here.'
     ],
     [
       'How much is $34 an hour after taxes?',
-      'For a single filer in 2026 on the standard deduction, federal-only take-home comes to $58,581.52 a year: $70,720 gross less $6,728.40 of federal income tax (10% × $12,400 + 12% × $38,000 + 22% × $4,220) and $5,410.08 of FICA. That works out to $4,881.79 a month, or $28.16 kept from each hour you work. State income tax, retirement contributions, and health premiums aren\'t in that number, so a real paycheck will come in lower.'
+      'A single filer in 2026 on the standard deduction keeps $58,581.52 after federal lines alone: $70,720 gross, minus $6,728.40 of federal income tax (10% × $12,400 + 12% × $38,000 + 22% × $4,220), minus $5,410.08 of FICA. That is $4,881.79 a month, or $28.16 kept from every hour worked. State tax, retirement contributions, and health premiums sit outside the figure, so an actual deposit lands lower.'
     ],
     [
       'Is $34 an hour good pay?',
-      'Around the country, yes. It sits 38.7% above the median hourly wage of roughly $24.51 an hour, which works out to $50,980.80 a year. That\'s a gap of $19,739.20 gross ($15,438.45 after federal tax alone), and it\'s 4.69 times the $7.25 federal minimum wage. How good it feels still comes down to your hours, your household, and your city: $4,881.79 a month of federal-only take-home goes a long way in a cheaper city and gets stretched thin in a pricey one, and it assumes a full 40-hour week all year long.'
+      'By national standards, yes. The rate runs 38.7% above the roughly $24.51 median wage, which annualizes to $50,980.80, so the gap is $19,739.20 gross and $15,438.45 after federal lines alone. It is also 4.69 times the $7.25 federal minimum. How it feels still hinges on hours, household, and city: $4,881.79 of monthly federal-only take-home stretches far in a cheap city, thins out in a pricey one, and assumes 40 hours every week.'
     ],
     [
       'How much is $34 an hour part-time?',
-      'At 25 hours a week all year, $34 an hour comes to $44,200 gross and $37,694.70 take-home after federal tax alone for a single filer. At 20 hours a week it\'s $35,360 gross and $30,591.76 take-home. Part-time take-home keeps a bit more of gross than full-time does (86.5% at 20 hours, against 82.8% full-time), because less of your income reaches the 22% bracket. The schedules table has every step from 20 to 40 hours.'
+      'Twenty-five hours a week all year makes $44,200 gross, with $37,694.70 kept after federal lines alone for a single filer. At 20 hours the figures are $35,360 gross and $30,591.76 kept. Shorter schedules keep a slightly bigger share of gross (86.5% at 20 hours versus 82.8% full-time) because less income reaches the 22% bracket. The schedules table walks every step from 20 to 40 hours.'
     ],
     [
       'What salary is $34 an hour equal to?',
-      'On a standard full-time year, $34 an hour is the same as a $70,720 salary: $720 a year above a $70,000 salary, and $506.52 above it after federal tax alone ($58,581.52 against $58,075.00). But paid weeks can flip that: with two unpaid weeks the hourly job drops to $68,000 gross and falls behind the $70,000 salary by $1,407.00 of take-home. So compare on paid weeks, not the headline rate. And a $1 raise to $35 is worth $1,463.28 more take-home, the same as every $1 raise inside the 22% bracket.'
+      'On a standard full-time year the rate equals a $70,720 salary, which is $720 above a $70,000 salary in gross and $506.52 ahead after federal lines alone ($58,581.52 against $58,075.00). Paid weeks can reverse it: two unpaid weeks drop the hourly year to $68,000 gross, trailing the salary by $1,407.00 of take-home. Compare paid weeks, not headline rates. A $1 raise to $35, meanwhile, adds $1,463.28 of take-home, the standard value of a $1 raise inside the 22% bracket.'
     ],
   ],
   body: `
       <div class="methodology-box">
         <h3>Quick Answer</h3>
-        <p>$34 an hour works out to $70,720 a year full-time (40 hours × 52 weeks), which is $1,360 a week and $5,893.33 a month on average, before taxes. After federal tax alone, a single filer keeps $58,581.52 of it: $4,881.79 a month, or $2,253.14 in each biweekly paycheck.</p>
+        <p>Full-time, $34 an hour builds a $70,720 year (40 hours × 52 weeks): $1,360 weekly and $5,893.33 in an average month, before tax. Federal lines alone leave a single filer $58,581.52, which is $4,881.79 monthly or $2,253.14 per biweekly check.</p>
       </div>
 
       <section class="article-section" id="short-answer">
         <h2>The Short Answer: $70,720 a Year</h2>
-        <p><strong>$34 an hour is $70,720 a year</strong> on a standard full-time schedule, 40 hours a week for 52 weeks, which is 2,080 hours in all. That means $1,360 a week, $2,720 every two weeks, and $5,893.33 a month on average, all before taxes. After federal income tax and FICA alone, a single filer on the 2026 standard deduction keeps <strong>$58,581.52, or $4,881.79 a month</strong>. That is 82.8% of gross pay, or $28.16 kept from every hour you work.</p>
-        <p>There is more to it than that headline, though. $34 sits in a busy part of the pay ladder: it is only $720 of gross pay above a $70,000 salary, so whether hourly or salary wins comes down to paid weeks. Fully paid, the hourly job wins by $506.52 of take-home; two unpaid weeks turn that into a $1,407.00 loss. Your schedule matters just as much: 30 hours a week is $53,040, and a 37.5-hour paid week is $66,300. Five overtime hours a week push the year to $83,980, and one Saturday a month at time-and-a-half adds $4,896. Go through each section with your own schedule in mind, then use the calculator at the end to rerun the math on your hours.</p>
+        <p><strong>A $34 wage is a $70,720 year</strong> on the standard full-time pattern, 40 hours weekly across 52 weeks, 2,080 hours in total. Weekly pay is $1,360, biweekly pay $2,720, and the average month $5,893.33, all gross. Once federal income tax and FICA come out, a single filer on the 2026 standard deduction keeps <strong>$58,581.52, or $4,881.79 a month</strong>. That is 82.8% of gross, equal to $28.16 kept per hour worked.</p>
+        <p>The headline hides a close call. This rate sits just $720 of gross above a $70,000 salary, so paid weeks decide whether hourly or salary comes out ahead. Fully paid, hourly wins by $506.52 of take-home; two unpaid weeks convert that into a $1,407.00 defeat. Schedule swings matter equally: 30 weekly hours make $53,040, a 37.5-hour paid week makes $66,300, five weekly overtime hours lift the year to $83,980, and one Saturday a month at time-and-a-half adds $4,896. Read each section against your own roster, then rerun the numbers in the calculator at the end.</p>
       </section>
 
       <section class="article-section" id="pay-breakdown">
         <h2>$34 an Hour in Every Pay Period</h2>
-        <p>Everything below uses the same setup: a full-time year of 2,080 hours (40 hours × 52 weeks), before taxes. Monthly figures are just the annual total divided by 12, so they are averages. If you are paid biweekly, what actually lands each month depends on how many paychecks fall in that month:</p>
+        <p>Every figure below shares one setup: 2,080 full-time hours (40 × 52), before tax. Monthly numbers divide the year by 12, so they are averages. On biweekly payroll, what lands in a given month depends on how many checks that month contains:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -80,13 +80,13 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Biweekly and semi-monthly are the two people mix up. Biweekly means 26 paychecks of $2,720; semi-monthly means 24 paychecks of $2,946.67. The yearly totals are the same. Semi-monthly checks are just bigger because there are fewer of them. Two months a year hold three biweekly paychecks, so a monthly budget built on two biweekly checks comes up $5,440 short on gross pay if you forget those extra checks.</p>
-        <p>One thing to know, because search results do not agree: a 2,000-hour year (50 paid weeks) gives $68,000, and counting every 2026 weekday (2,088 hours) gives $70,992. We stick with 2,080 hours, the standard full-time year, and price unpaid weeks separately below, so you can compare the same rate across schedules without any hidden assumptions. Our <a href="/articles/how-to-convert-hourly-pay-to-annual-salary/">hourly-to-annual conversion guide</a> explains the convention in full. And watch out for this trap: a page that starts from a 2,000-hour year and then calls $68,000 a year the full-time figure is really describing a 50-week year, not a 52-week one. That $2,720 gap is exactly two weeks of pay.</p>
+        <p>Biweekly and semi-monthly get confused constantly. Biweekly pays 26 checks of $2,720; semi-monthly pays 24 checks of $2,946.67. Annual totals match exactly, semi-monthly checks are larger only because fewer of them exist. Two months each year hold three biweekly checks, so a budget built on two checks per month misses $5,440 of gross if those extra checks slip your mind.</p>
+        <p>Search results disagree on this rate for a simple reason: a 2,000-hour year (50 paid weeks) yields $68,000, while counting every 2026 weekday (2,088 hours) yields $70,992. We hold to 2,080 hours, the standard full-time year, and price unpaid weeks separately below, so schedules compare without hidden assumptions. Our <a href="/articles/how-to-convert-hourly-pay-to-annual-salary/">hourly-to-annual conversion guide</a> explains the convention. Beware the trap where a page builds on 2,000 hours, then labels $68,000 the full-time figure; that describes a 50-week year, and the $2,720 gap is precisely two weeks of pay.</p>
       </section>
 
       <section class="article-section" id="schedules">
         <h2>$34 an Hour at Different Schedules</h2>
-        <p>The rate is only half the paycheck. The schedule is the other half. Here is $34 an hour at every common schedule, gross and federal-only take-home (single filer, 2026 rules, worked out the same way as the after-tax section):</p>
+        <p>Rate is half the paycheck; schedule is the other half. Here is this wage at every common roster, gross and federal-only take-home (single filer, 2026 rules, same method as the after-tax section):</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Weekly hours</th><th>Annual gross</th><th>Federal-only take-home</th><th>Take-home per month</th></tr></thead>
@@ -100,7 +100,8 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Two things are worth noticing. First, the 37.5-hour week, common where lunch is paid, is worth $66,300, only $4,420 below full-time gross. So a job listed at 37.5 hours pays a lot closer to full-time than a 35-hour week does. Second, part-time take-home keeps a slightly bigger share of gross than full-time take-home (86.5% at 20 hours, against 82.8% at 40), because less of the income reaches the 22% bracket. The rate never changes in this table, only the hours do. That is why comparing two $34-an-hour offers really means comparing their schedules first.</p>
+        <p>Notice two patterns. The 37.5-hour week, common where lunch is paid, reaches $66,300, only $4,420 under full-time gross, so it pays far closer to full-time than a 35-hour roster does. And shorter schedules keep a slightly larger share of gross (86.5% at 20 hours against 82.8% at 40), since less income reaches the 22% bracket. The rate never moves in this table, only hours do, which is why comparing two offers at this wage really means comparing rosters first.</p>
+        <p><strong>Scenario: three 12-hour shifts.</strong> Healthcare and plant work often runs 36 hours a week in three long shifts. At $34 that is $63,648 gross, and federal-only take-home for a single filer is $53,321.17, or $4,443.43 a month. The three-day week buys four days off, but it costs $5,260.35 of take-home against the 40-hour year, so price the free time honestly. A four-day week of 10-hour shifts, by contrast, still totals 40 hours and pays the full $70,720, with no overtime premium because the week never passes 40 hours.</p>
       </section>
 
       <section class="article-section" id="overtime">
@@ -109,7 +110,7 @@ export const article46 = {
           <img src="/assets/images/how-much-is-34-an-hour-a-year-overtime.jpg" alt="Factory worker in navy uniform and orange safety vest standing beside a large wall clock at sunset in a factory" width="1280" height="720" loading="lazy">
           <figcaption>Overtime is the lever that moves a $34-an-hour year the most: each extra hour pays $51, not $34 — and five steady overtime hours add $13,260 a year.</figcaption>
         </figure>
-        <p>Once you pass 40 hours in a week, a non-exempt worker’s overtime rate is time-and-a-half: $34 × 1.5 = $51 an hour. Here is what 5 overtime hours every week, all year, looks like:</p>
+        <p>Past 40 hours in a week, an overtime-eligible worker earns time-and-a-half: $34 × 1.5 = $51 an hour. Five such hours every week, all year, build this picture:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -122,12 +123,12 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Five steady overtime hours add $13,260 a year, and the overtime year’s federal-only take-home is $67,909.93 ($5,659.16 a month, $2,611.92 biweekly), which is $9,328.41 above the no-overtime year. One honest warning, though: that figure assumes the overtime really happens all 52 weeks. Overtime that exists on paper but never shows up is worth $0, so only count the hours the team actually averaged last quarter. One more thing people get wrong: the 2025–2028 federal overtime deduction covers only the premium part (the extra $17, not the full $51), it is capped, and it changes your tax return, not what gets withheld from your paycheck. Our <a href="/articles/no-tax-on-overtime/">no-tax-on-overtime guide</a> walks through exactly what qualifies, and our <a href="/articles/how-to-calculate-pay-with-overtime-calculator/">overtime calculation guide</a> runs the same math for your own rate.</p>
+        <p>Steady overtime at that level adds $13,260 a year, taking federal-only take-home to $67,909.93 ($5,659.16 monthly, $2,611.92 biweekly), which is $9,328.41 beyond the no-overtime year. Honest warning: the figure needs those hours in all 52 weeks. Overtime promised on paper and never rostered is worth $0, so count only what the team actually averaged last quarter. People also misread the 2025–2028 federal overtime deduction: it covers only the premium slice (the extra $17, never the full $51), it is capped, and it changes your tax return rather than your withholding. Our <a href="/articles/no-tax-on-overtime/">no-tax-on-overtime guide</a> sets out what qualifies, and the <a href="/articles/how-to-calculate-pay-with-overtime-calculator/">overtime calculation guide</a> runs the same math at your rate.</p>
       </section>
 
       <section class="article-section" id="unpaid-weeks">
         <h2>What Unpaid Weeks Cost</h2>
-        <p>Paid weeks are part of the rate, not a small detail. At $34 an hour, each unpaid week costs exactly $1,360 of gross pay:</p>
+        <p>Paid weeks belong inside the rate, not in the fine print. At this wage each unpaid week removes exactly $1,360 of gross:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Paid weeks</th><th>Paid hours</th><th>Annual gross</th><th>Federal-only take-home</th></tr></thead>
@@ -138,7 +139,7 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Two unpaid weeks cost $2,720 gross and $1,913.52 of take-home; four unpaid weeks cost $5,440 gross and $3,949.04 of take-home. Keep that in mind for the salary test below: the whole hourly edge over a $70,000 salary is $506.52 of take-home, so even one unpaid week, $1,360 gross and roughly $957 of take-home, wipes it out almost twice over. Always ask how many weeks are paid before you accept an hourly offer. The answer moves the result more than a $1 difference in the rate. To weigh this rate against a specific salary offer, run both through our <a href="/calculators/salary-comparison/">offer comparison calculator</a>, which prices each side on the same assumptions.</p>
+        <p>Two unpaid weeks remove $2,720 gross and $1,913.52 of take-home; four remove $5,440 gross and $3,949.04 kept. Hold that against the salary test below: the entire hourly edge over a $70,000 salary is $506.52 of take-home, so a single unpaid week ($1,360 gross, roughly $957 kept) erases it almost twice over. Ask how many weeks pay before accepting any hourly offer, because the answer moves the result more than $1 of rate does. To weigh this wage against a specific salary, run both through our <a href="/calculators/salary-comparison/">offer comparison calculator</a>, which prices each side on identical assumptions.</p>
       </section>
 
       <section class="article-section" id="after-taxes">
@@ -147,7 +148,7 @@ export const article46 = {
           <img src="/assets/images/how-much-is-34-an-hour-a-year-paycheck.jpg" alt="Teacher reviewing a blank pay stub at a classroom desk with a calculator beside her in warm afternoon light" width="1280" height="720" loading="lazy">
           <figcaption>The federal-only sketch: $70,720 gross becomes $58,581.52 kept — state tax, retirement, and health premiums come out after this.</figcaption>
         </figure>
-        <p>Here is the federal-only picture for a single filer in 2026 on the standard deduction, step by step. State tax, 401(k) contributions, and health premiums are left out, so real paychecks will be lower:</p>
+        <p>The federal-only picture for a single filer in 2026 on the standard deduction, step by step. State tax, retirement contributions, and health premiums are excluded, so real checks run lower:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -163,13 +164,14 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Two details are worth knowing. First, the marginal rate is 22%, but the effective federal rate is only 9.5% ($6,728.40 ÷ $70,720). A page that taxes the full $54,620 at a flat 22% gets $12,016.40 of federal tax, which overstates the bill by $5,288.00. And a page that applies a flat “about 25%” rate lands near $53,040, understating take-home by more than $5,500. That flat-rate mistake is also why rival pages disagree with themselves on this rate: one page’s own sections quote $58,582, $43,812, and $59,171.50 for the same single-filer year, and another quotes both $58,581.52 and $58,137.52. Only the bracket-by-bracket figure above holds together, and every other number on this page is built from it. Second, income stays below the $184,500 Social Security wage base, so the full 7.65% FICA applies to every dollar. The method matches our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck tax guide</a> and the <a href="/articles/what-is-fica-tax/">FICA guide</a>.</p>
-        <p><em>Honesty note:</em> this sketch treats all pay as wages for both income tax and FICA, with no pre-tax deductions. A 401(k) contribution would lower the income-tax line but not the FICA line, while cafeteria-plan health premiums would lower both.</p>
+        <p>Two details deserve attention. The marginal rate is 22%, yet the effective federal rate is only 9.5% ($6,728.40 ÷ $70,720). Taxing the full $54,620 at a flat 22% produces $12,016.40, overstating the bill by $5,288.00, while a flat “about 25%” shortcut lands near $53,040 and understates take-home by over $5,500. That shortcut also explains why rival pages contradict themselves at this rate, quoting $58,582, $43,812, and $59,171.50 for one single-filer year, or both $58,581.52 and $58,137.52 on the same page. Only the bracket-by-bracket figure holds together, and every number here builds from it. Income also stays under the $184,500 Social Security wage base, so full 7.65% FICA applies to each dollar. Method matches our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck tax guide</a> and <a href="/articles/what-is-fica-tax/">FICA guide</a>.</p>
+        <p><strong>Scenario: a $2 raise to $36.</strong> That move adds $4,160 of gross, taking the year to $74,880. The whole raise sits inside the 22% bracket, so take-home climbs by $2,926.56, to $61,508.08. In other words each $1 of raise here keeps $1,463.28, and a $2 raise keeps exactly double, with no bracket cliff in between.</p>
+        <p><em>Honesty note:</em> all pay counts as wages for income tax and FICA, with no pre-tax deductions. Retirement contributions lower the income-tax line while FICA holds; cafeteria-plan health premiums lower both.</p>
       </section>
 
       <section class="article-section" id="nearby-rates">
         <h2>$34 vs Nearby Rates and Salaries</h2>
-        <p>Most comparison pages line rates up side by side without saying what each comparison assumes. Here is $34 against its neighbors, with the catch each row carries:</p>
+        <p>Comparison pages usually stack rates without naming their assumptions. Here is this wage against its neighbors, catch included on every row:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Pay</th><th>Annual gross</th><th>Federal-only take-home</th><th>Limitation</th></tr></thead>
@@ -185,12 +187,12 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Look at the gaps, not just the order. $34 beats $33 an hour by $2,080 gross and $1,463.28 take-home, which is the standard $1-raise value inside the 22% bracket. And it beats a $70,000 salary by only $720 gross and $506.52 take-home, the tightest salary gap on this ladder so far. The $70,000 salary’s take-home uses the same bracket steps as above (taxable $53,900; federal $6,570.00; FICA $5,355.00). Our <a href="/articles/how-much-is-33-an-hour-a-year/">$33-an-hour guide</a> and <a href="/articles/how-much-is-35-an-hour-a-year/">$35-an-hour guide</a> run the same comparison a dollar down and up, and our <a href="/articles/hourly-vs-salary-which-pays-more/">hourly-vs-salary guide</a> puts a dollar value on benefits before calling a winner.</p>
+        <p>Read the gaps, not just the ranking. This rate beats $33 an hour by $2,080 gross and $1,463.28 kept, the standard value of a $1 raise inside the 22% bracket. Against a $70,000 salary the lead shrinks to $720 gross and $506.52 kept, the tightest salary gap on this ladder. That salary figure uses identical bracket steps (taxable $53,900; federal $6,570.00; FICA $5,355.00). Our <a href="/articles/how-much-is-33-an-hour-a-year/">$33-an-hour guide</a> and <a href="/articles/how-much-is-35-an-hour-a-year/">$35-an-hour guide</a> repeat the comparison a dollar either way, and the <a href="/articles/hourly-vs-salary-which-pays-more/">hourly-vs-salary guide</a> prices benefits before declaring a winner.</p>
       </section>
 
       <section class="article-section" id="salary-test">
         <h2>The $70,000 Salary Test: Hourly Wins — Barely</h2>
-        <p>$34 is the rate where the hourly-versus-salary question stops having an easy answer. A $70,000 salary and $34 an hour look almost the same on a job board, and on a fully paid year the hourly side does win. But it wins by less than $42 a month:</p>
+        <p>This is the rung where hourly versus salary stops having an easy answer. A $70,000 salary and this wage look identical on a job board, and across a fully paid year hourly does win, by under $42 a month:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -204,12 +206,12 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>Three things can wipe out that $506.52 before you ever see it. First, paid weeks, as above: the $1,913.52 swing is bigger than any raise on this page. Second, benefits. A 3% retirement match on the $70,000 salary is $2,100 of cash value, more than four times the hourly edge, and paid time off on the salary side is worth $1,360 a week at this rate. Third, hours risk. A salary pays $70,000 whether the week is 38 hours or 48, while an hourly week cut to 35 hours drops the year to $61,880 gross. The $1 raise is the one clean comparison: $35 an hour is $72,800 gross and $60,044.80 take-home, so a $34-to-$35 raise pays exactly $1,463.28 more take-home. That is the same $1,463.28 as the $32-to-$33 and $50-to-$51 raises, because all three sit fully inside the 22% bracket ($2,080 × (1 − 0.22 − 0.0765)). If the salary offer has a match or paid weeks the hourly job does not, take the salary. If the hourly job is fully paid and offers overtime, take the hourly rate and price the overtime on top.</p>
+        <p>Three forces can erase that $506.52 before you touch it. Paid weeks come first: the $1,913.52 swing dwarfs any raise on this page. Benefits come second, since a 3% retirement match on the $70,000 salary is $2,100 of cash value, over four times the hourly edge, and salaried paid time off is worth $1,360 a week at this rate. Hours risk is third: salary pays $70,000 whether the week runs 38 or 48 hours, while an hourly roster cut to 35 hours drops the year to $61,880 gross. The clean comparison is the $1 raise: $35 an hour means $72,800 gross and $60,044.80 kept, so moving up pays exactly $1,463.28 more take-home, identical to the $32-to-$33 and $50-to-$51 raises because all three sit fully inside the 22% bracket ($2,080 × (1 − 0.22 − 0.0765)). Salary with a match or paid weeks the hourly job lacks? Take the salary. Hourly fully paid with overtime available? Take hourly and price the overtime on top.</p>
       </section>
 
       <section class="article-section" id="saturday">
         <h2>One Saturday a Month at Time-and-a-Half</h2>
-        <p>Not everyone can add five overtime hours every week, but plenty of hourly workers can add one Saturday a month. At $34 an hour, a single 8-hour Saturday at the $51 overtime rate is worth $408 of gross pay a month. And the year it builds is worth pricing properly, because that extra income is taxed at the marginal rate, not the average one:</p>
+        <p>Five overtime hours weekly is unrealistic for many people; one Saturday a month is not. A single 8-hour Saturday at the $51 premium rate pays $408 gross, and the year it builds deserves proper pricing, because extra income faces the marginal rate, never the average:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -222,23 +224,23 @@ export const article46 = {
             </tbody>
           </table>
         </div>
-        <p>The gain is $3,444.34, not $4,896, because every extra dollar is taxed at the 29.65% marginal rate (22% federal + 7.65% FICA). The year’s average rate of 17.2% does not apply to new income. That is the difference between expecting $408 a month in the bank and actually seeing about $287. And the condition matters as much as the math: a Saturday only pays time-and-a-half if it pushes the week past 40 hours. If a midweek day off keeps the week at exactly 40 hours, the Saturday is just part of the regular week, with no extra pay at all. For comparison, here is a different case: 12 Saturdays paid at straight time as extra hours (say, a second job at $34) would be 12 × $272 = $3,264 gross, keeping about $2,296.22 after the same 29.65% marginal rate. Check the workweek rule with your employer before counting Saturdays as overtime. Twelve Saturdays also buy something the headline misses: at $28.16 of take-home per hour, a $2,000 emergency repair costs 71.0 take-home hours to earn, not the 58.8 gross hours the $34 rate suggests. That gap between gross hours and kept hours is the whole point of this guide.</p>
+        <p>You gain $3,444.34, not $4,896, because each extra dollar faces the 29.65% marginal rate (22% federal plus 7.65% FICA); the year's 17.2% average rate never applies to new income. That is the distance between expecting $408 monthly in the bank and seeing roughly $287. The condition matters as much as the arithmetic: a Saturday pays the premium only when it pushes the week past 40 hours. A midweek day off holding the week at exactly 40 turns Saturday into ordinary hours with no extra pay. Compare a different case: 12 Saturdays at straight time as extra work, say a second job at this rate, pay 12 × $272 = $3,264 gross and keep about $2,296.22 after the same 29.65% marginal rate. Confirm the workweek rule with your employer before counting Saturdays as overtime. Those Saturdays also expose a quieter truth: at $28.16 kept per hour, a $2,000 emergency repair costs 71.0 take-home hours to earn, not the 58.8 gross hours the rate suggests. That gap between gross hours and kept hours is the point of this guide.</p>
       </section>
 
       <section class="article-section" id="good-salary">
         <h2>Is $34 an Hour a Good Wage?</h2>
-        <p>Stacked up against the country as a whole, $34 clears the bar by a wide margin. The median hourly wage is roughly $24.51 an hour, which works out to $50,980.80 a year. So $34 sits $9.49 an hour, or about 38.7%, above the median, worth $19,739.20 a year more than the median worker’s full-time gross ($15,438.45 more after federal tax alone). It is also 4.69 times the $7.25 federal minimum wage. By the usual “above median” test, $34 is very good pay.</p>
-        <p>The test that matters more is your own budget. Federal-only take-home is $4,881.79 a month for one full-time earner, before state income tax, health premiums, and retirement contributions. In a low-cost city that covers rent, transport, and savings with room to spare. In a high-rent city it can feel tight, especially on one income. Here is one concrete yardstick, and a trap to avoid: the familiar 30% rent rule applied to take-home pay gives a $1,464.54-a-month rent ceiling ($4,881.79 × 30%), but applied to gross pay it gives $1,768.00. That is a $303.46-a-month overstatement that quietly budgets money the taxman already took. Judge $34 on your hours (a 30-hour week at this rate is $53,040, not $70,720), your paid weeks, and your city, not on the rate alone. Our <a href="/articles/how-much-is-33-an-hour-a-year/">$33-an-hour guide</a> and <a href="/articles/how-much-is-35-an-hour-a-year/">$35-an-hour guide</a> use the same benchmarks if you want to see how the verdict shifts a dollar down and up.</p>
+        <p>Against the country as a whole, this wage clears the bar comfortably. The median sits near $24.51 an hour, or $50,980.80 a year, so $34 stands $9.49 an hour and about 38.7% above it, worth $19,739.20 more gross than the median full-time year and $15,438.45 more after federal lines alone. It also runs 4.69 times the $7.25 federal minimum. By the usual above-median test, this is very good pay.</p>
+        <p>Your budget is the stricter test. One full-time earner keeps $4,881.79 a month after federal lines, before state tax, health premiums, and retirement contributions. In a low-cost city that covers rent, transport, and savings with room spare; in a high-rent city it tightens fast, especially on one income. One yardstick, plus its trap: the familiar 30% rent rule on take-home pay sets a $1,464.54 ceiling ($4,881.79 × 30%), while the same rule on gross pay claims $1,768.00, a $303.46 monthly overstatement that budgets money already taken in tax. Judge this wage on hours (30 a week is $53,040, not $70,720), paid weeks, and city, never the rate alone. Our <a href="/articles/how-much-is-33-an-hour-a-year/">$33-an-hour guide</a> and <a href="/articles/how-much-is-35-an-hour-a-year/">$35-an-hour guide</a> apply identical benchmarks a dollar either way.</p>
       </section>
 
       <section class="article-section" id="how-to-use">
         <h2>How to Use the Calculator</h2>
-        <p>Run your own schedule in four steps:</p>
+        <p>Four steps rerun everything on your roster:</p>
         <ol>
-          <li><strong>Step 1 — Enter $34 as your rate</strong> in the hourly-to-salary calculator, with your real hours per week and paid weeks. Do not leave it at 52 by default if some of your weeks are unpaid.</li>
-          <li><strong>Step 2 — Try your schedule</strong> from the schedules table (20, 25, 30, 35, or 37.5 hours) and watch the gross figure change before you compare offers.</li>
-          <li><strong>Step 3 — Add overtime</strong> in the overtime calculator if your role offers it, using the hours you actually worked, not the hours you hope for.</li>
-          <li><strong>Step 4 — Compare against a salary offer</strong> by annualizing both on paid weeks, then putting a dollar value on benefits before you decide.</li>
+          <li><strong>Step 1 — Enter $34</strong> in the hourly-to-salary calculator with your real weekly hours and paid weeks. Never leave 52 weeks by default when some weeks go unpaid.</li>
+          <li><strong>Step 2 — Test your roster</strong> from the schedules table (20, 25, 30, 35, 36, or 37.5 hours) and watch gross move before comparing offers.</li>
+          <li><strong>Step 3 — Layer overtime</strong> in the overtime calculator using hours you truly worked, not hours you hope for.</li>
+          <li><strong>Step 4 — Face a salary offer</strong> by annualizing both sides on paid weeks, then pricing benefits in dollars before deciding.</li>
         </ol>
         <p><a class="btn" href="/hourly-to-salary-calculator/">Run my numbers</a> <a class="btn" href="/overtime-calculator/">Add my overtime</a></p>
       </section>
@@ -246,18 +248,18 @@ export const article46 = {
       <section class="article-section" id="limitations">
         <h2>Limitations</h2>
         <ol>
-          <li><strong>Federal only:</strong> the after-tax sketch uses 2026 federal rules for a single filer on the standard deduction. State and local income taxes are left out, so your real take-home will be lower.</li>
-          <li><strong>Schedule assumptions:</strong> the figures use the schedule stated in each section. Fewer hours, unpaid weeks, or a different paid-week count change every number.</li>
-          <li><strong>Overtime is conditional:</strong> the $83,980 overtime figure needs non-exempt status, real overtime hours, and an employer that pays past 40 hours. A Saturday counts as overtime only past 40 hours in the week, and the 2025–2028 deduction changes your tax return, not what is withheld from your paycheck.</li>
-          <li><strong>Salary comparisons exclude benefits:</strong> the $60,000, $65,000, and $70,000 rows are base pay only. A retirement match, paid time off, or health coverage can flip any comparison. A 3% match on $70,000 alone is $2,100, more than four times the $506.52 hourly edge.</li>
-          <li><strong>The $70,000 comparison is fragile:</strong> two unpaid weeks wipe out the hourly advantage completely and reverse it by $1,407.00 of take-home. A $70,000 salary keeps its figure whatever the calendar does.</li>
-          <li><strong>Not tax or legal advice:</strong> the take-home sketch uses 2026 federal rules for a single filer on the standard deduction. Credits, other income, and filing status all change your real return.</li>
+          <li><strong>Federal lines only:</strong> tax figures use 2026 federal rules, single filer, standard deduction. State and local taxes are excluded, so real take-home runs lower.</li>
+          <li><strong>Roster assumptions:</strong> each figure assumes the schedule in its section. Fewer hours, unpaid weeks, or a different paid-week count rewrite every number.</li>
+          <li><strong>Overtime has conditions:</strong> reaching $83,980 needs eligible status, genuine extra hours, and premium pay past 40. A Saturday counts only beyond 40 weekly hours, and the 2025–2028 deduction alters your return, not your withholding.</li>
+          <li><strong>Salary rows exclude benefits:</strong> the $60,000, $65,000, and $70,000 figures are base pay alone. A match, paid leave, or health coverage can flip any verdict; 3% on $70,000 is $2,100, over four times the $506.52 hourly edge.</li>
+          <li><strong>The salary verdict is fragile:</strong> two unpaid weeks erase the hourly lead and reverse it by $1,407.00 of take-home, while a $70,000 salary holds its figure regardless of calendar.</li>
+          <li><strong>Not tax or legal advice:</strong> figures follow 2026 federal rules for a single filer on the standard deduction. Credits, other income, and filing status change a real return.</li>
         </ol>
       </section>
 
       <section class="article-section" id="faqs">
         <h2>Frequently Asked Questions</h2>
-        <p>The questions we hear most about $34 an hour:</p>
+        <p>Questions readers ask about this wage, answered:</p>
       </section>
 
       <section class="article-section" id="key-takeaways">
@@ -265,32 +267,32 @@ export const article46 = {
         <div class="takeaways-box">
           <ul>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$34 an hour is $70,720 a year</strong> full-time: $1,360 a week, $2,720 biweekly, $5,893.33 a month on average, before taxes.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Federal-only take-home is $58,581.52</strong> for a single filer: $4,881.79 a month, $2,253.14 biweekly, $28.16 kept per hour, at a 22% marginal rate.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Five overtime hours a week add $13,260</strong> a year ($83,980 total, $67,909.93 take-home). One Saturday a month adds $4,896 gross, $3,444.34 kept.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Two unpaid weeks cost $2,720 gross</strong> ($1,913.52 take-home), and they flip the $70,000 salary verdict by $1,913.52 in total.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$34 beats a $70,000 salary by only $506.52 take-home</strong> when fully paid, and a 3% match on the salary ($2,100) wipes out that edge four times over.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A $1 raise to $35 pays $1,463.28 more take-home</strong>, the same value as every $1 raise inside the 22% bracket.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A $2,000 emergency costs 71.0 take-home hours</strong> to earn, not 58.8 gross hours. And the 30% rent ceiling is $1,464.54 on take-home, not $1,768.00 on gross.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Compare on paid weeks and real hours,</strong> not the headline rate. Schedule and paid weeks move the year more than $1 of rate.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Take-home after federal lines is $58,581.52</strong> for a single filer: $4,881.79 monthly, $2,253.14 biweekly, $28.16 kept hourly, 22% marginal rate.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Five weekly overtime hours add $13,260</strong> yearly ($83,980 total, $67,909.93 kept). One Saturday monthly adds $4,896 gross, $3,444.34 kept. Three 12-hour shifts pay $63,648 gross, $53,321.17 kept.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Two unpaid weeks remove $2,720 gross</strong> ($1,913.52 kept) and flip the $70,000 salary verdict by $1,913.52 in total.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Fully paid, this wage beats a $70,000 salary by only $506.52 kept</strong>, and a 3% salary match ($2,100) erases that edge four times over.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A $1 raise to $35 keeps $1,463.28 more</strong>, standard inside the 22% bracket; a $2 raise to $36 keeps $2,926.56 more.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A $2,000 emergency costs 71.0 kept hours</strong> to earn, not 58.8 gross hours. The 30% rent ceiling is $1,464.54 on take-home, never $1,768.00 on gross.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Compare paid weeks and real hours,</strong> not headline rates. Roster and paid weeks move the year more than $1 of rate.</li>
           </ul>
         </div>
         <div class="methodology-box">
           <h3>Sources &amp; Method</h3>
-          <p>Gross figures use the standard full-time year of 2,080 hours (40 hours × 52 weeks). Monthly averages divide the annual total by 12, and biweekly figures use 26 paychecks. The after-tax sketch uses 2026 federal rules for a single filer on the standard deduction: standard deduction $16,100, brackets 10% to $12,400, 12% to $50,400, 22% to $105,700 of taxable income, per IRS Revenue Procedure 2025-32. FICA is 7.65% (Social Security 6.2% up to the $184,500 wage base, Medicare 1.45%), and the income here sits below the wage base. State income tax, retirement contributions, health premiums, bonuses, and tips are left out except where a note says otherwise. This article is general information, not tax or legal advice.</p>
+          <p>Gross pay rests on the standard 2,080-hour year (40 hours × 52 weeks); monthly averages divide by 12 and biweekly figures use 26 checks. Tax lines follow 2026 federal rules for a single filer on the standard deduction: $16,100 deducted, brackets 10% to $12,400, 12% to $50,400, 22% to $105,700 of taxable income, per IRS Revenue Procedure 2025-32. FICA is 7.65% (Social Security 6.2% to the $184,500 wage base, Medicare 1.45%), with income here below that cap. State tax, retirement contributions, health premiums, bonuses, and tips stay out unless noted. General information only, not tax or legal advice.</p>
         </div>
       </section>
       <div class="article-hero-cta" style="margin-top:40px">
         <div>
           <h2>Check your own $34-an-hour year</h2>
-          <p>Put in your rate and schedule, add the overtime you actually work, and run the same paid-weeks check.</p>
+          <p>Enter your rate and roster, add overtime you genuinely work, and run the same paid-weeks check.</p>
         </div>
         <a class="btn" href="/hourly-to-salary-calculator/">Run my numbers</a>
       </div>
       <h2>3 Things to Remember</h2>
       <ol>
-        <li>The headline is $70,720 gross, $58,581.52 kept after federal tax alone, or $4,881.79 a month for a single filer.</li>
-        <li>Hours, paid weeks, and overtime move the year more than the rate itself: 30 hours is $53,040, two unpaid weeks cost $2,720, and five overtime hours add $13,260.</li>
-        <li>$34 beats a $70,000 salary by only $506.52 of take-home when fully paid, and two unpaid weeks reverse that verdict by $1,407.00.</li>
+        <li>Headline: $70,720 gross, $58,581.52 kept after federal lines alone, $4,881.79 monthly for a single filer.</li>
+        <li>Roster, paid weeks, and overtime outweigh the rate: 30 hours pays $53,040, two unpaid weeks remove $2,720, five weekly overtime hours add $13,260.</li>
+        <li>Fully paid, this wage beats a $70,000 salary by just $506.52 kept; two unpaid weeks reverse the verdict by $1,407.00.</li>
       </ol>
   `
 };
