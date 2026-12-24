@@ -2,25 +2,25 @@ export const article41 = {
   slug: 'how-much-is-29-an-hour-a-year',
   breadcrumb: '$29 an Hour a Year',
   category: 'Hourly Wage Guides',
-  minutes: 11,
+  minutes: 12,
   datePublished: '2026-11-03',
-  dateModified: '2026-11-03',
+  dateModified: '2026-12-24',
   title: 'How Much Is $29 an Hour a Year?',
   h1: '$29 an Hour Is How Much a Year? $60,320 Full-Time, Before Taxes',
   desc: '$29 an hour is $60,320 a year full-time ($1,160 a week, $5,026.67 a month) before taxes. Schedules, overtime, seasonal OT, and exact federal take-home inside.',
   image: '/assets/images/how-much-is-29-an-hour-a-year.jpg',
   imageAlt: 'Baker in a navy apron with orange trim pulling a tray of croissants from a bakery oven beside shelves of bread',
   toc: [
-    ['short-answer', 'The Short Answer: $60,320 a Year'],
+    ['short-answer', 'The Short Answer: Just Past $60,000'],
     ['pay-breakdown', '$29 an Hour in Every Pay Period'],
-    ['schedules', '$29 an Hour at Different Schedules'],
-    ['overtime', 'What Overtime Adds'],
-    ['unpaid-weeks', 'What Unpaid Weeks Cost'],
+    ['schedules', 'When the Week Is Not 40 Hours'],
+    ['overtime', 'Overtime, Early Shifts, and Differentials'],
+    ['unpaid-weeks', 'The Paid-Weeks Catch'],
     ['after-taxes', '$29 an Hour After Taxes (Federal Only)'],
     ['nearby-rates', '$29 vs Nearby Rates'],
     ['seasonal-overtime', 'What Half a Year of Overtime Adds'],
     ['salary-offer', '$29 an Hour vs a $60,000 Salary Offer'],
-    ['good-salary', 'Is $29 an Hour a Good Wage?'],
+    ['good-salary', 'Is $29 an Hour Good Pay?'],
     ['how-to-use', 'How to Use the Calculator'],
     ['limitations', 'Limitations'],
     ['faqs', 'Frequently Asked Questions'],
@@ -29,44 +29,45 @@ export const article41 = {
   faqs: [
     [
       'How much is $29 an hour a year?',
-      'Full-time, you earn $60,320 a year before taxes: $29 × 40 hours a week × 52 weeks. That comes to $5,026.67 a month on average, $2,320 per biweekly paycheck, and $1,160 a week. Part-time hours, overtime, or unpaid weeks change the total, and the schedules section above covers each case.'
+      'On a full-time schedule it works out to $60,320 a year before taxes. The math is $29 times 40 hours a week times 52 weeks. Spread across the year, that is $1,160 a week, $2,320 every two weeks, and $5,026.67 a month on average. Work fewer hours, pick up overtime, or take unpaid time off, and the yearly total moves. The schedule and overtime sections above price each of those cases.'
     ],
     [
       'How much is $29 an hour after taxes?',
-      'For a single filer in 2026, the federal-only figure is $50,647.12 a year: $60,320 gross minus $5,058.40 of federal income tax and $4,614.48 of FICA. State income tax, 401(k) contributions, and health premiums would cut the paycheck further, and this figure leaves all of them out. Your marginal bracket is still 12%, not 22%: taxable income of $44,220 sits $6,180 below the $50,400 threshold where the 22% bracket starts.'
+      'A single filer in 2026 keeps $50,647.12 after federal tax alone. That is the $60,320 gross, minus $5,058.40 in federal income tax and $4,614.48 in FICA. State tax, retirement contributions, and health premiums are not in that number, so a real paycheck will be smaller. One point worth knowing: you are still in the 12% bracket. Taxable income of $44,220 sits $6,180 short of the $50,400 line where the 22% bracket begins.'
     ],
     [
       'How much is $29 an hour biweekly?',
-      'Gross, $2,320 per biweekly paycheck (80 hours). After federal tax alone, the biweekly take-home averages $1,947.97. Biweekly and semi-monthly are easy to mix up. A semi-monthly check is $2,513.33 gross, larger only because there are 24 checks a year instead of 26, so the annual total is still the same $60,320.'
+      'Before taxes, each biweekly check is $2,320 for 80 hours of work. After federal tax alone, it averages $1,947.97. Do not confuse biweekly with semi-monthly pay. A semi-monthly check comes to $2,513.33 gross, and it looks bigger only because you get 24 of them a year instead of 26. Either way, the year still adds up to $60,320.'
     ],
     [
       'How much is $29 an hour a month?',
-      'On average, $5,026.67 a month gross. That is the annual $60,320 divided by 12. After federal tax alone, the monthly take-home averages $4,220.59. But no single month is average: a four-week month pays $4,640 gross, and a three-paycheck biweekly month pays $6,960 gross. Budget from the average, not from any one month.'
+      'The average month pays $5,026.67 before taxes, which is simply $60,320 divided by 12. After federal tax alone, the average month leaves $4,220.59. Real months rarely match the average, though. A four-week month pays $4,640 gross, while a month with three biweekly paydays pays $6,960. Plan your budget around the average and treat the three-paycheck months as a cushion, not as normal income.'
     ],
     [
       'Is $29 an hour a good wage?',
-      'Yes, against the national picture. Recent Bureau of Labor Statistics data puts the national median hourly wage at $24.51, so $29 an hour sits $4.49 above the typical American worker. That is $9,339.20 a year above the median full-time year, and exactly 4.0 times the $7.25 federal minimum wage. Whether it feels good mostly depends on your rent, your state tax, and the benefits that come with the job.'
+      'Measured against the country as a whole, yes. Bureau of Labor Statistics data puts the national median hourly wage at $24.51, so $29 an hour pays $4.49 more than the typical worker earns. Over a full-time year that gap is worth $9,339.20, and the rate itself is exactly 4.0 times the $7.25 federal minimum wage. How far it stretches still comes down to your rent, your state tax, and what benefits come with the job.'
     ],
     [
       'What is time and a half for $29 an hour?',
-      'Time and a half is $43.50 an hour ($29 × 1.5). With 5 overtime hours every week, all year, the annual gross rises from $60,320 to $71,630, an extra $11,310. The overtime section above walks through the weekly steps, and the seasonal-overtime section shows what half a year of the same overtime is worth instead.'
+      'Overtime hours pay $43.50 each, which is $29 times 1.5. Five of those hours every week for a full year would lift gross pay from $60,320 to $71,630, a gain of $11,310. The overtime section above shows the weekly steps, and the seasonal-overtime section prices the same five hours when they only run for half the year.'
     ],
   ],
   body: `
       <div class="methodology-box">
         <h3>Quick Answer</h3>
-        <p>$29 an hour is $60,320 a year full-time before taxes, which means $1,160 a week and $5,026.67 a month.</p>
+        <p>At $29 an hour, a full-time year pays $60,320 before taxes. That breaks down to $1,160 a week and $5,026.67 a month on average.</p>
       </div>
 
       <section class="article-section" id="short-answer">
-        <h2>The Short Answer: $60,320 a Year</h2>
-        <p>Put in a standard full-time week, 40 hours a week for 52 weeks, and $29 an hour pays <strong>$60,320 a year before taxes</strong>. It is one multiplication: hourly rate × hours per week × weeks per year. Here that is $29 × 40 × 52 = $60,320, or 2,080 paid hours in the year. The rest of this guide takes that number through real life: fewer hours, overtime hours, unpaid weeks, what federal taxes leave behind, what half a year of overtime adds, and the one comparison that flips the headline, $29 an hour against a $60,000 salary offer, where paid weeks decide the winner.</p>
-        <p>Two other figures show up online, so let us clear them up first. Some sites count 2,000 hours (50 paid weeks) and quote $58,000. That assumes two unpaid weeks, and the unpaid-weeks section below prices that case exactly. Others count every weekday in the year (2,088 hours) and quote $60,552. That treats public holidays as paid workdays, which most jobs do not. Neither is the standard full-time year. Employers, payroll systems, and this guide use 2,080 hours, and we measure every variation here against it so the numbers match our other wage guides.</p>
+        <h2>The Short Answer: Just Past $60,000</h2>
+        <p>Twenty-nine dollars an hour is where hourly pay crosses a line that salary offers love to use: $60,000 a year. Work 40 hours a week for all 52 weeks and you land at <strong>$60,320 a year before taxes</strong>, a little past that round number. The calculation is plain. Multiply the rate by the hours in a week, then by the weeks in a year: $29 × 40 × 52 = $60,320. That is 2,080 paid hours, the standard full-time year.</p>
+        <p>That $320 edge over a $60,000 salary is real, but it is thin, and this guide is mostly about what protects it or wipes it out. Paid weeks matter. So do shift differentials, the extra dollars some employers add for early-morning, evening, or weekend hours, which show up a lot in jobs like the bakery work pictured above. We will also price overtime, unpaid time off, and the federal tax bite, then put the hourly offer head to head with a $60,000 salary so you can see which one actually wins.</p>
+        <p>Before that, two numbers you may have seen elsewhere need sorting out. Some sites quote $58,000 for this rate. They are counting 2,000 hours, which quietly assumes two unpaid weeks. That is a real case, and we price it below, but it is not the full-time answer. Other sites quote $60,552 by counting 2,088 hours, as if every weekday including public holidays were a paid workday. Most jobs do not pay that way. Employers and payroll systems build on 2,080 hours, so that is the yardstick used throughout this guide and across our other wage guides.</p>
       </section>
 
       <section class="article-section" id="pay-breakdown">
         <h2>$29 an Hour in Every Pay Period</h2>
-        <p>Same rate, six ways to look at it. All the figures below are gross pay, before any tax or deduction:</p>
+        <p>Here is the same rate sliced every way a paycheck might slice it. Every figure is gross pay, before taxes or deductions:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Period</th><th>Hours</th><th>Gross Pay</th></tr></thead>
@@ -81,13 +82,13 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p class="caption">Figure 1: $29 an hour across pay periods. The semi-monthly check is larger only because there are fewer of them; the year is the same.</p>
-        <p>The monthly line is the one that trips people up. $5,026.67 is an <em>average</em>: a four-week month pays $4,640, and a three-paycheck biweekly month pays $6,960 gross. If your budget is built on a three-paycheck month, the next month will hurt. Our <a href="/articles/biweekly-vs-semi-monthly-pay-difference/">biweekly vs semi-monthly guide</a> explains the check-size difference.</p>
+        <p class="caption">Figure 1: $29 an hour by pay period. Semi-monthly checks look bigger only because there are 24 of them instead of 26.</p>
+        <p>The monthly row deserves a warning. Nobody actually receives $5,026.67 every month on a biweekly schedule. A month with two paydays covering four weeks pays $4,640 gross. Twice a year, a month catches three paydays and pays $6,960. If rent and bills are set against the fat months, the lean ones will squeeze. Budget on the average, and let the three-paycheck months build a buffer. If the biweekly and semi-monthly rows blur together for you, our <a href="/articles/biweekly-vs-semi-monthly-pay-difference/">biweekly vs semi-monthly guide</a> walks through why the check sizes differ.</p>
       </section>
 
       <section class="article-section" id="schedules">
-        <h2>$29 an Hour at Different Schedules</h2>
-        <p>Not every job is 40 hours. The same rate at different weekly hours makes for very different years:</p>
+        <h2>When the Week Is Not 40 Hours</h2>
+        <p>Plenty of $29-an-hour jobs are not 40 hours a week. Early shifts, part-time bakery or warehouse schedules, and 37.5-hour office weeks all change the year. Here is what the rate pays at common weekly hours:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Hours per week</th><th>Weekly</th><th>Monthly (average)</th><th>Annual</th></tr></thead>
@@ -100,12 +101,14 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>Two schedule details are easy to miss. First, a 37.5-hour paid week, common where a daily unpaid lunch is not paid time, pays $56,550 a year. That is $3,770 less than the full 40-hour figure, even though the job still takes up your whole week. Second, part-time roles often come without the benefits a full-time role carries, so compare the whole deal, not just the hourly number. Our <a href="/articles/how-many-hours-is-full-time/">full-time hours guide</a> explains where the 40-hour line comes from, and the seasonal-overtime and salary-offer sections below price the two comparisons readers ask about most: overtime that only runs for part of the year, and an hourly offer against a salary.</p>
+        <p>Watch the 37.5-hour week in particular. It is common where a daily half-hour lunch is unpaid, and at $29 an hour it pays $56,550 a year. Your days feel just as long, but the year comes in $3,770 below the 40-hour figure. Part-time schedules carry a second catch: they often come with thinner benefits, or none at all, so the hourly rate is only part of the comparison. Our <a href="/articles/how-many-hours-is-full-time/">full-time hours guide</a> explains where the 40-hour line comes from.</p>
+        <h3>Four 10-Hour Days vs Five 8-Hour Days</h3>
+        <p>Shift work often runs on four 10-hour days instead of five 8-hour days. Both schedules total 40 hours, so with perfect attendance they pay the same $60,320. The difference shows up when a day goes unpaid, say one sick day a month with no paid leave to cover it. On five 8s, each missed day costs 8 × $29 = $232. Twelve of those days cost $2,784 over the year, leaving gross pay of $57,536. On four 10s, each missed day costs 10 × $29 = $290. Twelve missed days cost $3,480, leaving $56,840. Same number of absences, but the longer shifts concentrate the loss: the 4×10 worker ends the year $696 behind on gross pay, about $559.24 behind after federal tax at the 12% marginal rate plus FICA. The trade runs the other way too, of course. Four 10s give you a third day off every week. Just know that on that schedule, each unpaid day is a $290 day, not a $232 one, so paid sick leave is worth more.</p>
       </section>
 
       <section class="article-section" id="overtime">
-        <h2>What Overtime Adds</h2>
-        <p>This is where an hourly rate can outrun a salary. At time-and-a-half, each overtime hour pays $43.50 instead of $29. With 5 overtime hours every week, all year, here is how it adds up:</p>
+        <h2>Overtime, Early Shifts, and Differentials</h2>
+        <p>Hourly pay has two levers a salary usually lacks. The first is overtime. Past 40 hours in a week, non-exempt workers earn time-and-a-half, which at this rate means $43.50 an hour. Five overtime hours a week, kept up all year, add up like this:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -118,12 +121,14 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>Five steady overtime hours add $11,310 a year, nearly a fifth of the base salary. That is the reason an hourly offer with reliable overtime can beat a higher-looking salary that pays nothing past 40 hours. Our <a href="/articles/how-to-calculate-pay-with-overtime-calculator/">overtime calculation guide</a> runs through the same math with the overtime calculator.</p>
+        <p>That steady overtime adds $11,310 a year, close to a fifth of base pay on top. It is the main reason an hourly job with dependable overtime can out-earn a salary that looks higher on paper but pays nothing beyond 40 hours. Our <a href="/articles/how-to-calculate-pay-with-overtime-calculator/">overtime calculation guide</a> runs the same steps with the calculator.</p>
+        <h3>What a Shift Differential Adds</h3>
+        <p>The second lever is the shift differential, a per-hour premium for hours most people do not want: the 3 a.m. bakery start, the overnight warehouse shift, the weekend rotation. Say your employer adds $2 an hour for premium-window hours, and half of your 40 weekly hours fall in that window. Those 20 hours pay $31 instead of $29, which is an extra $40 a week and $80 on each biweekly check. Across 52 weeks, the premium hours total 1,040, so the differential adds 1,040 × $2 = $2,080 of gross pay. Your year rises from $60,320 to $62,400, and your blended rate works out to exactly $30 an hour. After federal tax at your 12% marginal rate plus 7.65% FICA, you keep 80.35% of the extra, or $1,671.28, for a federal-only take-home of $52,318.40. If every hour carried the $2 premium instead of half, the gain would double to $4,160. When you compare two hourly offers, ask which hours earn the premium and how many of your scheduled hours actually fall inside the window. A differential that only covers a sliver of your shift is worth far less than the headline suggests.</p>
       </section>
 
       <section class="article-section" id="unpaid-weeks">
-        <h2>What Unpaid Weeks Cost</h2>
-        <p>Do not treat paid weeks as a footnote. They are part of the offer. At $29 an hour, each unpaid week costs exactly $1,160 of gross pay:</p>
+        <h2>The Paid-Weeks Catch</h2>
+        <p>Here is where that thin edge over $60,000 can vanish. An hourly rate only pays for hours worked, unless the employer pays for holidays and time off. At $29 an hour, one unpaid week takes $1,160 off the year:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Paid weeks</th><th>Paid hours</th><th>Annual gross</th></tr></thead>
@@ -134,16 +139,16 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>Check the middle row. Two unpaid weeks put you on exactly $58,000, the same figure some sites quote as the full-time answer. It is not the full-time answer. It is the two-unpaid-weeks answer. Before you accept any hourly offer, ask how many weeks are paid, because two unpaid weeks quietly knock $2,320 off the headline number.</p>
+        <p>Look at the middle row again. Two unpaid weeks land you on exactly $58,000, the figure some websites present as the full-time answer for this rate. It is not wrong arithmetic; it is just answering a different question, one where two weeks go unpaid. A single unpaid week already drops you to $59,160, below the $60,000 line. So before you weigh any hourly offer, pin down how many weeks are paid, whether holidays are covered, and how much paid time off you actually get. Those answers move the year by thousands, far more than a few cents on the hourly rate.</p>
       </section>
 
       <section class="article-section" id="after-taxes">
         <h2>$29 an Hour After Taxes (Federal Only)</h2>
         <figure>
           <img src="/assets/images/how-much-is-29-an-hour-a-year-paycheck.jpg" alt="Bakery worker on a break studying a pay stub next to a calculator and a coffee cup" width="1280" height="720" loading="lazy">
-          <figcaption>Gross pay is the headline; the pay stub shows what actually reaches your account after federal tax and FICA.</figcaption>
+          <figcaption>The offer letter shows gross pay. The pay stub shows what survives federal tax and FICA.</figcaption>
         </figure>
-        <p>Gross pay is not what lands in your account. Below is the federal-only picture for a single filer in 2026 taking the standard deduction. State tax, 401(k), and health premiums are left out, so your real paycheck will be lower:</p>
+        <p>Gross pay is the headline; take-home is what pays the rent. The table below works out the federal-only picture for a single filer in 2026 who takes the standard deduction. State income tax, 401(k) contributions, and health premiums are left out, so an actual paycheck will come in lower:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -157,13 +162,13 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>That comes to $4,220.59 a month on average, or $1,947.97 per biweekly paycheck, before state tax. It is about $24.35 of take-home for every hour you work. Keep two rates separate in your head. Your <em>marginal</em> bracket is 12%, the rate on your last dollars. Your <em>effective</em> federal rate is only 8.4% ($5,058.40 ÷ $60,320), because the first $12,400 of taxable income is taxed at 10%. After federal taxes alone, you keep 84.0% of gross. A word of warning about the search results: at least one ranking page contradicts itself on this very rate. Its headline says $50,647 a year, while its own detail section says roughly $43,812 and quotes a $1,686 biweekly check against the correct $1,947.97. Another page applies a flat 12% to the whole gross and mixes in a made-up 4% state rate, landing at $46,054. Trust the bracket steps above, not a page that disagrees with itself. The FICA piece uses the same 7.65% explained in our <a href="/articles/what-is-fica-tax/">FICA guide</a>, and the same annual-liability method drives our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck tax guide</a>. That also explains why some online calculators show a slightly different number: they annualize a single paycheck's withholding instead of working out the year's liability. Our <a href="/articles/how-to-read-your-pay-stub/">pay stub guide</a> shows where each of these lines lands on a real stub.</p>
-        <p><em>Honesty note:</em> this estimate treats all $60,320 as wages for both income tax and FICA, with no pre-tax deductions. A 401(k) contribution would lower the income-tax lines but not the FICA lines, while cafeteria-plan health premiums would lower both.</p>
+        <p>That leaves $4,220.59 a month on average, or $1,947.97 per biweekly check, before any state tax. Per hour worked, it is about $24.35 in your pocket. Two tax rates are worth keeping straight. Your marginal bracket is 12%, the rate applied to your last dollars of taxable income. Your effective federal rate is just 8.4% ($5,058.40 ÷ $60,320), because the standard deduction shields the first $16,100 and the next $12,400 is taxed at only 10%. All told, federal taxes take about 16.0% and you keep 84.0% of gross. Be careful with some of the pages ranking for this search. One of them headlines roughly $50,647 a year, then contradicts itself further down with a figure near $43,812 and a $1,686 biweekly check, well under the correct $1,947.97. Another applies a flat 12% to the entire gross and tacks on an invented 4% state rate, landing at $46,054. When a page disagrees with itself, trust the bracket-by-bracket steps instead. The FICA line uses the 7.65% rate explained in our <a href="/articles/what-is-fica-tax/">FICA guide</a>, and the annual-liability approach matches our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck tax guide</a>. That approach is also why some online calculators differ slightly: they stretch one paycheck's withholding across the year rather than working out the year's actual liability. Our <a href="/articles/how-to-read-your-pay-stub/">pay stub guide</a> shows where each of these lines appears on a real stub.</p>
+        <p><em>One honest caveat:</em> this estimate treats the full $60,320 as wages for both income tax and FICA, with nothing taken out pre-tax. A 401(k) contribution would shrink the income-tax lines but leave FICA untouched, while health premiums paid through a cafeteria plan would reduce both.</p>
       </section>
 
       <section class="article-section" id="nearby-rates">
         <h2>$29 vs Nearby Rates</h2>
-        <p>Small hourly gaps turn into big yearly gaps. A $1 raise is $2,080 a year. Here is $29 next to its neighbors and next to three salaries readers often compare it with:</p>
+        <p>At full-time hours, every $1 on the hourly rate is worth $2,080 over a year. That is why small gaps between offers matter more than they look. Here is $29 set against the rates around it, plus three salary levels people often compare it with:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Pay level</th><th>Hourly equivalent</th><th>Annual gross</th><th>Difference from $29/hr</th></tr></thead>
@@ -190,16 +195,16 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>Here is the comparison that surprises people. $29 an hour full-time beats a $60,000 salary by $320 gross, and by $257.12 of federal-only take-home ($50,647.12 against $50,390.00), but only if all 52 weeks are paid. The next section shows how two unpaid weeks flip that result. Compare offers on annual gross first, then on take-home, then on benefits and paid weeks. Our <a href="/articles/how-much-is-15-an-hour-a-year/">$15 guide</a>, <a href="/articles/how-much-is-16-an-hour-a-year/">$16 guide</a>, <a href="/articles/how-much-is-17-an-hour-a-year/">$17 guide</a>, <a href="/articles/how-much-is-18-an-hour-a-year/">$18 guide</a>, <a href="/articles/how-much-is-19-an-hour-a-year/">$19 guide</a>, <a href="/articles/how-much-is-20-an-hour-a-year/">$20 guide</a>, <a href="/articles/how-much-is-21-an-hour-a-year/">$21 guide</a>, <a href="/articles/how-much-is-22-an-hour-a-year/">$22 guide</a>, <a href="/articles/how-much-is-23-an-hour-a-year/">$23 guide</a>, <a href="/articles/how-much-is-24-an-hour-a-year/">$24 guide</a>, <a href="/articles/how-much-is-25-an-hour-a-year/">$25 guide</a>, <a href="/articles/how-much-is-26-an-hour-a-year/">$26 guide</a>, <a href="/articles/how-much-is-27-an-hour-a-year/">$27 guide</a>, <a href="/articles/how-much-is-28-an-hour-a-year/">$28 guide</a>, and <a href="/articles/how-much-is-30-an-hour-annually/">$30 guide</a> use the same method, so the sixteen are directly comparable.</p>
+        <p>Notice where the salary rows fall. A $60,000 salary works out to $28.85 an hour, so $29 an hour with all 52 weeks paid beats it by $320 of gross pay and by $257.12 of federal-only take-home ($50,647.12 against $50,390.00). But that lead depends entirely on paid weeks, and the salary-offer section below shows how quickly it flips. When you compare offers, start with annual gross, then check take-home, then weigh benefits and paid time off. Our <a href="/articles/how-much-is-15-an-hour-a-year/">$15 guide</a>, <a href="/articles/how-much-is-16-an-hour-a-year/">$16 guide</a>, <a href="/articles/how-much-is-17-an-hour-a-year/">$17 guide</a>, <a href="/articles/how-much-is-18-an-hour-a-year/">$18 guide</a>, <a href="/articles/how-much-is-19-an-hour-a-year/">$19 guide</a>, <a href="/articles/how-much-is-20-an-hour-a-year/">$20 guide</a>, <a href="/articles/how-much-is-21-an-hour-a-year/">$21 guide</a>, <a href="/articles/how-much-is-22-an-hour-a-year/">$22 guide</a>, <a href="/articles/how-much-is-23-an-hour-a-year/">$23 guide</a>, <a href="/articles/how-much-is-24-an-hour-a-year/">$24 guide</a>, <a href="/articles/how-much-is-25-an-hour-a-year/">$25 guide</a>, <a href="/articles/how-much-is-26-an-hour-a-year/">$26 guide</a>, <a href="/articles/how-much-is-27-an-hour-a-year/">$27 guide</a>, <a href="/articles/how-much-is-28-an-hour-a-year/">$28 guide</a>, and <a href="/articles/how-much-is-30-an-hour-annually/">$30 guide</a> all use the same method, so you can compare the sixteen rates directly.</p>
       </section>
 
       <section class="article-section" id="seasonal-overtime">
         <h2>What Half a Year of Overtime Adds</h2>
         <figure>
           <img src="/assets/images/how-much-is-29-an-hour-a-year-overtime.jpg" alt="Bakery team preparing trays of dough and pastries early in the morning during a busy season" width="1280" height="720" loading="lazy">
-          <figcaption>Busy-season overtime is concentrated work: the extra hours land in a few months, not spread across the year.</figcaption>
+          <figcaption>Seasonal overtime bunches the extra hours into the busiest months instead of spreading them across the year.</figcaption>
         </figure>
-        <p>Five overtime hours every week, all year, is a lot to ask. In many jobs, overtime only runs during a busy season. Here is the same 5 hours a week, but for 26 weeks instead of 52, priced end to end. The take-home step is honest about the bracket. The extra dollars are taxed at your 12% marginal rate plus 7.65% FICA, so you keep 80.35% of them, and the 22% bracket still does not touch you. Even with the seasonal overtime, taxable income is $49,875, still $525 below the $50,400 threshold:</p>
+        <p>Five overtime hours every single week is a hard pace to hold. In plenty of workplaces, overtime only shows up during a busy stretch: holiday baking, a harvest, a shipping rush. So here is the same five hours a week, but for 26 weeks instead of 52. The tax step matters here. Those extra dollars are taxed at your 12% marginal rate plus 7.65% FICA, so you keep 80.35% of them. And the 22% bracket still does not reach you: even with the seasonal overtime, taxable income is $49,875, which is $525 below the $50,400 threshold.</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -210,12 +215,12 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>Half a year of overtime is worth more than half the full-year figure in one way that matters for planning. It arrives as roughly $348.75 of extra take-home per busy-season month, bunched up when you are working hardest. That is exactly when the extra money is easiest to save, because the busy season leaves little time to spend it. The catch is the same as ever: those hours only pay time-and-a-half if they push you past 40 hours in that week and you are non-exempt. If your busy season instead means longer shifts inside a 40-hour week, the same 130 hours pay the regular $29 rate, $3,770 gross for the season instead of $5,655.</p>
+        <p>Spread across the 26 busy weeks, that is about $174.76 of extra take-home a week, arriving exactly when you have the least free time to spend it. For a lot of people that makes seasonal overtime easier to save than a raise of the same size. Two conditions decide whether you actually see the $43.50 rate, though. The hours have to push you past 40 in that week, and you have to be non-exempt. If the busy season just means longer shifts inside a 40-hour week, the same 130 extra hours pay the regular $29 rate, which is $3,770 gross for the season instead of $5,655.</p>
       </section>
 
       <section class="article-section" id="salary-offer">
         <h2>$29 an Hour vs a $60,000 Salary Offer</h2>
-        <p>This is the offer comparison readers actually face: an hourly job at $29 against a salaried job at $60,000. On headline numbers the hourly job wins, but only just. Paid weeks decide whether it keeps winning:</p>
+        <p>This is the comparison that comes up in real job hunts: an hourly offer at $29 in one hand, a $60,000 salary in the other. On the headline numbers, hourly wins by a nose. Whether it stays ahead depends on paid weeks:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Case</th><th>Annual gross</th><th>Federal-only take-home</th><th>vs $60,000 salary take-home</th></tr></thead>
@@ -226,23 +231,23 @@ export const article41 = {
             </tbody>
           </table>
         </div>
-        <p>The swing is $1,864.12 of take-home between the two hourly cases, bigger than the $257.12 headline advantage. That is why the paid-weeks question comes before the rate question when you compare offers. A $60,000 salary almost always means paid holidays and paid time off built in, while an hourly offer may not. Ask the hourly employer, in writing, how many weeks are paid, whether holidays are paid, and whether overtime is actually available. Then compare the whole package, health premiums, retirement match, and schedule control, because a salary that looks $320 behind on gross pay can easily be ahead once benefits and paid weeks are counted. Our <a href="/articles/60000-a-year-after-taxes/">$60,000 after-tax guide</a> works through the salary side in full.</p>
+        <p>The gap between the two hourly rows is $1,864.12 of take-home, which dwarfs the $257.12 headline advantage. That is why paid weeks are the first question to ask, ahead of the rate itself. A salary almost always bundles paid holidays and paid time off. An hourly offer may or may not. Get the answers in writing: how many weeks are paid, are holidays covered, is overtime genuinely on the table, and do early or weekend hours carry a differential? Then compare the full package, including health premiums, any retirement match, and how much control you have over your schedule. A salary that trails by $320 on gross pay can easily pull ahead once benefits and paid weeks enter the picture. Our <a href="/articles/60000-a-year-after-taxes/">$60,000 after-tax guide</a> works through the salary side in detail.</p>
       </section>
 
       <section class="article-section" id="good-salary">
-        <h2>Is $29 an Hour a Good Wage?</h2>
-        <p>By the national yardstick, yes. Recent Bureau of Labor Statistics data puts the national median hourly wage at $24.51, so $29 an hour sits $4.49 above the typical American worker. That is $9,339.20 a year above the median full-time year, and exactly 4.0 times the $7.25 federal minimum wage. It also clears the $60,000 line by $320 on a fully paid year, which is where many job postings start treating a role as mid-level rather than entry-level.</p>
-        <p>Whether it feels good depends on the same two things as every other rate: rent and benefits. In a low-cost city, $4,220.59 of monthly federal-only take-home covers a modest life with room to save. In a high-rent city, the same paycheck can feel tight once state tax and health premiums come out. Judge the offer on the whole package, paid weeks, health premiums, retirement match, schedule control, and any overtime on offer, not on the hourly number alone.</p>
+        <h2>Is $29 an Hour Good Pay?</h2>
+        <p>Against the national picture, yes. Recent Bureau of Labor Statistics data puts the median hourly wage at $24.51, so $29 an hour pays $4.49 more than the typical American worker earns. Over a full-time year, that is $9,339.20 above the median, and the rate is exactly 4.0 times the $7.25 federal minimum wage. It also clears the $60,000 mark, which is roughly where many employers start describing a role as mid-level instead of entry-level, provided every week is paid.</p>
+        <p>How it feels month to month is a different question, and rent usually decides it. Federal-only take-home of $4,220.59 a month goes a long way in a lower-cost city, with room left to save. In a high-rent city, the same check can feel tight once state tax and health premiums come out. Shift premiums and overtime can widen the cushion, as the scenarios above show, but they ask for early mornings, weekends, or longer weeks in return. Judge the offer as a package: paid weeks, premiums, benefits, and schedule, not the hourly number by itself.</p>
       </section>
 
       <section class="article-section" id="how-to-use">
         <h2>How to Use the Calculator</h2>
-        <p>Run your own numbers in four steps:</p>
+        <p>To run your own version of these numbers:</p>
         <ol>
-          <li><strong>Step 1 — Enter your hourly rate</strong> ($29, or your own rate) into the hourly-to-salary calculator.</li>
-          <li><strong>Step 2 — Set your schedule:</strong> adjust hours per week and paid weeks to match your job.</li>
-          <li><strong>Step 3 — Check the receipt:</strong> the panel under the tool shows your inputs, the formula, and the result.</li>
-          <li><strong>Step 4 — Compare:</strong> try the nearby rates in this guide to see how a different pay level changes the result.</li>
+          <li><strong>Step 1 — Type in the rate:</strong> enter $29, or whatever rate you are weighing, in the hourly-to-salary calculator.</li>
+          <li><strong>Step 2 — Match your schedule:</strong> set the weekly hours and paid weeks to what your job actually offers.</li>
+          <li><strong>Step 3 — Read the receipt:</strong> the panel below the tool lists your inputs, the formula, and the result.</li>
+          <li><strong>Step 4 — Test the alternatives:</strong> try a nearby rate, or fewer paid weeks, and watch how the year changes.</li>
         </ol>
         <p><a class="btn" href="/hourly-to-salary-calculator/">Run my numbers</a></p>
       </section>
@@ -250,52 +255,52 @@ export const article41 = {
       <section class="article-section" id="limitations">
         <h2>Limitations</h2>
         <ol>
-          <li><strong>Federal only:</strong> the after-tax estimate uses 2026 federal rules for a single filer taking the standard deduction. State and local income taxes are left out, so your actual take-home is lower.</li>
-          <li><strong>Benefits excluded:</strong> 401(k) contributions, health premiums, and other deductions come out of your check and are not counted here, except in the salary-offer section, where the paid-weeks difference is spelled out.</li>
-          <li><strong>Overtime is conditional:</strong> the $71,630 overtime figure and the $65,975 seasonal-overtime figure assume you are non-exempt, you actually work those hours, and your employer pays past 40 hours.</li>
-          <li><strong>Schedule assumption:</strong> the figures follow the schedule stated in each section. Fewer hours or unpaid weeks change every number.</li>
-          <li><strong>Withholding vs liability:</strong> one paycheck's withholding can differ from this annual-liability estimate. The difference settles when you file your return.</li>
-          <li><strong>Not tax advice:</strong> the take-home estimate uses 2026 federal rules for a single filer taking the standard deduction. Credits, other income, and filing status change your real return.</li>
+          <li><strong>Federal taxes only:</strong> the take-home estimate follows 2026 federal rules for a single filer taking the standard deduction. State and local income taxes are not included, so your real take-home will be lower.</li>
+          <li><strong>Benefits left out:</strong> 401(k) contributions, health premiums, and similar deductions reduce your check and are not counted here. The salary-offer section is the one place where the paid-weeks difference is spelled out.</li>
+          <li><strong>Overtime and premiums are not guaranteed:</strong> the $71,630 overtime figure, the $65,975 seasonal-overtime figure, and the shift-differential scenario all assume the hours and premiums are actually offered and worked, and that you are non-exempt where overtime is concerned.</li>
+          <li><strong>Schedules drive the results:</strong> every figure follows the hours and paid weeks stated in its section. Change the schedule and the numbers change with it.</li>
+          <li><strong>Withholding is not liability:</strong> what one paycheck withholds can differ from this annual estimate. The difference settles up when you file your return.</li>
+          <li><strong>Not tax advice:</strong> credits, other income, and a different filing status would all change your real return.</li>
         </ol>
       </section>
 
       <section class="article-section" id="faqs">
         <h2>Frequently Asked Questions</h2>
-        <p>The questions readers ask most about $29 an hour:</p>
+        <p>These are the questions readers ask most about $29 an hour:</p>
       </section>
 
       <section class="article-section" id="key-takeaways">
         <h2>Key Takeaways &amp; Action Plan</h2>
         <div class="takeaways-box">
           <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$29 an hour is $60,320 a year</strong> full-time ($1,160 a week, $2,320 biweekly, $5,026.67 a month on average), before taxes.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Budget from the average month,</strong> not any single month: four-week months pay $4,640, three-paycheck months pay $6,960.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Five overtime hours a week add $11,310</strong> a year ($71,630 total), if you are non-exempt and actually work them.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Each unpaid week costs $1,160:</strong> ask how many weeks are paid before accepting any hourly offer.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Half a year of overtime adds $4,543.79 of take-home</strong> ($65,975 gross), and still stays in the 12% bracket.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Paid weeks flip the $60,000 salary comparison:</strong> fully paid, hourly wins by $257.12 of take-home; with 2 unpaid weeks it loses by $1,607.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>You are still in the 12% bracket:</strong> $44,220 of taxable income sits $6,180 below the 22% threshold. Ignore pages that claim otherwise.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Federal-only take-home is $50,647.12</strong> for a single filer. That is a 12% marginal bracket, but only an 8.4% effective federal rate.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Compare on annual gross first,</strong> then take-home, then benefits, and always ask how many weeks are paid.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$29 an hour is $60,320 a year</strong> full-time, just past the $60,000 line: $1,160 a week, $2,320 biweekly, $5,026.67 a month on average, before taxes.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Budget on the average month,</strong> not the best one: four-week months pay $4,640, three-paycheck months pay $6,960.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Five overtime hours a week add $11,310</strong> a year ($71,630 total), if you are non-exempt and the hours are really there.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A $2 shift differential on half your hours adds $2,080</strong> a year, lifting gross pay to $62,400 and take-home by $1,671.28.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>On four 10-hour days, an unpaid day costs $290,</strong> not $232. One unpaid day a month leaves the 4×10 schedule $696 a year behind five 8s.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Each unpaid week costs $1,160.</strong> Ask how many weeks are paid before you accept any hourly offer.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Half a year of overtime adds $4,543.79 of take-home</strong> ($65,975 gross), and you still stay in the 12% bracket.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Paid weeks decide the $60,000 salary contest:</strong> fully paid, hourly wins by $257.12 of take-home; with 2 unpaid weeks, it loses by $1,607.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Federal-only take-home is $50,647.12</strong> for a single filer: a 12% marginal bracket, but only an 8.4% effective federal rate.</li>
           </ul>
         </div>
         <div class="methodology-box">
           <h3>Sources &amp; Method</h3>
-          <p>Gross figures use the standard full-time year of 2,080 hours (40 hours × 52 weeks). Monthly averages come from dividing the annual total by 12, and biweekly figures use 26 paychecks. The after-tax estimate uses 2026 federal rules for a single filer taking the standard deduction: a $16,100 standard deduction, brackets of 10% to $12,400, 12% to $50,400, and 22% to $105,700 of taxable income, per IRS Revenue Procedure 2025-32. FICA is 7.65% (Social Security 6.2% to the $184,500 wage base, Medicare 1.45%), with the full $60,320 below the wage base. The median-wage comparison uses recent Bureau of Labor Statistics data (median hourly wage $24.51). State income tax, retirement contributions, health premiums, bonuses, and tips are left out, except where a note says otherwise. This article is general information, not tax advice.</p>
+          <p>Gross pay figures rest on the standard full-time year of 2,080 hours (40 hours × 52 weeks). Monthly averages divide the annual total by 12, and biweekly figures assume 26 paychecks. The after-tax estimate applies 2026 federal rules for a single filer taking the standard deduction: a $16,100 standard deduction, with brackets of 10% up to $12,400, 12% up to $50,400, and 22% up to $105,700 of taxable income, per IRS Revenue Procedure 2025-32. FICA is charged at 7.65% (Social Security 6.2% up to the $184,500 wage base, plus Medicare at 1.45%), and the full $60,320 falls below that wage base. The median-wage comparison draws on recent Bureau of Labor Statistics data (median hourly wage $24.51). State income tax, retirement contributions, health premiums, bonuses, and tips are excluded except where a note says otherwise. This article is general information, not tax advice.</p>
         </div>
       </section>
       <div class="article-hero-cta" style="margin-top:40px">
         <div>
           <h2>Check your own rate</h2>
-          <p>Put in your own hourly rate and schedule to see what it is worth over a year, then run the same scenarios yourself.</p>
+          <p>Enter your hourly rate and schedule to see what a year of it is worth, then test the scenarios from this guide against your own offer.</p>
         </div>
         <a class="btn" href="/hourly-to-salary-calculator/">Run my numbers</a>
       </div>
       <h2>3 Things to Remember</h2>
       <ol>
-        <li>Full-time gross pay is $60,320 a year: $1,160 a week, $5,026.67 a month.</li>
-        <li>Part-time hours, overtime, seasonal overtime, and the $60,000 salary comparison all change the picture. The guide covers each one.</li>
-        <li>Whether $29 an hour covers a comfortable life depends on your rent and location. It sits above the national median, not below it.</li>
+        <li>Full-time gross pay is $60,320 a year: $1,160 a week and $5,026.67 a month on average.</li>
+        <li>The edge over a $60,000 salary is only $320, so paid weeks, shift differentials, and overtime decide which offer really pays more.</li>
+        <li>At $4.49 above the national median wage, $29 an hour is solid pay. Whether it feels that way depends mostly on your rent and benefits.</li>
       </ol>
   `
 };
