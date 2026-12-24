@@ -10,7 +10,7 @@ export const article6 = {
   category: 'Hourly Wage Guides',
   minutes: 15,
   datePublished: '2026-10-14',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-24',
   title: 'How Much Is $45 an Hour Annually?',
   h1: 'How Much Is $45 an Hour Annually? Full Pay & Budget Breakdown',
   desc: 'Learn how much $45 an hour is annually ($93,600 gross): biweekly and monthly paycheck math, 2026 tax brackets, and a realistic wealth-building budget.',
@@ -20,7 +20,7 @@ export const article6 = {
     ['quick-answer', '$45 an Hour at a Glance: The Quick Answer'],
     ['national-context', 'Where Does $45 an Hour Put You in the US Economy?'],
     ['pay-period-breakdown', 'The Exact Math: How $45 an Hour Converts Across Every Pay Period'],
-    ['unpaid-time-off', 'Unpaid Leave vs. Paid Time Off (Crucial for $45/hr Contractors)'],
+    ['unpaid-time-off', 'Unpaid Leave vs. Paid Time Off (Why It Matters for $45/hr Contractors)'],
     ['overtime-impact', 'Overtime Math: Pushing $45/Hour Past Six Figures ($100k+)'],
     ['part-time-scenarios', 'Part-Time Schedules at $45 an Hour (20, 25, 30 & 35 Hours)'],
     ['taxes-and-take-home', 'How Much Is $45 an Hour After 2026 Taxes? (Take-Home Breakdown)'],
@@ -194,7 +194,7 @@ export const article6 = {
       <figure><img src="/assets/images/ui-card-45hr-annual-breakdown.webp" alt="3D financial desk graphic showing gross annual salary of $93,600 compared to net take-home pay for $45 an hour" width="800" height="450" loading="lazy"><figcaption>Visual breakdown of annual gross salary ($93,600) versus estimated net take-home pay (~$74,678) for $45/hr professionals.</figcaption></figure>
 
       <!-- Section 4: Unpaid Time Off -->
-      <h2 id="unpaid-time-off">Unpaid Leave vs. Paid Time Off (Crucial for $45/hr Contractors)</h2>
+      <h2 id="unpaid-time-off">Unpaid Leave vs. Paid Time Off (Why It Matters for $45/hr Contractors)</h2>
       <p>That $93,600 number assumes every one of the 52 weeks is paid. If you're a W-2 employee with paid time off, vacation days, and paid holidays, that's exactly what happens: your days off are paid at your normal rate, so your gross pay stays at $93,600.</p>
 
       <p>But plenty of people earning $45 an hour work as 1099 contractors, travel nurses, or technical consultants with no paid leave at all. At this rate, each unpaid week off costs you <strong>$1,800 in gross pay</strong> (40 hours × $45):</p>
