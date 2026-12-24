@@ -342,7 +342,7 @@ export const article72 = {
       <ol>
         <li>The headline is $114,400 gross, $89,310.40 kept after federal tax alone, or $7,442.53 a month for a single filer.</li>
         <li>Only $47,900 of your income reaches the 22% bracket. So a $1 raise from here keeps exactly $1,463.28, a part-time hour keeps $46.29 against $42.94 full-time, and $55 beats a $110,000 salary by $3,095.40, with the $110,000 salary’s 3% match now winning by only $204.60.</li>
-        <li>Hours, paid weeks, and overtime move the year more than the rate itself: 35 hours is $100,100, thirteen unpaid weeks still beat a $100,000 salary by $70.35, and one overtime hour a week beats a $115,000 salary.</li>
+        <li>Hours, paid weeks, and overtime move the year more than the rate itself: 35 hours is $100,100, six unpaid weeks still beat a $100,000 salary by $844.20, and one overtime hour a week beats a $115,000 salary.</li>
       </ol>
   `
 };
