@@ -4,7 +4,7 @@ export const article72 = {
   category: 'Hourly Wage Guides',
   minutes: 12,
   datePublished: '2026-11-13',
-  dateModified: '2026-11-13',
+  dateModified: '2026-12-24',
   title: 'How Much Is $55 an Hour a Year?',
   seoTitle: 'How Much Is $55 an Hour a Year? | Hourly Wage Converter',
   h1: '$55 an Hour Is How Much a Year? $114,400 Full-Time, Before Taxes',
@@ -20,7 +20,8 @@ export const article72 = {
     ['after-taxes', '$55 an Hour After Taxes (Federal Only)'],
     ['nearby-rates', '$55 vs Nearby Rates and Salaries'],
     ['bracket-slice', 'The $47,900 Slice: What the 22% Bracket Really Costs'],
-    ['thirteen-weeks', 'Thirteen Unpaid Weeks Still Beat a $100,000 Salary'],
+    ['thirteen-weeks', 'Six Unpaid Weeks Still Beat a $100,000 Salary'],
+    ['real-schedules', 'Two Real-World $55 Schedules Priced Out'],
     ['good-salary', 'Is $55 an Hour a Good Wage?'],
     ['how-to-use', 'How to Use the Calculator'],
     ['limitations', 'Limitations'],
@@ -50,18 +51,18 @@ export const article72 = {
     ],
     [
       'What salary is $55 an hour equal to?',
-      'At a standard full-time year, $55 an hour equals a $114,400 salary: $14,400 a year above a $100,000 salary, and $10,130.40 ahead of it after federal tax alone ($89,310.40 against $79,180.00). It beats a $110,000 salary on take-home alone, by $3,095.40, and it trails a $115,000 salary by only $422.10, which about eight overtime hours a year close. The comparison flips on paid weeks: with thirteen unpaid weeks the hourly job still beats a $100,000 salary by $70.35, and the lead only turns at fourteen unpaid weeks, so always compare on paid weeks, not on the headline rate.'
+      'At a standard full-time year, $55 an hour equals a $114,400 salary: $14,400 a year above a $100,000 salary, and $10,130.40 ahead of it after federal tax alone ($89,310.40 against $79,180.00). It beats a $110,000 salary on take-home alone, by $3,095.40, and it trails a $115,000 salary by only $422.10, which about eight overtime hours a year close. Paid weeks decide the comparison, though: six unpaid weeks still leave the hourly job $844.20 ahead of that $100,000 salary, and the lead only turns at seven unpaid weeks. Always compare offers on paid weeks, never on the headline rate alone.'
     ],
   ],
   body: `
       <div class="methodology-box">
         <h3>Quick Answer</h3>
-        <p><strong>$55 an hour is $114,400 a year</strong> at a standard full-time schedule of 40 hours a week for 52 weeks, which is 2,080 hours in total. That is $2,200 a week, $4,400 every two weeks, and $9,533.33 a month on average, all before taxes. After federal income tax and FICA alone, a single filer taking the 2026 standard deduction keeps <strong>$89,310.40, or $7,442.53 a month</strong>. That’s 78.1% of gross pay, or $42.94 of every hour worked. There’s more to this rate than the headline, though. It is the first rate on this ladder where you can miss a full quarter of the year unpaid and still beat a $100,000 salary: thirteen unpaid weeks still leave you $70.35 ahead. And it sits just $422.10 of take-home behind a $115,000 salary, a gap about eight overtime hours a year close. Five overtime hours a week take the year to $104,119.47 of take-home, and a 35-hour week alone crosses $100,000 gross. At the other end, a part-time hour keeps more than a full-time hour does: $46.29 at 20 hours a week against $42.94 at 40.</p>
+        <p><strong>$55 an hour pays $114,400 a year</strong> if you work 40 hours a week for all 52 weeks. Weekly gross is $2,200, a two-week check is $4,400, and the average month comes to $9,533.33 before tax. A single filer using the 2026 standard deduction keeps <strong>$89,310.40 after federal income tax and FICA, which is $7,442.53 a month</strong> and about $42.94 from each hour. Two facts make this rate interesting. First, it sits only $422.10 of take-home behind a $115,000 salary, so roughly eight overtime hours across a whole year erase the gap. Second, you can take six unpaid weeks and still finish ahead of a $100,000 salary. Add five overtime hours every week and take-home reaches $104,119.47. Work 35 hours a week instead and gross pay still clears six figures at $100,100.</p>
       </div>
 
       <section class="article-section" id="short-answer">
         <h2>The Short Answer: $114,400 a Year</h2>
-        <p>The gross is one multiplication, and the take-home is three subtractions. Here is the whole year in six steps, all worked from the same $55.00 rate we use in every section below:</p>
+        <p>Start with the plain arithmetic. Multiply the rate by a full-time year, then peel off federal tax and payroll tax. Six lines cover the whole picture:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -75,12 +76,12 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>One honest note before you go further: that take-home figure is federal only, for a single filer taking the $16,100 standard deduction, with no state tax and no 401(k) or health premium taken off. It also assumes 40 paid hours in all 52 weeks, which no real year quite delivers. The $10,538.00 in Step 2 is the detail most guides skip: $47,900 of the $98,300 taxable income actually sits in the 22% bracket, and the flat-22% shortcut would overstate your federal tax by $5,288.00. The bracket-slice section below prices exactly what that means for your next raise. The sections that follow run the same $55.00 rate through every schedule, overtime, and unpaid-week variation, so you can read the number that matches your real year.</p>
+        <p>Keep the fine print in mind. That $89,310.40 is federal only, for a single filer with the $16,100 standard deduction. State tax, a 401(k), and health premiums all come out on top, and the math assumes every one of the 52 weeks is paid. Notice Step 2 as well: $47,900 of taxable income falls in the 22% bracket. Taxing everything at a flat 22% would overstate federal tax by $5,288.00, which is why we show the brackets separately instead of using a shortcut. Below, the same rate runs through shorter weeks, overtime, and unpaid time so you can find the row that matches your year.</p>
       </section>
 
       <section class="article-section" id="pay-breakdown">
         <h2>$55 an Hour in Every Pay Period</h2>
-        <p>Same $114,400 a year, sliced six ways. We put gross and the federal-only after-tax estimate side by side, so you can match the row to the paycheck you actually get:</p>
+        <p>Employers slice the same $114,400 in different ways. Find your pay cycle in the table; gross sits next to the federal-only estimate so the gap is easy to see:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Pay period</th><th>Hours</th><th>Gross pay</th><th>Federal-only take-home</th></tr></thead>
@@ -95,7 +96,7 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>Two rows in that table cause most of the confusion. First, biweekly and semi-monthly are not the same check. Biweekly is 26 paychecks of $4,400.00, semi-monthly is 24 paychecks of $4,766.67, and the two extra biweekly checks a year are what make the totals equal. A month with three biweekly checks pays $13,200.00 gross ($10,305.06 take-home) against a normal two-check month of $8,800.00 ($6,870.04 take-home), which is why biweekly pay feels lumpy. Second, the monthly average divides by 12, not by 4: four weeks is only $8,800.00, and the $733.33 difference is the extra 1.33 weeks the average month actually holds. Our <a href="/articles/how-many-paychecks-in-a-year/">paychecks-per-year guide</a> maps the three-paycheck months for every 2026 cycle, and our <a href="/articles/biweekly-vs-semi-monthly-pay-difference/">biweekly-versus-semimonthly comparison</a> runs the two schedules through a full year on the same salary.</p>
+        <p>Biweekly and semi-monthly checks trip people up because the names sound alike. Biweekly means 26 checks of $4,400.00. Semi-monthly means 24 checks of $4,766.67. Twice a year a month holds three biweekly checks, paying $13,200.00 gross, while an ordinary month holds two and pays $8,800.00. That lumpiness is normal, not a payroll error. Monthly pay has its own trap: four weeks is $8,800.00, but the true average month is $9,533.33, because a month averages about 4.33 weeks. Our <a href="/articles/how-many-paychecks-in-a-year/">paychecks-per-year guide</a> shows where the three-check months land, and the <a href="/articles/biweekly-vs-semi-monthly-pay-difference/">biweekly-versus-semimonthly comparison</a> follows both cycles across a full year.</p>
       </section>
 
       <section class="article-section" id="schedules">
@@ -104,7 +105,7 @@ export const article72 = {
           <img src="/assets/images/how-much-is-55-an-hour-a-year-schedules.jpg" alt="An elementary school teacher in a navy blue blouse reviewing a blank weekly schedule on a clipboard in a bright modern classroom with large windows and colorful desks" width="1280" height="720" loading="lazy">
           <figcaption>Same rate, different week — the schedule decides what the year pays.</figcaption>
         </figure>
-        <p>The rate is only half the paycheck. The schedule is the other half. Here is $55 an hour at every common schedule, gross and federal-only take-home (single filer, 2026 rules, same method as the after-tax section), with one column no other guide on this ladder carries: what each hour actually keeps after tax:</p>
+        <p>Your weekly hours matter as much as the rate. A $55 offer at 30 hours is a very different job from $55 at 40. Here is each common schedule with gross, federal-only take-home, and the amount each hour actually keeps:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Weekly hours</th><th>Annual gross</th><th>Federal-only take-home</th><th>Take-home per month</th><th>Net kept per hour</th></tr></thead>
@@ -118,7 +119,7 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>Read the last column top to bottom, because the pattern is the point of this section: <strong>the fewer hours you work, the more each hour keeps</strong>. That’s $46.29 at 20 hours a week against $42.94 at 40, a $3.35-an-hour gap on the same $55.00 rate. The reason is the bracket. None of a 20-hour year’s $41,100.00 of taxable income reaches the 22% bracket, while a 25-hour year’s $55,400.00 of taxable income runs $5,000.00 into it, so the 25-hour row is the first schedule on this page where the 22% bracket shows up at all. Three things in that table matter more than the headline. First, the 35-hour week crosses $100,000 gross on its own, at $100,100.00, and its $79,250.35 of take-home already beats a $100,000 salary by $70.35, before overtime or a raise. Second, the 37.5-hour paid week, common in offices that pay for a 7.5-hour day, is $107,250.00 gross, which still beats a $105,000 salary by $2,250.00 gross and $1,582.87 of take-home. A 2.5-hour shorter week costs $7,150.00 gross and $5,030.03 of take-home. Third, the step from 30 to 40 hours is worth $28,600.00 gross and $20,120.10 of take-home ($1,676.68 a month). That is the single biggest lever on this page, bigger than any raise in the nearby-rates table. Part-time keeps a bigger share: at 20 hours you keep 84.2% of gross, against 78.1% full-time, and a 20-hour week at $55 beats a full-time $27-an-hour job by $835.64, while a 25-hour week beats a $70,000 salary’s take-home by $1,055.25. Our <a href="/articles/how-to-convert-part-time-hourly-pay-to-annual-salary/">part-time conversion guide</a> works the same ladder for any rate and any hours, and our <a href="/articles/how-many-hours-is-full-time/">full-time-hours guide</a> explains why 30 hours is the line where benefits usually start.</p>
+        <p>Look at the final column first. Shorter weeks keep more per hour: $46.29 at 20 hours against $42.94 at 40, a $3.35 gap at the identical rate. Tax brackets cause it. A 20-hour year has $41,100.00 of taxable income and never reaches the 22% bracket. A 25-hour year reaches $55,400.00 taxable, so $5,000.00 of it is taxed at 22%. Three rows deserve attention. At 35 hours, gross already passes $100,000, and take-home of $79,250.35 edges a $100,000 salary by $70.35. A 37.5-hour paid week, common where the paid day is 7.5 hours, pays $107,250.00 gross; giving up those 2.5 weekly hours costs $7,150.00 gross and $5,030.03 kept. Moving from 30 to 40 hours adds $28,600.00 gross and $20,120.10 of take-home, or $1,676.68 a month, more than any single raise in the comparison table below. Even part-time, 20 hours at $55 beats a full-time $27-an-hour job by $835.64, and 25 hours beats a $70,000 salary by $1,055.25 kept. Our <a href="/articles/how-to-convert-part-time-hourly-pay-to-annual-salary/">part-time conversion guide</a> runs any rate and hours, and the <a href="/articles/how-many-hours-is-full-time/">full-time-hours guide</a> explains the 30-hour benefits line.</p>
       </section>
 
       <section class="article-section" id="overtime">
@@ -127,7 +128,7 @@ export const article72 = {
           <img src="/assets/images/how-much-is-55-an-hour-a-year-overtime.jpg" alt="A train conductor in a navy blue uniform with orange accents standing beside a large glowing station clock at night on a railway platform with a passenger train behind him" width="1280" height="720" loading="lazy">
           <figcaption>Past 40 hours, every hour pays $82.50 — and at $55, about eight extra hours a year beat a $115,000 salary.</figcaption>
         </figure>
-        <p>Non-exempt hourly workers earn at least time and a half past 40 hours in a workweek under the Fair Labor Standards Act. At $55.00 an hour, that’s $82.50 an overtime hour. Five extra hours a week, every week, is the most common pattern, and it is worth pricing properly:</p>
+        <p>Federal law sets the floor for non-exempt workers at time and a half beyond 40 hours in a workweek. At $55, each overtime hour pays $82.50. Five extra hours weekly is the pattern we hear about most, so here is what it does to the year:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -140,31 +141,31 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>The premium is the part people overcount. Of the $21,450.00, $14,300.00 is straight-time pay those hours would have earned anyway (5 × 52 × $55.00), and only $7,150.00 is the extra half-rate (5 × 52 × $27.50). The take-home tells the same story honestly: $104,119.47 is $14,809.07 more than the no-overtime $89,310.40, because the overtime year pushes $55,300.00 of taxable income into the 22% bracket and another $14,050.00 into the 24% bracket, costing $3,372.00. That take-home figure is $4,119.47 past $100,000, and it beats a $115,000 salary plus its 3% match by $10,936.97. One extra overtime hour a week, every week, is the smaller version of the same deal, and it is the one that matters most at this rate: $4,290.00 gross, $118,690.00 for the year, and $92,328.41 of take-home, $3,018.01 more kept, which already beats a $115,000 salary by $2,595.91. The bare gap to that salary is only $422.10, and about eight overtime hours a year, roughly ten minutes a week, close it, since each overtime hour keeps $58.04 after the 22% bracket and FICA. Ten overtime hours a week doubles the pattern, $157,300.00 gross and $118,780.55 take-home, and it quietly crosses a second line: $35,500.00 of that year’s taxable income is taxed at 24%, costing $8,520.00. Two warnings before you count on it. Overtime is per workweek, never per pay period: a 45-hour week next to a 35-hour week still pays 5 overtime hours, as our <a href="/articles/how-to-fill-out-a-timesheet/">timesheet guide</a> prices in dollars. And in five states daily overtime adds a second threshold on top of the weekly one, which our <a href="/articles/which-states-have-daily-overtime/">daily-overtime guide</a> maps state by state. Our <a href="/articles/what-is-double-time-pay/">double-time guide</a> shows what happens when the multiplier is 2× instead of 1.5×, and the <a href="/overtime-calculator/">overtime calculator</a> prices any hours pattern you enter.</p>
+        <p>Split the $21,450.00 into its two parts before you celebrate it. Straight-time value is $14,300.00 (5 × 52 × $55.00); the actual premium is the other $7,150.00. After tax the overtime year keeps $104,119.47, which is $14,809.07 more than straight time alone. Part of the gain is trimmed because $14,050.00 of taxable income now falls in the 24% bracket, costing $3,372.00. Even so, take-home passes $100,000 by $4,119.47 and beats a $115,000 salary with a 3% match by $10,936.97. Smaller doses work too. One overtime hour a week adds $4,290.00 gross and $3,018.01 kept, putting you $2,595.91 ahead of that $115,000 salary. In fact the bare gap is only $422.10, and each overtime hour keeps $58.04, so about eight hours in a year close it. Ten weekly overtime hours take gross to $157,300.00 and take-home to $118,780.55, with $35,500.00 taxed at 24%. Remember that overtime is counted per workweek, not per pay period, as our <a href="/articles/how-to-fill-out-a-timesheet/">timesheet guide</a> shows, and five states add daily thresholds covered in our <a href="/articles/which-states-have-daily-overtime/">daily-overtime guide</a>. The <a href="/articles/what-is-double-time-pay/">double-time guide</a> covers 2× pay, and the <a href="/overtime-calculator/">overtime calculator</a> prices your own pattern.</p>
       </section>
 
       <section class="article-section" id="unpaid-weeks">
         <h2>What Unpaid Weeks Cost</h2>
-        <p>The $114,400.00 headline assumes 52 paid weeks. Unpaid time off, whether that is vacation without PTO, a seasonal gap, or a slow January, comes straight off the year. The take-home cost is bigger than the gross cost looks, because the weeks you lose are full-rate weeks:</p>
+        <p>A full $114,400 year needs 52 paid weeks. Time off without PTO, a seasonal shutdown, or a gap between contracts all subtract full-rate weeks. Each unpaid week removes $2,200.00 of gross:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Paid weeks</th><th>Hours paid</th><th>Annual gross</th><th>Federal-only take-home</th><th>Take-home lost</th></tr></thead>
             <tbody>
               <tr><td><strong>52 (no unpaid time)</strong></td><td>2,080</td><td><strong>$114,400.00</strong></td><td><strong>$89,310.40</strong></td><td>—</td></tr>
-              <tr><td>51 (1 unpaid week)</td><td>2,040</td><td>$113,300.00</td><td>$88,536.55</td><td>$773.85</td></tr>
-              <tr><td>50 (2 unpaid weeks)</td><td>2,000</td><td>$112,200.00</td><td>$87,762.70</td><td>$1,547.70</td></tr>
-              <tr><td>48 (4 unpaid weeks)</td><td>1,920</td><td>$110,000.00</td><td>$86,215.00</td><td>$3,095.40</td></tr>
-              <tr><td>39 (13 unpaid weeks)</td><td>1,560</td><td>$100,100.00</td><td>$79,250.35</td><td>$10,060.05</td></tr>
-              <tr><td>38 (14 unpaid weeks)</td><td>1,520</td><td>$99,000.00</td><td>$78,476.50</td><td>$10,833.90</td></tr>
+              <tr><td>51 (1 unpaid week)</td><td>2,040</td><td>$112,200.00</td><td>$87,762.70</td><td>$1,547.70</td></tr>
+              <tr><td>50 (2 unpaid weeks)</td><td>2,000</td><td>$110,000.00</td><td>$86,215.00</td><td>$3,095.40</td></tr>
+              <tr><td>48 (4 unpaid weeks)</td><td>1,920</td><td>$105,600.00</td><td>$83,119.60</td><td>$6,190.80</td></tr>
+              <tr><td>46 (6 unpaid weeks)</td><td>1,840</td><td>$101,200.00</td><td>$80,024.20</td><td>$9,286.20</td></tr>
+              <tr><td>45 (7 unpaid weeks)</td><td>1,800</td><td>$99,000.00</td><td>$78,476.50</td><td>$10,833.90</td></tr>
             </tbody>
           </table>
         </div>
-        <p>One unpaid week costs $1,100.00 gross and $773.85 of take-home. That is the first rate on this ladder where a single unpaid week costs less than a $1-an-hour raise is worth ($1,463.28), which is the honest way to weigh a job with unpaid gaps against one with paid time off: at $54 an hour the same week cost $1,519.56, more than the raise, and at $55 the balance has flipped. Two unpaid weeks cost $2,200.00 gross and $1,547.70 of take-home, and they quietly drop you a rung down the ladder: $87,762.70 lands $84.42 short of a full-time $54-an-hour year. Four unpaid weeks cost $4,400.00 gross and $3,095.40 of take-home, landing $168.84 short of a full-time $53-an-hour year, yet the year still beats a $100,000 salary by $10,000.00 gross and $7,035.00 of take-home. Thirteen unpaid weeks still beat it too, at $79,250.35 of take-home, a $70.35 lead, which is the first rate on this ladder where a full quarter of unpaid time still beats the six-figure salary. The lead only turns at fourteen unpaid weeks, when the year falls to $78,476.50 of take-home and trails the salary by $703.50. The near-misses are worth a look as well: one unpaid week at $55 ($88,536.55) still beats a full-time $54-an-hour year by $689.43, so the first unpaid week does not drop you a rung at all, and thirteen unpaid weeks land on exactly the same $100,100.00 gross as a 35-hour week worked all year, which is why the schedules table and this table agree to the cent. Our <a href="/articles/how-much-is-54-an-hour-a-year/">$54-an-hour guide</a> and <a href="/articles/how-much-is-53-an-hour-a-year/">$53-an-hour guide</a> price the same unpaid-week steps at their rates, so the three guides read as one ladder.</p>
+        <p>One unpaid week costs $1,547.70 of take-home. Compare that with a $1-an-hour raise, worth $1,463.28 kept at this level: a single unpaid week wipes out the raise and $84.42 more. Two unpaid weeks cost $3,095.40 kept and drop you below a full-time $54-an-hour year by $1,632.12. Four unpaid weeks still leave $83,119.60, which beats a $100,000 salary by $3,939.60 kept. The line sits at six unpaid weeks: $80,024.20 kept, still $844.20 ahead of that salary. A seventh unpaid week flips it, leaving $78,476.50 and a $703.50 shortfall. When you weigh two offers, count paid weeks before you argue about the rate. Our <a href="/articles/how-much-is-54-an-hour-a-year/">$54-an-hour guide</a> prices the same steps one rung down.</p>
       </section>
 
       <section class="article-section" id="after-taxes">
         <h2>$55 an Hour After Taxes (Federal Only)</h2>
-        <p>Here is the full bracket-by-bracket working for a single filer in 2026 taking the $16,100 standard deduction. We show every step, so you can check it against your own pay stub:</p>
+        <p>Below is the complete 2026 federal calculation for a single filer claiming the $16,100 standard deduction. Every line is shown so you can check it against a pay stub:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
@@ -182,12 +183,12 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>Three numbers describe that result. You keep 78.1% of gross pay, your effective federal income-tax rate is 14.3% ($16,338.00 ÷ $114,400.00), and your marginal rate is 22%. But only $47,900.00 of your income is actually taxed at 22%, which is why the effective rate stays near 14%. Per hour worked you keep $42.94 of the $55.00. One label to watch for: takehometax.com, a top-ranking page for this query, gives a federal figure of $16,393.00, which is $55.00 too high, and a take-home of $89,255.00, which is $55.40 too low. Salaryconverter.net is worse: it gives a federal figure of $20,498.50, skipping the standard deduction entirely, and a take-home of $85,149.90, which is $4,160.50 below the real figure. Applyquick.ai uses 2025 brackets and lands at $89,031.00. Convertsheet matches the $89,310.00 take-home but its pay table carries a stray $100,000 annual row with a flat $22,000 tax, and it gives no scenarios at all. Realpaycheckcalculator matches our $89,310.40, $7,442.53, and $3,435.02 exactly, but shows no bracket steps and no overtime or unpaid-week scenarios. State income tax is the variable this sketch leaves out. In a state with no income tax the $89,310.40 stands, and in a state that taxes wages it falls. Our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck-tax guide</a> explains how to read the state line on your own stub, and our <a href="/articles/what-is-fica-tax/">FICA guide</a> breaks the 7.65% into its two parts and the $184,500 wage base. Our <a href="/calculators/paycheck/">paycheck calculator</a> runs the same federal method on any rate and schedule, including a 401(k) contribution, which lowers the taxable income in Step 3 but not the FICA in Steps 8 and 9.</p>
+        <p>Summarize it three ways. You keep 78.1% of gross. Federal income tax averages 14.3% of gross ($16,338.00 ÷ $114,400.00). Your top, or marginal, rate is 22%, but that rate touches only $47,900.00 of income, which is why the average stays near 14%. Each hour worked leaves $42.94 in your pocket before state tax and benefits. Competitor pages often miss these details: one gives federal tax $55.00 too high, another skips the standard deduction and understates take-home by $4,160.50, and several show no bracket steps at all. State tax is the missing piece in our sketch. With no state income tax, $89,310.40 stands; where wages are taxed, expect less. Our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck-tax guide</a> helps you read the state line on your stub, the <a href="/articles/what-is-fica-tax/">FICA guide</a> explains the 7.65% and the $184,500 wage base, and the <a href="/calculators/paycheck/">paycheck calculator</a> applies the same method to your own rate, schedule, and 401(k).</p>
       </section>
 
       <section class="article-section" id="nearby-rates">
         <h2>$55 vs Nearby Rates and Salaries</h2>
-        <p>One dollar of rate is $2,080 of gross a year, but not $2,080 of take-home, because each extra dollar is taxed at the rate it lands in. Here is $55 against its neighbors on the ladder and the twelve salaries people compare it with:</p>
+        <p>Each extra dollar of hourly rate adds $2,080 of gross over a full-time year, but tax trims what you keep. This table puts $55 next to nearby rates and the salaries people usually compare it with:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Rate or salary</th><th>Annual gross</th><th>Federal-only take-home</th><th>Gap to $55 an hour</th></tr></thead>
@@ -226,12 +227,12 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>Read the take-home column, not the gross column, when you compare. The $54-to-$55 step and the $55-to-$56 step both keep exactly $1,463.28. The next section prices why the ladder is flat from here on. Against salaries, $55 an hour beats a $110,000 salary by $4,400.00 gross and $3,095.40 of take-home. That is a real margin, not the $2,320.00 gross and $1,632.12 of take-home that $54 managed, and it is the first rate where the $110,000 line is beaten by more than a rounding error on both columns. The $60,000 salary is the clearest win for the hourly job: $55 an hour beats it by $54,400.00 gross and $38,920.40 of take-home, and no realistic benefits package closes a gap that size. And the $115,000 row is the closest call on the whole page: the salary is only $600.00 ahead on gross and $422.10 ahead on take-home, which is why the overtime section prices how little it takes to flip it. Our <a href="/articles/hourly-vs-salary-which-pays-more/">hourly-versus-salary comparison</a> prices any two offers head to head on the same paid-weeks basis, and our <a href="/calculators/salary-comparison/">salary-comparison calculator</a> runs any two offers through the same paid-weeks math.</p>
+        <p>Compare the take-home column, not gross. Stepping from $54 to $55 keeps $1,463.28, and $55 to $56 keeps the same $1,463.28; the next section explains the flat pattern. Against salaries, $55 beats $110,000 by $4,400.00 gross and $3,095.40 kept. It trails $115,000 by only $600.00 gross and $422.10 kept, the closest call on the page. A $60,000 salary is not close at all: the hourly job is $54,400.00 ahead on gross and $38,920.40 ahead after federal tax, a gap no normal benefits package closes. Our <a href="/articles/hourly-vs-salary-which-pays-more/">hourly-versus-salary comparison</a> and <a href="/calculators/salary-comparison/">salary-comparison calculator</a> run any two offers on the same paid-weeks basis.</p>
       </section>
 
       <section class="article-section" id="bracket-slice">
         <h2>The $47,900 Slice: What the 22% Bracket Really Costs</h2>
-        <p>This is the section no competitor page writes, and it is the one that changes how you read your next raise. Your taxable income is $98,300.00, and the 12% bracket runs to $50,400.00. So <strong>$47,900.00 of your whole year is taxed at 22%</strong>, costing $10,538.00, while the other $50,400.00 is taxed at 10% and 12%. That is why your effective federal rate is 14.3% even though your marginal rate is 22%. Two consequences follow, both priced:</p>
+        <p>Most wage pages never explain the bracket, yet it decides what your next raise is worth. Taxable income here is $98,300.00. The 12% bracket ends at $50,400.00, so <strong>$47,900.00 is taxed at 22%</strong> and costs $10,538.00. The rest is taxed at 10% and 12%, holding your average federal rate to 14.3%:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Raise</th><th>Gross added</th><th>Take-home added</th><th>Why</th></tr></thead>
@@ -242,49 +243,53 @@ export const article72 = {
             </tbody>
           </table>
         </div>
-        <p>From $32 an hour upward, every $1 raise keeps exactly $1,463.28. That is $2,080.00 minus 22% federal ($457.60) minus 7.65% FICA ($159.12). And that flat $1,463.28 holds all the way until taxable income crosses $105,700.00, which needs a gross of $121,800.00, or about $58.56 an hour. The last raise on this ladder that kept more was $31-to-$32 ($1,665.28), because part of it still sat in the 12% bracket. The flat-rate myth is the expensive version of the same mistake. Taxing the whole $98,300.00 of taxable income at 22% gives $21,626.00 of federal tax, $5,288.00 more than the real $16,338.00. And the flat-25% shortcut some pages use is worse still, giving $24,575.00 of federal tax and a take-home of only $81,073.40, $8,237.00 below the real figure. The practical point: if you are choosing between a $1 raise and eight paid days off, the paid days are worth more. Eight paid days at $55.00 are $3,520.00 gross and about $2,476.32 of take-home, against $1,463.28 for the raise, and they do not push a single dollar into a higher bracket. Our <a href="/articles/how-much-is-54-an-hour-a-year/">$54-an-hour guide</a> and <a href="/articles/how-much-is-53-an-hour-a-year/">$53-an-hour guide</a> carry the same ladder, so the $1,463.28 figure ties out across all three pages.</p>
+        <p>From $32 an hour upward, each $1 raise keeps the same $1,463.28: $2,080.00 minus 22% federal tax ($457.60) minus 7.65% FICA ($159.12). That stays true until taxable income passes $105,700.00, around $58.56 an hour on straight time. The last raise that kept more was $31 to $32, at $1,665.28, because part of it still sat in the 12% bracket. Flat-rate shortcuts are expensive errors. Taxing all $98,300.00 at 22% gives $21,626.00, which is $5,288.00 too much. A flat 25% shortcut understates take-home by $8,237.00. Practically, eight paid days off beat a $1 raise: they pay $3,520.00 gross and about $2,476.32 kept, against $1,463.28 for the raise. Our <a href="/articles/how-much-is-54-an-hour-a-year/">$54-an-hour guide</a> carries the same ladder one rung down.</p>
       </section>
 
       <section class="article-section" id="thirteen-weeks">
-        <h2>Thirteen Unpaid Weeks Still Beat a $100,000 Salary</h2>
-        <p>Six figures is the milestone every wage guide gets asked about, and $55 an hour clears it by more than any rate before it on this ladder: $14,400.00 of gross over a $100,000 salary, and $10,130.40 over it after federal tax alone. No overtime, no raise, no extra hours. The standard 40-hour week does it. But the lead is thinner than it looks once benefits and unpaid weeks are priced in, and thirteen tests price exactly how thin:</p>
+        <h2>Six Unpaid Weeks Still Beat a $100,000 Salary</h2>
+        <p>Clearing six figures is the milestone readers ask about, and $55 clears it with room to spare: $14,400.00 more gross than a $100,000 salary and $10,130.40 more after federal tax, on a plain 40-hour week. Benefits and unpaid time narrow that lead, so here are the tests that matter:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Test</th><th>Math</th><th>Result</th></tr></thead>
             <tbody>
-              <tr><td>Step 1 — The lead over $100,000</td><td>$114,400.00 − $100,000.00 gross</td><td><strong>+$14,400.00</strong></td></tr>
-              <tr><td>Step 2 — The lead after federal tax</td><td>$89,310.40 − $79,180.00 take-home</td><td><strong>+$10,130.40</strong></td></tr>
-              <tr><td>Step 3 — One unpaid week</td><td>$88,536.55 take-home vs $79,180.00</td><td><strong>+$9,356.55</strong></td></tr>
-              <tr><td>Step 4 — Two unpaid weeks</td><td>$87,762.70 take-home vs $79,180.00</td><td><strong>+$8,582.70</strong></td></tr>
-              <tr><td>Step 5 — Four unpaid weeks</td><td>$86,215.00 take-home vs $79,180.00</td><td><strong>+$7,035.00</strong></td></tr>
-              <tr><td>Step 6 — Thirteen unpaid weeks</td><td>$79,250.35 take-home vs $79,180.00</td><td><strong>+$70.35</strong></td></tr>
-              <tr><td>Step 7 — Fourteen unpaid weeks</td><td>$78,476.50 take-home vs $79,180.00</td><td><strong>−$703.50</strong></td></tr>
-              <tr><td>Step 8 — The $100,000 salary’s 3% match</td><td>$79,180.00 + $3,000.00 vs $89,310.40</td><td><strong>+$7,130.40</strong></td></tr>
-              <tr><td>Step 9 — The $105,000 salary’s 3% match</td><td>$82,697.50 + $3,150.00 vs $89,310.40</td><td><strong>+$3,462.90</strong></td></tr>
-              <tr><td>Step 10 — The $110,000 salary’s 3% match</td><td>$86,215.00 + $3,300.00 vs $89,310.40</td><td><strong>−$204.60</strong></td></tr>
-              <tr><td>Step 11 — The $115,000 line, bare</td><td>$89,310.40 take-home vs $89,732.50</td><td><strong>−$422.10</strong></td></tr>
-              <tr><td>Step 12 — One overtime hour a week</td><td>$92,328.41 take-home vs $89,732.50</td><td><strong>+$2,595.91</strong></td></tr>
-              <tr><td>Step 13 — Five overtime hours a week</td><td>$104,119.47 take-home vs $89,732.50 + $3,450.00 match</td><td><strong>+$10,936.97</strong></td></tr>
+              <tr><td>Lead over $100,000, gross</td><td>$114,400.00 − $100,000.00</td><td><strong>+$14,400.00</strong></td></tr>
+              <tr><td>Lead after federal tax</td><td>$89,310.40 − $79,180.00</td><td><strong>+$10,130.40</strong></td></tr>
+              <tr><td>Four unpaid weeks</td><td>$83,119.60 vs $79,180.00</td><td><strong>+$3,939.60</strong></td></tr>
+              <tr><td>Six unpaid weeks</td><td>$80,024.20 vs $79,180.00</td><td><strong>+$844.20</strong></td></tr>
+              <tr><td>Seven unpaid weeks</td><td>$78,476.50 vs $79,180.00</td><td><strong>−$703.50</strong></td></tr>
+              <tr><td>$100,000 salary with 3% match</td><td>$79,180.00 + $3,000.00 vs $89,310.40</td><td><strong>+$7,130.40</strong></td></tr>
+              <tr><td>$110,000 salary with 3% match</td><td>$86,215.00 + $3,300.00 vs $89,310.40</td><td><strong>−$204.60</strong></td></tr>
+              <tr><td>$115,000 salary, bare</td><td>$89,310.40 vs $89,732.50</td><td><strong>−$422.10</strong></td></tr>
+              <tr><td>One overtime hour a week</td><td>$92,328.41 vs $89,732.50</td><td><strong>+$2,595.91</strong></td></tr>
             </tbody>
           </table>
         </div>
-        <p>Step 6 is the flip this whole section is about. At $54 an hour, five unpaid weeks still beat the six-figure salary by $1,069.32, and the lead turned at six weeks. At $55 the line has moved all the way out to thirteen weeks: miss a full quarter of the year and you are still $70.35 ahead. Step 7 is where it finally turns, at fourteen unpaid weeks, when the year trails by $703.50. Step 10 is the other flip. At $54 an hour, the $110,000 salary’s 3% match won by $1,667.88. At $55 the same match wins by only $204.60, which is close enough that a single paid holiday flips it. Step 8 shows how far the $100,000 line has moved: the same match that put the salary $1,649.28 ahead at $49 an hour now leaves the hourly job $7,130.40 ahead. Steps 3 to 5 draw the unpaid-weeks line the same way. One unpaid week still leaves $9,356.55 of lead, two unpaid weeks leave $8,582.70, and four unpaid weeks leave $7,035.00. The $115,000 line is the next one to watch: the hourly job trails it by $422.10 of take-home, and only about eight overtime hours a year, roughly ten minutes a week, close it. One overtime hour a week already beats it by $2,595.91, and five overtime hours a week beat a $115,000 salary plus its 3% match by $10,936.97. The cheaper route to a bigger lead is usually the raise, not the hours. A 5% raise to $57.75 an hour is $120,120.00 gross and $93,334.42 of take-home, which is $4,024.02 kept for the same job, no extra hours at all. That is why the raise section of our <a href="/articles/how-much-is-a-5-percent-raise/">5%-raise guide</a> is the better next read if the $100,000 line is your target. One last honesty check before you compare offers: five overtime hours a week would push the year to $135,850.00 gross and $104,119.47 of take-home, but that is a 45-hour week, every week of the year, with no slow weeks and no cap on overtime. That is a different job than the occasional late finish. Our <a href="/articles/how-much-is-54-an-hour-a-year/">$54-an-hour guide</a> clears six figures by $12,320.00 on straight time alone, at $112,320.00 gross, and the $56-an-hour guide is the next rung up the ladder.</p>
+        <p>Read the unpaid rows as a budget of weeks. You can miss six weeks without pay and still finish $844.20 ahead of the six-figure salary; the seventh week puts you $703.50 behind. The match rows tell a similar story. A 3% match on $100,000 barely dents the lead, but the same match on $110,000 flips the result by $204.60, close enough that one paid holiday changes the answer. Against $115,000 you trail by $422.10 kept, and a single weekly overtime hour swings that to a $2,595.91 lead. A raise is the cleaner lever: 5% takes the rate to $57.75, gross to $120,120.00, and take-home to $93,334.42, keeping $4,024.02 more for the same hours. Our <a href="/articles/how-much-is-a-5-percent-raise/">5%-raise guide</a> prices that move at any rate. Just remember the overtime rows assume those hours exist every week, with no slow season and no cap.</p>
+      </section>
+
+
+      <section class="article-section" id="real-schedules">
+        <h2>Two Real-World $55 Schedules Priced Out</h2>
+        <p>Tables assume tidy weeks. Real jobs are messier, so here are two patterns we priced in full.</p>
+        <p><strong>Three 12-hour shifts plus a pickup shift.</strong> Plenty of hospital and plant schedules run 36 hours a week. At $55 that base pays $102,960.00 gross. Add one extra 12-hour shift every other week, paid at the $82.50 overtime rate because it pushes those weeks past 40 hours: 26 shifts × 12 hours × $82.50 adds $25,740.00. The year totals $128,700.00 gross and $99,232.45 of federal-only take-home. You work an average of 42 hours a week, yet keep $9,922.05 more than the plain 40-hour year.</p>
+        <p><strong>A seasonal slowdown.</strong> Say work runs full-time for 44 weeks, then drops to 20 hours a week for 8 winter weeks. Gross is 44 × $2,200.00 plus 8 × $1,100.00, which is $105,600.00. Federal-only take-home is $83,119.60. That still beats a $100,000 salary by $3,939.60 kept, even though eight weeks were half-time. The lesson cuts both ways: a short slow season hurts less than people fear, but it costs $6,190.80 of take-home against the full year, so price it before you sign.</p>
       </section>
 
       <section class="article-section" id="good-salary">
         <h2>Is $55 an Hour a Good Wage?</h2>
-        <p>Against national benchmarks, $55 clears the bar comfortably. The median hourly wage is roughly $24.51 an hour, which annualizes to $50,980.80. So $55 sits $30.49 an hour, or 124.4%, above the median, worth $63,419.20 a year more than the median worker’s full-time gross. It also sits well above the 75th-percentile wage of $38.71 an hour (BLS, May 2025), which puts $55 in the top quarter of all U.S. wages, and it is 7.59 times the $7.25 federal minimum wage. Median full-time earnings tell the same story another way: at $1,251 a week (BLS, second quarter of 2026) the median full-time worker earns $65,052.00 a year, and $114,400.00 is 75.9% above that. By the usual “above median” test, $55 is good pay.</p>
-        <p>The test that matters more is the monthly one. Federal-only take-home is $7,442.53 a month, and the common 30% rent rule puts the rent budget at $2,232.76 a month on that figure. That’s comfortable in most mid-size cities and tight in the most expensive ones, and it is the reason the same wage feels different in different places. Run the 50/30/20 budget on that $7,442.53 and it splits into $3,721.27 for needs, $2,232.76 for wants, and $1,488.50 for savings and extra debt payments. That is a workable split, as long as the needs column is honest about state tax and health premiums. Two cautions before you decide. The $7,442.53 assumes a full 40-hour week all year with no unpaid weeks and no state tax, and it assumes no 401(k) or health premium comes off first. A 5% 401(k) contribution is $5,720.00 a year, which costs $4,461.60 of take-home after the $1,258.40 federal saving ($371.80 a month, $171.60 a biweekly check), as our <a href="/articles/how-does-a-401k-contribution-affect-your-paycheck/">401(k)-paycheck guide</a> prices in dollars. One milestone to keep in sight: $10,000 of spending money takes 232.88 take-home hours (5.82 weeks), not the 181.82 gross hours the rate alone suggests. Our <a href="/articles/how-much-is-54-an-hour-a-year/">$54-an-hour guide</a> and <a href="/articles/how-much-is-53-an-hour-a-year/">$53-an-hour guide</a> put the same benchmarks at their rates, so you can see where $55 sits on the whole ladder.</p>
+        <p>By national measures, yes, comfortably. The median hourly wage is about $24.51, or $50,980.80 over a full-time year. At $55 you earn $30.49 an hour more than that median, a 124.4% premium worth $63,419.20 a year. The rate also clears the 75th-percentile wage of $38.71 an hour (BLS, May 2025), putting it in the top quarter of U.S. wages, and it is 7.59 times the $7.25 federal minimum wage. Median full-time weekly earnings of $1,251 (BLS, second quarter of 2026) annualize to $65,052.00; $114,400.00 is 75.9% above that.</p>
+        <p>Monthly math is the better test. Federal-only take-home is $7,442.53, so the 30% rent rule allows $2,232.76 a month. That stretches well in most mid-size cities and feels tight in the priciest ones. A 50/30/20 split of the same $7,442.53 gives $3,721.27 for needs, $2,232.76 for wants, and $1,488.50 for savings or extra debt payments. Two cautions: the figure assumes 40 paid hours all year with no state tax, and no 401(k) or health premium has come out yet. Contributing 5% to a 401(k) sets aside $5,720.00 and lowers take-home by $4,461.60 after the $1,258.40 federal saving, as our <a href="/articles/how-does-a-401k-contribution-affect-your-paycheck/">401(k)-paycheck guide</a> shows. Saving $10,000 of spending money takes 232.88 take-home hours, about 5.82 weeks, not the 181.82 gross hours the rate alone suggests.</p>
       </section>
 
       <section class="article-section" id="how-to-use">
         <h2>How to Use the Calculator</h2>
-        <p>Here is how to run your own schedule in four steps:</p>
+        <p>Run your own version in four steps:</p>
         <ol>
-          <li><strong>Step 1 — Enter $55 as your rate</strong> in the hourly-to-salary calculator, with your real hours per week and paid weeks. Do not leave it at 52 by default if some of your weeks are unpaid.</li>
-          <li><strong>Step 2 — Try your schedule</strong> from the schedules table (20, 25, 30, 35, or 37.5 hours) to see the gross figure change before you compare offers. Watch the net-kept-per-hour column too, since it rises as hours fall.</li>
-          <li><strong>Step 3 — Add overtime</strong> in the overtime calculator if your role offers it, using the hours you verified, not the hours you hope for.</li>
-          <li><strong>Step 4 — Compare against a salary offer</strong> by annualizing both on paid weeks, then pricing benefits in dollars before you decide.</li>
+          <li><strong>Enter $55</strong> in the hourly-to-salary calculator, then set your real weekly hours and paid weeks. If some weeks are unpaid, do not leave the default at 52.</li>
+          <li><strong>Test your schedule</strong> against the table above: 20, 25, 30, 35, or 37.5 hours. Watch what each hour keeps, since shorter weeks keep more.</li>
+          <li><strong>Add overtime you can count on</strong> in the overtime calculator. Use confirmed hours, not hoped-for hours.</li>
+          <li><strong>Compare any salary offer</strong> on paid weeks first, then price benefits in dollars before deciding.</li>
         </ol>
         <p><a class="btn" href="/hourly-to-salary-calculator/">Run my numbers</a> <a class="btn" href="/overtime-calculator/">Add my overtime</a></p>
       </section>
@@ -292,13 +297,13 @@ export const article72 = {
       <section class="article-section" id="limitations">
         <h2>Limitations</h2>
         <ol>
-          <li><strong>Federal only unless stated:</strong> the take-home sketch uses 2026 federal rules for a single filer taking the $16,100 standard deduction. State and local taxes are excluded, so your actual take-home is lower in most states.</li>
-          <li><strong>Full-time year assumed:</strong> the $114,400.00 headline assumes 40 paid hours in all 52 weeks. Part-time hours, unpaid weeks, and seasonal gaps lower it, and the schedules and unpaid-weeks tables price exactly how much.</li>
-          <li><strong>Overtime is not guaranteed:</strong> the overtime sections assume those extra hours are actually there and paid at time and a half. Exempt workers get no overtime premium, and some employers cap overtime hours.</li>
-          <li><strong>The 22% bracket slice is exact for this rate only:</strong> the $47,900.00 figure depends on $114,400.00 of gross and the $16,100 standard deduction. A 401(k) contribution, a different filing status, or a second income changes where the bracket line falls. The 24% bracket starts at $105,700.00 of taxable income, or about $58.56 an hour on straight time, though five overtime hours a week already reach it at $55 an hour.</li>
-          <li><strong>Benefits are priced separately:</strong> the salary comparisons exclude health premiums, 401(k) matches, and paid time off unless we say otherwise in a note. A strong benefits package can flip the $110,000 row.</li>
-          <li><strong>Rounding:</strong> per-check figures are rounded to the cent, so multiplying a rounded monthly figure by 12 can differ from the annual figure by a few cents.</li>
-          <li><strong>Not tax or legal advice:</strong> these figures are 2026 federal estimates for a single filer taking the standard deduction, using the same method as the site’s other guides. Your employer’s payroll calendar, withholding elections, and benefit deductions change the figures.</li>
+          <li><strong>Federal only:</strong> take-home uses 2026 federal rules, a single filer, and the $16,100 standard deduction. State and local tax would lower it in most states.</li>
+          <li><strong>Full year assumed:</strong> $114,400.00 needs 40 paid hours in all 52 weeks. Shorter weeks and unpaid time reduce it; the tables above price each case.</li>
+          <li><strong>Overtime is not promised:</strong> extra hours must actually be offered and paid at time and a half. Exempt roles earn no premium, and some employers cap overtime.</li>
+          <li><strong>Bracket slice is rate-specific:</strong> the $47,900.00 figure follows from $114,400.00 gross and this deduction. A 401(k), another filing status, or a second income moves the line. The 24% bracket starts at $105,700.00 of taxable income.</li>
+          <li><strong>Benefits priced separately:</strong> salary comparisons exclude health premiums, matches, and paid time off unless a row says otherwise. A strong package can flip the $110,000 row.</li>
+          <li><strong>Rounding:</strong> per-check amounts are rounded to the cent, so multiplying back can differ by a few cents.</li>
+          <li><strong>Not advice:</strong> these are 2026 federal estimates using the same method as our other guides, not tax or legal advice.</li>
         </ol>
       </section>
 
@@ -318,7 +323,7 @@ export const article72 = {
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A $1 raise from here keeps exactly $1,463.28</strong>, flat from $32 an hour up to about $58.56 an hour, where the 24% bracket starts.</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Five overtime hours a week add $21,450</strong> a year ($135,850 total; $104,119.47 take-home). At $55 they push $14,050 of income into the 24% bracket, costing $3,372.00 — and one overtime hour a week already beats a $115,000 salary.</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$55 beats a $110,000 salary on take-home alone</strong>, $3,095.40 ahead, and the $110,000 salary’s 3% match now wins by only $204.60. The $115,000 line is just $422.10 away.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>One unpaid week costs $773.85 of take-home</strong>, less than a $1 raise is worth for the first time on this ladder, and even thirteen unpaid weeks still beat a $100,000 salary by $70.35. Compare on paid weeks and real hours, not the headline rate.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>One unpaid week costs $1,547.70 of take-home</strong>, slightly more than a $1 raise keeps, and six unpaid weeks still beat a $100,000 salary by $844.20. Compare on paid weeks and real hours, not the headline rate.</li>
           </ul>
         </div>
         <div class="methodology-box">
