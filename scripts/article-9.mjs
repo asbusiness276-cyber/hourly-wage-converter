@@ -10,7 +10,7 @@ export const article9 = {
   category: 'Payroll & Compensation',
   minutes: 14,
   datePublished: '2026-10-17',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-24',
   title: 'Biweekly vs Semi-Monthly Pay Differences',
   seoTitle: 'Biweekly vs Semi-Monthly Pay | Hourly Wage Converter',
   h1: 'Biweekly vs. Semi-Monthly Pay: What’s the Difference and Which Is Better?',
@@ -129,7 +129,7 @@ export const article9 = {
             </tr>
             <tr>
               <td><strong>FLSA Overtime Tracking</strong></td>
-              <td>Seamless (matches 7-day workweeks)</td>
+              <td>Simple (matches 7-day workweeks)</td>
               <td>Complex (splits workweeks across cycles)</td>
             </tr>
           </tbody>

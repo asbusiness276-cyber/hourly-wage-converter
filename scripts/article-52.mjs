@@ -4,7 +4,7 @@ export const article52 = {
   category: 'Calculation Guides',
   minutes: 12,
   datePublished: '2026-11-06',
-  dateModified: '2026-11-06',
+  dateModified: '2026-12-24',
   title: 'How Much Is a 5% Raise?',
   seoTitle: 'How Much Is a 5% Raise? Paycheck Math, Worked Out (2026)',
   h1: 'How Much Is a 5% Raise? The $2,410.50-a-Year Answer, Worked Out Line by Line',
@@ -47,7 +47,7 @@ export const article52 = {
     ],
     [
       'Does a 5% raise beat inflation?',
-      'At 3% inflation, yes. A 5% nominal raise is a 1.94% real raise, because $1.05 ÷ $1.03 − 1 = 1.94%. On a $60,000 salary the $63,000 new pay is worth $61,165.05 in today\'s dollars, a genuine $1,165.05 gain in purchasing power. At 5% inflation the same raise is exactly a wash, $1.05 ÷ $1.05 − 1 = 0%, and at 2.8% inflation, the 2026 cost-of-living pace, the real gain is 2.14%. The raise only improves your position when it clears the inflation rate, which is why the percentage alone never tells the whole story.'
+      'At 3% inflation, yes. A 5% nominal raise is a 1.94% real raise, because $1.05 ÷ $1.03 − 1 = 1.94%. On a $60,000 salary the $63,000 new pay is worth $61,165.05 in current dollars, a genuine $1,165.05 gain in purchasing power. At 5% inflation the same raise is exactly a wash, $1.05 ÷ $1.05 − 1 = 0%, and at 2.8% inflation, the 2026 cost-of-living pace, the real gain is 2.14%. The raise only improves your position when it clears the inflation rate, which is why the percentage alone never tells the whole story.'
     ],
     [
       'What is a 5% raise on $50,000?',
@@ -165,10 +165,10 @@ export const article52 = {
 
       <section class="article-section" id="inflation">
         <h2>Does a 5% Raise Beat Inflation?</h2>
-        <p>A raise is only a raise if it beats the rise in prices. The real raise, the gain in purchasing power, is the nominal raise divided by inflation, minus one. At 3% inflation, a 5% raise is $1.05 ÷ $1.03 − 1 = 1.94% in real terms. On a $60,000 salary, the $63,000 new pay is worth $63,000.00 ÷ 1.03 = $61,165.05 in today's dollars, a genuine $1,165.05 gain. At 5% inflation the same 5% raise is exactly a wash, $1.05 ÷ $1.05 − 1 = 0%, and at 2% inflation it is a 2.94% real raise. The table below prices the same 5% raise at four inflation rates, so you can see the break-even point at a glance:</p>
+        <p>A raise is only a raise if it beats the rise in prices. The real raise, the gain in purchasing power, is the nominal raise divided by inflation, minus one. At 3% inflation, a 5% raise is $1.05 ÷ $1.03 − 1 = 1.94% in real terms. On a $60,000 salary, the $63,000 new pay is worth $63,000.00 ÷ 1.03 = $61,165.05 in current dollars, a genuine $1,165.05 gain. At 5% inflation the same 5% raise is exactly a wash, $1.05 ÷ $1.05 − 1 = 0%, and at 2% inflation it is a 2.94% real raise. The table below prices the same 5% raise at four inflation rates, so you can see the break-even point at a glance:</p>
         <div class="table-wrap">
           <table class="pay-table">
-            <thead><tr><th>Inflation rate</th><th>Real raise</th><th>$63,000 in today\'s dollars</th><th>Real gain on $60,000</th><th>Verdict</th></tr></thead>
+            <thead><tr><th>Inflation rate</th><th>Real raise</th><th>$63,000 in current dollars</th><th>Real gain on $60,000</th><th>Verdict</th></tr></thead>
             <tbody>
               <tr><td>2%</td><td>2.94%</td><td>$61,764.71</td><td>$1,764.71</td><td>Clearly ahead</td></tr>
               <tr><td>2.8% (2026 COLA pace)</td><td>2.14%</td><td>$61,284.05</td><td>$1,284.05</td><td>Ahead</td></tr>
