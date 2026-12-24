@@ -4,7 +4,7 @@ export const article71 = {
   category: 'Hourly Wage Guides',
   minutes: 12,
   datePublished: '2026-11-13',
-  dateModified: '2026-11-13',
+  dateModified: '2026-12-24',
   title: 'How Much Is $54 an Hour a Year?',
   seoTitle: 'How Much Is $54 an Hour a Year? | Hourly Wage Converter',
   h1: '$54 an Hour Is How Much a Year? $112,320 Full-Time, Before Taxes',
@@ -21,6 +21,7 @@ export const article71 = {
     ['nearby-rates', '$54 vs Nearby Rates and Salaries'],
     ['bracket-slice', 'The $45,820 Slice: What the 22% Bracket Really Costs'],
     ['match-test', 'The $115,000 Test: One Overtime Hour a Week Beats a $115,000 Salary'],
+    ['real-schedules', 'Two Real-World $54 Schedules Priced Out'],
     ['good-salary', 'Is $54 an Hour a Good Wage?'],
     ['how-to-use', 'How to Use the Calculator'],
     ['limitations', 'Limitations'],
@@ -264,6 +265,14 @@ export const article71 = {
         <p>Step 8 is the flip this whole section is about. At $53 an hour, the $105,000 salary’s 3% match lost by only $536.34. At $54 the hourly job survives it by $1,999.62, a margin you can actually feel. Step 7 shows how far the $100,000 line has moved: the same match that put the salary $1,649.28 ahead at $49 an hour now leaves the hourly job $5,667.12 ahead. Steps 3 to 6 draw the unpaid-weeks line the same way. One unpaid week still leaves $7,147.56 of lead, two unpaid weeks leave $5,628.00, four unpaid weeks leave $2,588.88, and even five unpaid weeks leave $1,069.32, the first rate where five unpaid weeks still beat the six-figure salary. Step 9 is where the line moves to: against a $110,000 salary the same 3% match ($3,300.00) is enough, and then some. The salary’s total value of $89,515.00 beats the hourly job by $1,667.88. The $115,000 line is the next one to watch: the hourly job trails it by $1,885.38 of take-home, and only about 33 overtime hours a year, roughly 38 minutes a week, close it. One overtime hour a week already beats it by $1,077.76, and five overtime hours a week beat a $115,000 salary plus its 3% match by $9,248.73. The cheaper route to a bigger lead is usually the raise, not the hours. A 5% raise to $56.70 an hour is $117,936.00 gross and $91,797.98 of take-home, which is $3,950.86 kept for the same job, no extra hours at all. That is why the raise section of our <a href="/articles/how-much-is-a-5-percent-raise/">5%-raise guide</a> is the better next read if the $100,000 line is your target. One last honesty check before you compare offers: five overtime hours a week would push the year to $133,380.00 gross and $102,431.23 of take-home, but that is a 45-hour week, every week of the year, with no slow weeks and no cap on overtime. That is a different job than the occasional late finish. Our <a href="/articles/how-much-is-53-an-hour-a-year/">$53-an-hour guide</a> clears six figures by $10,240.00 on straight time alone, at $110,240.00 gross, and the $55-an-hour guide is the next rung up the ladder.</p>
       </section>
 
+
+      <section class="article-section" id="real-schedules">
+        <h2>Two Real-World $54 Schedules Priced Out</h2>
+        <p>Straight 40-hour weeks are the exception in plenty of $54 jobs. Two common patterns, priced in full:</p>
+        <p><strong>Four 10-hour days plus one overtime day a month.</strong> The base week still pays $2,160.00, so the year starts at $112,320.00. One extra 8-hour day each month is overtime at $81.00 an hour: 12 days × 8 hours × $81.00 adds $7,776.00. Gross reaches $120,096.00 and federal-only take-home $93,317.54. That is $5,470.42 more kept for twelve extra days, and it beats a $115,000 salary by $3,585.04 kept.</p>
+        <p><strong>Night-shift differential.</strong> Some employers add 10% for overnight hours. On a full 40-hour week that lifts the effective rate to $59.40 and gross to $123,552.00, with $95,713.79 kept after federal tax and FICA. The differential alone is worth $7,866.67 of take-home a year, more than five $1-an-hour raises keep. If you are choosing between a day job at $56 and nights at $54 plus 10%, the night job pays more; just confirm the differential covers all hours, not only the hours past midnight.</p>
+      </section>
+
       <section class="article-section" id="good-salary">
         <h2>Is $54 an Hour a Good Wage?</h2>
         <p>Against national benchmarks, $54 clears the bar comfortably. The median hourly wage is roughly $24.51 an hour, which annualizes to $50,980.80. So $54 sits $29.49 an hour, or 120.3%, above the median, worth $61,339.20 a year more than the median worker’s full-time gross. It also sits well above the 75th-percentile wage of $38.71 an hour (BLS, May 2025), which puts $54 in the top quarter of all U.S. wages, and it is 7.45 times the $7.25 federal minimum wage. Median full-time earnings tell the same story another way: at $1,251 a week (BLS, second quarter of 2026) the median full-time worker earns $65,052.00 a year, and $112,320.00 is 72.7% above that. By the usual “above median” test, $54 is good pay.</p>
@@ -274,9 +283,9 @@ export const article71 = {
         <h2>How to Use the Calculator</h2>
         <p>Here is how to run your own schedule in four steps:</p>
         <ol>
-          <li><strong>Step 1 — Enter $54 as your rate</strong> in the hourly-to-salary calculator, with your real hours per week and paid weeks. Do not leave it at 52 by default if some of your weeks are unpaid.</li>
+          <li><strong>Put $54 in the calculator</strong> with the hours you truly work and the weeks you are truly paid. Leaving paid weeks at 52 when some are unpaid inflates the answer.</li>
           <li><strong>Step 2 — Try your schedule</strong> from the schedules table (20, 25, 30, 35, or 37.5 hours) to see the gross figure change before you compare offers. Watch the net-kept-per-hour column too, since it rises as hours fall.</li>
-          <li><strong>Step 3 — Add overtime</strong> in the overtime calculator if your role offers it, using the hours you verified, not the hours you hope for.</li>
+          <li><strong>Price overtime separately</strong> if your role offers it, using confirmed hours rather than hoped-for hours.</li>
           <li><strong>Step 4 — Compare against a salary offer</strong> by annualizing both on paid weeks, then pricing benefits in dollars before you decide.</li>
         </ol>
         <p><a class="btn" href="/hourly-to-salary-calculator/">Run my numbers</a> <a class="btn" href="/overtime-calculator/">Add my overtime</a></p>
