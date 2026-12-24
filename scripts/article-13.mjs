@@ -4,7 +4,7 @@ export const article13 = {
   category: 'Hourly Wage Guides',
   minutes: 11,
   datePublished: '2026-10-23',
-  dateModified: '2026-11-03',
+  dateModified: '2026-12-24',
   title: 'Minimum Wage by State 2027',
   h1: 'Minimum Wage by State 2027: Complete List of New Rates',
   desc: 'Minimum wage by state for 2027: every state new rate, tipped wages, and big-city minimums in one complete table, plus what the changes mean for your pay.',
@@ -144,7 +144,7 @@ export const article13 = {
             <tr><td>Tennessee</td><td>$7.25 (no state law)</td><td>\u2014</td><td>$2.13</td></tr>
             <tr><td>Texas</td><td>$7.25</td><td>\u2014</td><td>$2.13</td></tr>
             <tr><td>Utah</td><td>$7.25</td><td>\u2014</td><td>$2.13</td></tr>
-            <tr><td>Vermont</td><td><em>Not announced yet</em> (2026: $14.42)</td><td>\u2014</td><td>\u2014</td></tr>
+            <tr><td>Vermont</td><td><strong>$14.91</strong></td><td>Jan 1, 2027</td><td>$7.46</td></tr>
             <tr><td>Virginia</td><td><strong>$13.75</strong></td><td>Jan 1, 2027</td><td>$2.13</td></tr>
             <tr><td>Washington</td><td><strong>$17.73</strong></td><td>Jan 1, 2027</td><td>No tip credit</td></tr>
             <tr><td>West Virginia</td><td>$8.75 (unchanged)</td><td>\u2014</td><td>$2.62</td></tr>
@@ -155,7 +155,7 @@ export const article13 = {
           </tbody>
         </table>
       </div>
-      <p class=\"caption\">Bold means new or increased for 2027. Tipped figures are the cash wage before tip credit, and Connecticut shows restaurant/hotel vs. bartender rates. Oregon announces by April 30, 2027, and Vermont\u2019s 2027 figure is expected any day.</p>
+      <p class=\"caption\">Bold means new or increased for 2027. Tipped figures are the cash wage before tip credit, and Connecticut shows restaurant/hotel vs. bartender rates. Oregon announces by April 30, 2027. Vermont\u2019s 2027 rate was announced by the Vermont Department of Labor on November 9, 2026.</p>
 
       <img src=\"/assets/images/ui-minimum-wage-vs-federal-2027.webp\" alt=\"Infographic: 20 states remain at the $7.25 federal minimum wage in 2027 while 30 states plus Washington D.C. set higher rates\" width=\"800\" height=\"450\" loading=\"lazy\">
 
@@ -227,7 +227,7 @@ export const article13 = {
       <!-- Section: Limitations -->
       <h2 id=\"limitations\">Limitations</h2>
       <ol>
-        <li><strong>Rates are a snapshot:</strong> every figure here was verified in October 2026. Oregon and Vermont had not announced 2027 rates yet, and Washington, D.C. adjusts again mid-2027, so confirm your rate before relying on it.</li>
+        <li><strong>Rates are a snapshot:</strong> every figure here was re-verified in December 2026. Oregon had not announced its July 2027 rate yet, and Washington, D.C. adjusts again mid-2027, so confirm your rate before relying on it.</li>
         <li><strong>Local rates can override the table:</strong> dozens of cities and counties set higher minimums than their states, and only the highest confirmed ones are listed here. Your local ordinance is the one that legally applies where you work.</li>
         <li><strong>Tipped work follows different numbers:</strong> tip credits and cash wages vary by state, and eight states require the full minimum before tips, so the headline rate isn\u2019t the whole story for tipped workers.</li>
         <li><strong>Not every job is covered the same way:</strong> small-employer thresholds, youth and training wages, certain industries, and federal-contractor rates can follow different schedules than the statewide figure.</li>
@@ -261,7 +261,7 @@ export const article13 = {
           </li>
           <li>
             <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"m5 12 4 4L19 6\"/></svg>
-            <span><strong>Bookmark this page:</strong> Oregon, Vermont, and several big cities had not announced 2027 rates as of October 2026. This table will be updated as they land.</span>
+            <span><strong>Bookmark this page:</strong> Oregon and several big cities had not announced 2027 rates as of December 2026. This table will be updated as they land.</span>
           </li>
         </ul>
       </div>
@@ -278,7 +278,7 @@ export const article13 = {
       <!-- Calculation Methodology Box (E-E-A-T Transparency) -->
       <div class=\"methodology-box\">
         <h3>Calculation Methodology &amp; Sources</h3>
-        <p>State rates were checked in October 2026 against state labor department announcements, official 2027 wage schedules, and the Federal Register (federal contractor rates). Annual-pay figures use 40 hours \u00d7 52 weeks ($17.73 \u00d7 2,080 = $36,878; $15.00 \u00d7 2,080 = $31,200; $7.25 \u00d7 2,080 = $15,080), gross pay before taxes and deductions. Oregon and Vermont 2027 rates were still unannounced at verification time, and several city 2027 rates were too. This article is general education, not legal or tax advice. To model the paycheck a 2027 rate produces, use our <a href=\"/paycheck-calculator/\">Paycheck Calculator</a> or browse the <a href=\"/calculators/\">Calculator Directory</a>.</p>
+        <p>State rates were re-checked in December 2026 against state labor department announcements, official 2027 wage schedules, and the Federal Register (federal contractor rates). Annual-pay figures use 40 hours \u00d7 52 weeks ($17.73 \u00d7 2,080 = $36,878; $15.00 \u00d7 2,080 = $31,200; $7.25 \u00d7 2,080 = $15,080), gross pay before taxes and deductions. Oregon\u2019s July 2027 rate was still unannounced at verification time, and several city 2027 rates were too. Vermont\u2019s $14.91 rate and $7.46 tipped wage come from the Vermont Department of Labor announcement of November 9, 2026. This article is general education, not legal or tax advice. To model the paycheck a 2027 rate produces, use our <a href=\"/paycheck-calculator/\">Paycheck Calculator</a> or browse the <a href=\"/calculators/\">Calculator Directory</a>.</p>
       </div>
       <h2>3 Things to Remember</h2>
       <ol>
