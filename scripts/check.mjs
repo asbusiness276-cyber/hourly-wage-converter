@@ -140,4 +140,13 @@ for(const url of ['/hourly-to-salary-calculator/','/salary-to-hourly-calculator/
   assert.ok(routes.some(route=>route.url===url),`Requested core path ${url}`);
   const html=fs.readFileSync(path.join(root,url,'index.html'),'utf8');assert.ok(html.includes('Calculate '));assert.ok(html.includes('data-copy-results'));assert.ok(html.includes('data-edit-schedule'));
 }
+// Embed widget: landing in sitemap with snippet + credit link; widget page
+// noindex, canonical to the main calculator, credit link, $25x40 default.
+const embedLanding=fs.readFileSync(path.join(root,'embed/index.html'),'utf8');
+assert.ok(embedLanding.includes('embed-snippet')&&embedLanding.includes('/embed/hourly-to-salary/')&&embedLanding.includes('Hourly wage calculator by'));
+const embedWidget=fs.readFileSync(path.join(root,'embed/hourly-to-salary/index.html'),'utf8');
+assert.ok(embedWidget.includes('noindex')&&embedWidget.includes('rel="canonical" href="https://hourlywageconverter.com/hourly-to-salary-calculator/"'));
+assert.ok(embedWidget.includes('target="_blank" rel="noopener"')&&embedWidget.includes('$52,000.00')&&embedWidget.includes("$44,030.00"));
+const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+assert.ok(sitemap.includes('/embed/</loc>')&&!sitemap.includes('/embed/hourly-to-salary/'));
 console.log(`Checked gross-pay formulas and edge cases; ${routes.length} pages; ${links} local links and assets; unique IDs, H1s, descriptions, and canonicals.`);

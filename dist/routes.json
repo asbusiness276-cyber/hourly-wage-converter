@@ -97,7 +97,7 @@
   {
     "url": "/calculators/",
     "title": "Wage & Salary Calculators",
-    "lastmod": "2026-11-07"
+    "lastmod": "2026-12-30"
   },
   {
     "url": "/hourly/15-an-hour/",
@@ -638,5 +638,10 @@
     "url": "/federal-tax-brackets-2027/",
     "title": "2027 Federal Tax Brackets",
     "lastmod": "2026-12-24"
+  },
+  {
+    "url": "/embed/",
+    "title": "Free Embeddable Hourly Wage Calculator",
+    "lastmod": "2026-12-30"
   }
 ]
