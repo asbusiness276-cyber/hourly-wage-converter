@@ -35,4 +35,4 @@
 
 ## Notes
 
-All figures on this site use 2026 federal rules — the 2026 federal income tax brackets, the $16,100 single-filer standard deduction, and FICA (Social Security wage base $184,500 for 2026). Calculator results are gross pay estimates before taxes and deductions unless a page states otherwise.
+Calculator figures on this site use 2027 federal rules — the 2027 federal income tax brackets, the $16,600 single-filer standard deduction, and FICA (Social Security wage base $192,300 for 2027). Guide figures are labeled with the tax year they use. Calculator results are gross pay estimates before taxes and deductions unless a page states otherwise.

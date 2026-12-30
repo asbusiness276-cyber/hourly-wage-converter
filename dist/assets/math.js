@@ -33,7 +33,8 @@ export function convert(input) {
   return {...s,amount,period:input.period,hourly,daily:hourly*s.hours,weekly:annual/s.paidWeeks,biweekly:annual/s.paidWeeks*2,semimonthly:annual/24,monthly:annual/12,quarterly:annual/4,annual,minute:hourly/60,second:hourly/3600,baseAnnual,overtimeAnnual,overtimeHours,multiplier,annualHours:s.hoursWeek*s.paidWeeks,effectiveHourly:annual/((s.hoursWeek+overtimeHours)*s.paidWeeks),takeHomeAnnual:th.takeHome,takeHomeMonthly:th.takeHome/12,takeHomeBiweekly:th.takeHome/26,federalTax:th.federal,ficaTax:th.fica};
 }
 export const payFrequencies={weekly:52,biweekly:26,semimonthly:24,monthly:12,quarterly:4,annual:1};
-export const STATE_TAX_2026 = {
+// State rates carried over from 2026 (not re-verified state-by-state for 2027).
+export const STATE_TAX_2027 = {
   AK: null, FL: null, NV: null, NH: null, SD: null, TN: null, TX: null, WY: null, WA: null,
   AZ: { sd: [16100, 32200], single: [[Infinity, 2.5]], mfj: [[Infinity, 2.5]] },
   CO: { sd: [16100, 32200], single: [[Infinity, 4.4]], mfj: [[Infinity, 4.4]] },
@@ -79,7 +80,7 @@ export const STATE_TAX_2026 = {
   DC: { sd: [16100, 32200], single: [[10000, 4], [40000, 6], [60000, 6.5], [250000, 8.5], [500000, 9.25], [1000000, 9.75], [Infinity, 10.75]], mfj: [[10000, 4], [40000, 6], [60000, 6.5], [250000, 8.5], [500000, 9.25], [1000000, 9.75], [Infinity, 10.75]] },
 };
 export function stateTax(code, filingStatus, annualWages) {
-  const entry = STATE_TAX_2026[code];
+  const entry = STATE_TAX_2027[code];
   if (!entry) return 0;
   const sd = entry.sd[filingStatus === "married" ? 1 : 0];
   const brackets = filingStatus === "married" ? entry.mfj : entry.single;
@@ -181,9 +182,9 @@ export function retirementImpact(input) {
   const filingStatus = input.filingStatus === 'married' ? 'married' : 'single';
   const state = input.state || '';
   const grossPerCheck = annual / periods;
-  // IRS 2026 employee elective-deferral limit (Notice 2025-67); catch-ups not modeled.
+  // IRS 2027 employee elective-deferral limit (Notice 2026-66); catch-ups not modeled.
   const rawAnnualContribution = annual * pct / 100;
-  const annualContribution = Math.min(rawAnnualContribution, 24500);
+  const annualContribution = Math.min(rawAnnualContribution, 25500);
   const contributionPerCheck = annualContribution / periods;
   const matchablePerCheck = Math.min(contributionPerCheck, grossPerCheck * matchUpTo / 100);
   const matchPerCheck = matchablePerCheck * matchPct / 100;
@@ -197,7 +198,7 @@ export function retirementImpact(input) {
   const ficaWith = ficaFull.total / periods;
   const stateWith = stateTax(state, filingStatus, reducedAnnual) / periods;
   const takeHomeWith = grossPerCheck - contributionPerCheck - federalWith - ficaWith - stateWith;
-  return {annual, periods, grossPerCheck, percent: pct, annualContribution, contributionPerCheck, matchPercent: matchPct, matchUpTo, matchPerCheck, annualMatch: matchPerCheck * periods, federalPerCheck: federalWith, ficaPerCheck: ficaWith, statePerCheck: stateWith, takeHomeWith, takeHomeWithout: base.takeHome, reductionPerCheck: base.takeHome - takeHomeWith, taxSavedPerCheck: (base.federalPerCheck + base.statePerCheck) - (federalWith + stateWith), atLimit: rawAnnualContribution > 24500, filingStatus, state};
+  return {annual, periods, grossPerCheck, percent: pct, annualContribution, contributionPerCheck, matchPercent: matchPct, matchUpTo, matchPerCheck, annualMatch: matchPerCheck * periods, federalPerCheck: federalWith, ficaPerCheck: ficaWith, statePerCheck: stateWith, takeHomeWith, takeHomeWithout: base.takeHome, reductionPerCheck: base.takeHome - takeHomeWith, taxSavedPerCheck: (base.federalPerCheck + base.statePerCheck) - (federalWith + stateWith), atLimit: rawAnnualContribution > 25500, filingStatus, state};
 }
 export const dailyOvertimeRules={
   federal:{label:'Federal',daily:null,double:null,seventh:false,note:'Weekly 40-hour rule only.'},
@@ -282,7 +283,15 @@ export function freelance(input) {
   return {revenue,billableHours:hours*weeks,rate,dayRate:rate*8,retainer:revenue/12,income,expenses,reserve:income/(1-tax)-income,profit:revenue*margin};
 }
 
-// 2026 federal figures (IRS Revenue Procedure 2025-32). Federal only; state tax excluded.
+// 2027 federal figures (IRS Revenue Procedure 2026-35). Federal only; state tax excluded.
+// Social Security wage base: SSA contribution and benefit base for 2027.
+export const STANDARD_DEDUCTION_2027={single:16600,married:33200};
+export const FEDERAL_BRACKETS_2027={
+  single:[[12800,0.10],[52025,0.12],[109125,0.22],[208325,0.24],[264550,0.32],[661375,0.35],[Infinity,0.37]],
+  married:[[25600,0.10],[104050,0.12],[218250,0.22],[416650,0.24],[529100,0.32],[793650,0.35],[Infinity,0.37]]
+};
+export const SOCIAL_SECURITY_WAGE_BASE_2027=192300;
+// 2026 figures kept for the 2026 brackets reference page (IRS Rev. Proc. 2025-32).
 export const STANDARD_DEDUCTION_2026={single:16100,married:32200};
 export const FEDERAL_BRACKETS_2026={
   single:[[12400,0.10],[50400,0.12],[105700,0.22],[201775,0.24],[256225,0.32],[640600,0.35],[Infinity,0.37]],
@@ -290,7 +299,7 @@ export const FEDERAL_BRACKETS_2026={
 };
 export const SOCIAL_SECURITY_WAGE_BASE_2026=184500;
 export function federalTax(taxable, filingStatus='single') {
-  const brackets=FEDERAL_BRACKETS_2026[filingStatus]||FEDERAL_BRACKETS_2026.single;
+  const brackets=FEDERAL_BRACKETS_2027[filingStatus]||FEDERAL_BRACKETS_2027.single;
   const t=nonnegative(taxable,'Taxable income');
   let tax=0, prev=0;
   for (const [limit,rate] of brackets) {
@@ -302,14 +311,14 @@ export function federalTax(taxable, filingStatus='single') {
 }
 export function ficaTax(wages) {
   const w=nonnegative(wages,'Wages');
-  const socialSecurity=0.062*Math.min(w,SOCIAL_SECURITY_WAGE_BASE_2026);
+  const socialSecurity=0.062*Math.min(w,SOCIAL_SECURITY_WAGE_BASE_2027);
   const medicare=0.0145*w;
   const additional=0.009*Math.max(0,w-200000);
   return {socialSecurity,medicare,additional,total:socialSecurity+medicare+additional};
 }
 export function takeHome(gross, filingStatus='single') {
   const g=nonnegative(gross,'Gross pay');
-  const std=STANDARD_DEDUCTION_2026[filingStatus]||STANDARD_DEDUCTION_2026.single;
+  const std=STANDARD_DEDUCTION_2027[filingStatus]||STANDARD_DEDUCTION_2027.single;
   const taxable=Math.max(0,g-std);
   const federal=federalTax(taxable,filingStatus);
   const fica=ficaTax(g);
@@ -352,16 +361,16 @@ export function tenure(input){
   return {years:y,months:m,days:d,totalDays,weeks,weeksRemainder,nextAnniversary:ann.toISOString().slice(0,10),nextAnniversaryDisplay:fmt(ann),daysToAnniversary,breakdown:`${pl(y,'year')}, ${pl(m,'month')}, ${pl(d,'day')}`};
 }
 
-// Bonus withholding (IRS Publication 15 (2026), Section 7 — supplemental wages).
+// Bonus withholding (IRS Publication 15 (2027), Section 7 — supplemental wages).
 // Flat (percentage) method: 22% up to $1,000,000 of supplemental wages from one
 // employer in the calendar year, 37% (mandatory) on the part above $1,000,000.
 // Aggregate method: bonus added to one regular paycheck, withheld through the
-// Pub 15-T percentage method (annualized 2026 brackets + standard deduction,
+// Pub 15-T percentage method (annualized 2027 brackets + standard deduction,
 // standard Form W-4, no Steps 2–4 adjustments); the part of the bonus above
 // the $1M tier is still withheld at the mandatory 37%.
-export const SUPPLEMENTAL_FLAT_RATE_2026=0.22;
-export const SUPPLEMENTAL_TOP_RATE_2026=0.37;
-export const SUPPLEMENTAL_THRESHOLD_2026=1000000;
+export const SUPPLEMENTAL_FLAT_RATE_2027=0.22;
+export const SUPPLEMENTAL_TOP_RATE_2027=0.37;
+export const SUPPLEMENTAL_THRESHOLD_2027=1000000;
 const round2=(n)=>Math.round((n+Number.EPSILON)*100)/100;
 export function bonusTax(input){
   const bonus=positive(input.bonus,'Bonus amount');
@@ -376,20 +385,20 @@ export function bonusTax(input){
   const filingStatus=input.filingStatus==='married'?'married':'single';
   // A pre-tax 401(k) deferral reduces the federal withholding base, never the FICA base.
   const federalBase=bonus-deferral;
-  const room=Math.max(0,SUPPLEMENTAL_THRESHOLD_2026-priorSupplemental);
+  const room=Math.max(0,SUPPLEMENTAL_THRESHOLD_2027-priorSupplemental);
   const overBase=Math.max(0,federalBase-room);
   const underBase=federalBase-overBase;
-  const federal37=round2(SUPPLEMENTAL_TOP_RATE_2026*overBase);
+  const federal37=round2(SUPPLEMENTAL_TOP_RATE_2027*overBase);
   let federalUnder;
   if(method==='aggregate'){
     if(!(input.payFrequency in payFrequencies))throw new Error('Choose a valid pay frequency.');
     const periods=payFrequencies[input.payFrequency];
     const regular=positive(input.regularPay,'Regular paycheck');
-    const std=STANDARD_DEDUCTION_2026[filingStatus];
+    const std=STANDARD_DEDUCTION_2027[filingStatus];
     const withhold=(perCheck)=>federalTax(Math.max(0,perCheck*periods-std),filingStatus)/periods;
     federalUnder=round2(Math.max(0,withhold(regular+underBase)-withhold(regular)));
   }else{
-    federalUnder=round2(SUPPLEMENTAL_FLAT_RATE_2026*underBase);
+    federalUnder=round2(SUPPLEMENTAL_FLAT_RATE_2027*underBase);
   }
   const federal=round2(federalUnder+federal37);
   // FICA on the bonus = FICA on (wages + bonus) minus FICA on wages alone, so the
