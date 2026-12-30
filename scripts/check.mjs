@@ -39,29 +39,29 @@ close(stateTax('MS','single',20000),308);
 close(stateTax('AL','single',20000),810);
 close(stateTax('KS','single',40000),1943.441);
 assert.equal(paycheck({...pc,state:'CA'}).statePerCheck.toFixed(2),'48.12');
-assert.equal(paycheck({...pc,state:'CA'}).takeHome.toFixed(2),'1642.73');
-assert.equal(paycheck({...pc,state:'TX'}).takeHome.toFixed(2),'1690.85');
+assert.equal(paycheck({...pc,state:'CA'}).takeHome.toFixed(2),'1645.34');
+assert.equal(paycheck({...pc,state:'TX'}).takeHome.toFixed(2),'1693.46');
 assert.ok(fs.readFileSync('dist/paycheck-calculator/index.html','utf8').includes('name="state"'));
 assert.equal(paycheck({...pc,bonus:150,otherDeductions:200}).adjusted,1950);
 assert.equal(paycheck({...pc,weeks:50}).gross,50000/26);
 // W-4 Step 4(c) extra withholding — flat amount added to federal tax per check,
 // FICA/state unchanged; take-home falls by exactly the extra amount.
-assert.equal(paycheck({...pc,extraWithholding:100}).takeHome.toFixed(2),'1590.85');
-assert.equal(paycheck({...pc,extraWithholding:100}).federalAnnual,6660);
-assert.equal(paycheck({...pc,extraWithholding:100}).federalBasePerCheck.toFixed(2),'156.15');
-assert.equal(paycheck({...pc,payFrequency:'weekly',extraWithholding:250}).takeHome.toFixed(2),'595.42');
+assert.equal(paycheck({...pc,extraWithholding:100}).takeHome.toFixed(2),'1593.46');
+assert.equal(paycheck({...pc,extraWithholding:100}).federalAnnual,6592);
+assert.equal(paycheck({...pc,extraWithholding:100}).federalBasePerCheck.toFixed(2),'153.54');
+assert.equal(paycheck({...pc,payFrequency:'weekly',extraWithholding:250}).takeHome.toFixed(2),'596.73');
 assert.throws(()=>paycheck({...pc,extraWithholding:2000}));
 assert.throws(()=>paycheck({...pc,extraWithholding:-5}));
 assert.ok(fs.readFileSync('dist/paycheck-calculator/index.html','utf8').includes('name="extraWithholding"'));
 assert.throws(()=>paycheck({...pc,preTax:2001}));assert.throws(()=>paycheck({...pc,payFrequency:'daily'}));assert.throws(()=>paycheck({...pc,hoursWeek:0}));assert.throws(()=>paycheck({...pc,overtimeHours:129}));
 assert.equal(overtime({rate:25,regular:40,extra:10,multiplier:2.25,weeks:52}).total,1562.5);
-// 2026 federal take-home engine (IRS Rev. Proc. 2025-32) — cross-checked against published after-tax articles.
-assert.equal(federalTax(0),0);close(federalTax(12400),1240);close(federalTax(56700),7186);close(federalTax(83900),13170);
-close(ficaTax(60000).total,4590);close(ficaTax(250000).total,15514);close(ficaTax(250000).socialSecurity,11439);
-close(takeHome(72800,'single').takeHome,60044.80);close(takeHome(60000,'single').takeHome,50390);close(takeHome(100000,'single').takeHome,79180);close(takeHome(52000,'single').takeHome,43962);close(takeHome(100000,'married').takeHome,84710);
-close(convert({...base}).takeHomeAnnual,43962);
+// 2027 federal take-home engine (IRS Rev. Proc. 2026-35; SSA 2027 wage base $192,300).
+assert.equal(federalTax(0),0);close(federalTax(12800),1280);close(federalTax(56700),7015.50);close(federalTax(83900),12999.50);
+close(ficaTax(60000).total,4590);close(ficaTax(250000).total,15997.60);close(ficaTax(250000).socialSecurity,11922.60);
+close(takeHome(72800,'single').takeHome,60325.30);close(takeHome(60000,'single').takeHome,50458);close(takeHome(100000,'single').takeHome,79460.50);close(takeHome(52000,'single').takeHome,44030);close(takeHome(100000,'married').takeHome,84846);
+close(convert({...base}).takeHomeAnnual,44030);
 const pcTH={period:'hourly',amount:25,hoursWeek:40,weeks:52,overtimeHours:0,multiplier:1.5,payFrequency:'biweekly',preTax:0,postTax:0,otherDeductions:0,bonus:0};
-close(paycheck(pcTH).takeHome,2000-(4060+3978)/26);close(paycheck({...pcTH,preTax:100}).takeHome,1900-(3748+3779.10)/26);close(paycheck({...pcTH,filingStatus:'married'}).takeHome,2000-(1980+3978)/26);
+close(paycheck(pcTH).takeHome,2000-(3992+3978)/26);close(paycheck({...pcTH,preTax:100}).takeHome,1900-(3680+3779.10)/26);close(paycheck({...pcTH,filingStatus:'married'}).takeHome,2000-(1880+3978)/26);
 // Daily overtime by state — per-day hours + rule. Vectors hand-checked against the
 // published rules (CA Labor Code §510; AK AS 23.10.060; CO COMPS Order #40 Rule 4.1;
 // NV NRS 608.140, $18 = 1.5× the $12.00 minimum wage; OR ORS 652.020/653.265 manufacturing).
@@ -101,15 +101,15 @@ const rpT=raise({current:60000,raiseMode:'percent',raisePercent:10,hours:8,days:
 const coT=compare({a:{salary:60000,bonus:2000,match:5,health:200,hours:40,pto:2,commute:5},b:{salary:65000,bonus:0,hours:45,pto:3,commute:5}});close(coT.a.effective,62600/2250);assert.equal(coT.a.totalComp,65000);
 close(freelance({income:60000,expenses:6000,hours:25,weeks:48,tax:25,margin:10}).dayRate,79.62962962962963*8);
 close(freelance({income:60000,expenses:6000,hours:25,weeks:48,tax:25,margin:10}).retainer,7962.962962962963);
-// Bonus Tax Calculator — IRS Pub 15 (2026) Section 7 vectors (build spec 2026-11-07).
+// Bonus Tax Calculator — IRS Pub 15 (2027) Section 7 vectors.
 const bt1=bonusTax({bonus:5000});close(bt1.federal,1100);close(bt1.fica,382.50);close(bt1.takeHome,3517.50);
 const bt2=bonusTax({bonus:1000});close(bt2.federal,220);close(bt2.fica,76.50);close(bt2.takeHome,703.50);
 const bt3=bonusTax({bonus:10000});close(bt3.federal,2200);close(bt3.fica,765);close(bt3.takeHome,7035);
-const bt4=bonusTax({bonus:1500000});close(bt4.federal,405000);close(bt4.socialSecurity,11439);close(bt4.medicare,21750);close(bt4.additionalMedicare,11700);close(bt4.federalUnder,220000);close(bt4.federal37,185000);
-const bt5=bonusTax({bonus:10000,ytdWages:180000});close(bt5.socialSecurity,279);close(bt5.medicare,145);close(bt5.federal,2200);close(bt5.takeHome,7376);
+const bt4=bonusTax({bonus:1500000});close(bt4.federal,405000);close(bt4.socialSecurity,11922.60);close(bt4.medicare,21750);close(bt4.additionalMedicare,11700);close(bt4.federalUnder,220000);close(bt4.federal37,185000);
+const bt5=bonusTax({bonus:10000,ytdWages:180000});close(bt5.socialSecurity,620);close(bt5.medicare,145);close(bt5.federal,2200);close(bt5.takeHome,7035);
 const bt6=bonusTax({bonus:10000,deferral:1000});close(bt6.federal,1980);close(bt6.fica,765);close(bt6.takeHome,6255);
 const bt7=bonusTax({bonus:200000,priorSupplemental:900000});close(bt7.federal,59000);close(bt7.federalUnder,22000);close(bt7.federal37,37000);
-const bt8=bonusTax({bonus:10000,method:'aggregate',regularPay:2000,payFrequency:'biweekly',filingStatus:'single'});close(bt8.federal,2625.93);close(bt8.takeHome,6609.07);
+const bt8=bonusTax({bonus:10000,method:'aggregate',regularPay:2000,payFrequency:'biweekly',filingStatus:'single'});close(bt8.federal,2582.87);close(bt8.takeHome,6652.13);
 assert.throws(()=>bonusTax({bonus:0}));assert.throws(()=>bonusTax({bonus:10000001}));assert.throws(()=>bonusTax({bonus:5000,ytdWages:-1}));assert.throws(()=>bonusTax({bonus:5000,priorSupplemental:-1}));assert.throws(()=>bonusTax({bonus:5000,deferral:5001}));assert.throws(()=>bonusTax({bonus:5000,stateRate:16}));assert.throws(()=>bonusTax({bonus:5000,method:'aggregate',payFrequency:'daily',regularPay:2000}));
 assert.ok(fs.readFileSync('dist/calculators/bonus-tax/index.html','utf8').includes('$3,517.50'));
 const root=path.resolve(import.meta.dirname,'../dist');

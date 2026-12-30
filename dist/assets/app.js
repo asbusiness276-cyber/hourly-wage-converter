@@ -1,4 +1,4 @@
-import {convert,overtime,raise,compare,freelance,paycheck,reversePaycheck,timeCard,retirementImpact,tenure,paydayFinder,bonusTax,dailyOvertimeRules} from './math.js?v=4.1';
+import {convert,overtime,raise,compare,freelance,paycheck,reversePaycheck,timeCard,retirementImpact,tenure,paydayFinder,bonusTax,dailyOvertimeRules} from './math.js?v=4.2';
 
 const currency=(n,d=2)=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:d,maximumFractionDigits:d}).format(n);
 const num=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(n);
