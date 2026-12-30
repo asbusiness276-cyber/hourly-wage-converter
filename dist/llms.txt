@@ -19,6 +19,7 @@
 - [Work Tenure Calculator](https://hourlywageconverter.com/calculators/tenure/): Measure work tenure from a start date to today or any end date.
 - [Payday & Three-Paycheck-Month Finder](https://hourlywageconverter.com/calculators/payday-finder/): Find your next payday and the months with an extra check.
 - [Bonus Tax Calculator](https://hourlywageconverter.com/calculators/bonus-tax/): See what a bonus pays after 22% federal withholding and FICA.
+- [Embed the calculator](https://hourlywageconverter.com/embed/): Free embeddable hourly wage calculator widget for blogs, HR, and finance sites — one copy-and-paste iframe snippet, no sign-up.
 
 ## Top Guides
 

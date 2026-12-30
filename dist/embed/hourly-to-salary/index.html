@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hourly Wage Calculator</title><meta name="description" content="Turn an hourly rate into annual, monthly, biweekly, and weekly gross pay, with a 2027 federal take-home estimate."><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://hourlywageconverter.com/hourly-to-salary-calculator/"><style>
+*{box-sizing:border-box}body{margin:0;padding:14px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f8fafc;color:#0f172a}
+.card{max-width:452px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px 20px 14px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
+h1{font-size:19px;margin:0 0 4px}.sub{font-size:13px;color:#64748b;margin:0 0 16px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:13px;font-weight:600;color:#334155}
+input{width:100%;margin-top:6px;padding:10px 12px;font-size:16px;border:1px solid #cbd5e1;border-radius:9px;color:#0f172a;background:#fff}
+input:focus{outline:2px solid #077ec8;outline-offset:1px;border-color:#077ec8}
+.annual{margin:18px 0 4px;text-align:center}.annual span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#64748b}
+.annual strong{font-size:34px;color:#ee3524}.annual small{display:block;font-size:13px;color:#64748b}
+.rows{margin:14px 0 0;border-top:1px solid #e2e8f0}.row{display:flex;justify-content:space-between;padding:9px 2px;border-bottom:1px solid #f1f5f9;font-size:15px}
+.row span{color:#475569}.row strong{font-variant-numeric:tabular-nums}
+.note{font-size:12px;line-height:1.5;color:#64748b;margin:12px 0 0}
+.credit{font-size:13px;text-align:center;margin:14px 0 2px;color:#475569}.credit a{color:#077ec8;font-weight:600;text-decoration:none}.credit a:hover{text-decoration:underline}
+</style></head><body><div class="card"><h1>Hourly Wage Calculator</h1><p class="sub">What your hourly rate adds up to over a year.</p><div class="fields"><label>Hourly rate ($)<input id="rate" type="number" value="25" min="0" step="any" inputmode="decimal"></label><label>Hours per week<input id="hours" type="number" value="40" min="0" max="168" step="any" inputmode="decimal"></label></div><div class="annual"><span>Annual gross pay</span><strong id="out-annual">$52,000.00</strong><small>before tax, 52 paid weeks</small></div><div class="rows"><div class="row"><span>Monthly</span><strong id="out-monthly">$4,333.33</strong></div><div class="row"><span>Biweekly</span><strong id="out-biweekly">$2,000.00</strong></div><div class="row"><span>Weekly</span><strong id="out-weekly">$1,000.00</strong></div><div class="row"><span>Est. take-home / year</span><strong id="out-takehome">$44,030.00</strong></div></div><p class="note">Gross pay before tax. Take-home is an estimate for a single filer using 2027 federal brackets, the $16,600 standard deduction, and Social Security and Medicare. State tax is not included.</p><p class="credit">Hourly wage calculator by <a href="https://hourlywageconverter.com/" target="_blank" rel="noopener">HourlyWageConverter.com</a></p></div><script type="module">
+import {convert} from '/assets/math.js?v=4.2';
+const fmt=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+const rate=document.getElementById('rate'),hours=document.getElementById('hours');
+const out={annual:document.getElementById('out-annual'),monthly:document.getElementById('out-monthly'),biweekly:document.getElementById('out-biweekly'),weekly:document.getElementById('out-weekly'),takehome:document.getElementById('out-takehome')};
+function update(){try{const r=convert({period:'hourly',amount:Number(rate.value),hoursWeek:Number(hours.value),days:7,weeks:52,unpaid:0});out.annual.textContent=fmt.format(r.annual);out.monthly.textContent=fmt.format(r.monthly);out.biweekly.textContent=fmt.format(r.biweekly);out.weekly.textContent=fmt.format(r.weekly);out.takehome.textContent=fmt.format(r.takeHomeAnnual);}catch(e){for(const k in out)out[k].textContent='—';}}
+rate.addEventListener('input',update);hours.addEventListener('input',update);update();
+</script></body></html>
