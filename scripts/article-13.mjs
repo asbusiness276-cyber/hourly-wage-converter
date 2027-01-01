@@ -4,7 +4,7 @@ export const article13 = {
   category: 'Hourly Wage Guides',
   minutes: 11,
   datePublished: '2026-10-23',
-  dateModified: '2026-12-24',
+  dateModified: '2027-01-01',
   title: 'Minimum Wage by State 2027',
   h1: 'Minimum Wage by State 2027: Complete List of New Rates',
   desc: 'Minimum wage by state for 2027: every state new rate, tipped wages, and big-city minimums in one complete table, plus what the changes mean for your pay.',
@@ -37,7 +37,7 @@ export const article13 = {
     ],
     [
       'What is Michigan\u2019s minimum wage in 2027?',
-      'Michigan jumps to $15.00 an hour on January 1, 2027 under PA 9 of 2025, one of the year\u2019s biggest increases. The tipped minimum moves to $6.30 (42% of the full rate). Missouri, by contrast, stays flat at $15.00 after its legislature repealed inflation indexing.'
+      'Michigan jumped to $15.00 an hour on January 1, 2027 under PA 9 of 2025, one of the year\u2019s biggest increases. The tipped minimum moves to $6.30 (42% of the full rate). Missouri, by contrast, stays flat at $15.00 after its legislature repealed inflation indexing.'
     ],
     [
       'Do cities have their own minimum wage in 2027?',
@@ -54,7 +54,7 @@ export const article13 = {
         <p>In 2027, Washington leads the states at $17.73 an hour, while the federal minimum stays $7.25. Find your state’s rate in the full table below.</p>
       </div>
 
-      <p class=\"lead\">On January 1, 2027, the minimum wage goes up in more than a dozen states, while 20 states stay parked at the $7.25 federal floor, unchanged since 2009. Washington leads the states at $17.73 an hour, Washington, D.C. tops everything at $18.40, and Michigan makes one of the year\u2019s biggest jumps, to $15.00.</p>
+      <p class=\"lead\">On January 1, 2027, the minimum wage went up in 16 states, while 20 states stay parked at the $7.25 federal floor, unchanged since 2009. Washington leads the states at $17.73 an hour, Washington, D.C. tops everything at $18.40, and Michigan made one of the year\u2019s biggest jumps, to $15.00.</p>
 
       <p>I track these rates because they feed the calculators workers use here at Hourly Wage Converter every day. This guide puts every verified 2027 rate in one place: all 50 states plus D.C., tipped wages, the big-city rates that beat their states, and what the new numbers mean for a real paycheck.</p>
 
@@ -87,7 +87,7 @@ export const article13 = {
   <figcaption>There is no single national rate for 2027 — every state sets its own minimum wage.</figcaption>
 </figure>
 <h2 id=\"full-table\">The Complete 2027 Table: All 50 States + D.C.</h2>
-      <p>Every rate below was checked against state labor department announcements and official 2027 schedules in October 2026. \"No tip credit\" means tipped workers must be paid the full minimum wage. Rates marked <strong>(unchanged)</strong> carry over because the state has no inflation indexing.</p>
+      <p>Every rate below was verified against state labor department announcements and official 2027 schedules on January 1, 2027. \"No tip credit\" means tipped workers must be paid the full minimum wage. Rates marked <strong>(unchanged)</strong> carry over because the state has no inflation indexing.</p>
 
       <div class=\"table-wrap\" style=\"margin:20px 0\">
         <table class=\"pay-table\">
@@ -227,7 +227,7 @@ export const article13 = {
       <!-- Section: Limitations -->
       <h2 id=\"limitations\">Limitations</h2>
       <ol>
-        <li><strong>Rates are a snapshot:</strong> every figure here was re-verified in December 2026. Oregon had not announced its July 2027 rate yet, and Washington, D.C. adjusts again mid-2027, so confirm your rate before relying on it.</li>
+        <li><strong>Rates are a snapshot:</strong> every state figure here was verified on January 1, 2027. Oregon had not announced its July 2027 rate yet, and Washington, D.C. adjusts again mid-2027, so confirm your rate before relying on it.</li>
         <li><strong>Local rates can override the table:</strong> dozens of cities and counties set higher minimums than their states, and only the highest confirmed ones are listed here. Your local ordinance is the one that legally applies where you work.</li>
         <li><strong>Tipped work follows different numbers:</strong> tip credits and cash wages vary by state, and eight states require the full minimum before tips, so the headline rate isn\u2019t the whole story for tipped workers.</li>
         <li><strong>Not every job is covered the same way:</strong> small-employer thresholds, youth and training wages, certain industries, and federal-contractor rates can follow different schedules than the statewide figure.</li>
@@ -278,7 +278,7 @@ export const article13 = {
       <!-- Calculation Methodology Box (E-E-A-T Transparency) -->
       <div class=\"methodology-box\">
         <h3>Calculation Methodology &amp; Sources</h3>
-        <p>State rates were re-checked in December 2026 against state labor department announcements, official 2027 wage schedules, and the Federal Register (federal contractor rates). Annual-pay figures use 40 hours \u00d7 52 weeks ($17.73 \u00d7 2,080 = $36,878; $15.00 \u00d7 2,080 = $31,200; $7.25 \u00d7 2,080 = $15,080), gross pay before taxes and deductions. Oregon\u2019s July 2027 rate was still unannounced at verification time, and several city 2027 rates were too. Vermont\u2019s $14.91 rate and $7.46 tipped wage come from the Vermont Department of Labor announcement of November 9, 2026. This article is general education, not legal or tax advice. To model the paycheck a 2027 rate produces, use our <a href=\"/paycheck-calculator/\">Paycheck Calculator</a> or browse the <a href=\"/calculators/\">Calculator Directory</a>.</p>
+        <p>State rates were verified on January 1, 2027 against state labor department announcements, official 2027 wage schedules, and the Federal Register (federal contractor rates). Annual-pay figures use 40 hours \u00d7 52 weeks ($17.73 \u00d7 2,080 = $36,878; $15.00 \u00d7 2,080 = $31,200; $7.25 \u00d7 2,080 = $15,080), gross pay before taxes and deductions. Oregon\u2019s July 2027 rate was still unannounced at verification time, and several city 2027 rates were too. Vermont\u2019s $14.91 rate and $7.46 tipped wage come from the Vermont Department of Labor announcement of November 9, 2026. This article is general education, not legal or tax advice. To model the paycheck a 2027 rate produces, use our <a href=\"/paycheck-calculator/\">Paycheck Calculator</a> or browse the <a href=\"/calculators/\">Calculator Directory</a>.</p>
       </div>
       <h2>3 Things to Remember</h2>
       <ol>
