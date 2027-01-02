@@ -4,7 +4,8 @@ export const article37 = {
   category: 'Hourly Wage Guides',
   minutes: 11,
   datePublished: '2026-11-01',
-  dateModified: '2026-12-24',
+  dateModified: '2027-01-02',
+  taxYear: 2027,
   title: 'How Much Is $25 an Hour a Year?',
   h1: '$25 an Hour Is How Much a Year? $52,000 Full-Time, Before Taxes',
   desc: '$25 an hour is $52,000 a year full-time ($1,000 a week, $4,333 a month) before taxes. Schedules, overtime, the $50,000 line, and federal take-home inside.',
@@ -34,11 +35,11 @@ export const article37 = {
     ],
     [
       'How much is $25 an hour a month?',
-      'Divide $52,000 by 12 and you get $4,333.33 gross in an average month, or $3,663.50 after federal tax and FICA alone. Your actual calendar won’t cooperate with that average, though. Some months hold four weekly checks worth $4,000, and twice a year a biweekly schedule drops three checks worth $6,000 into one month. Plan rent and bills around the average so a light month doesn’t catch you short.'
+      'Divide $52,000 by 12 and you get $4,333.33 gross in an average month, or $3,669.17 after federal tax and FICA alone. Your actual calendar won’t cooperate with that average, though. Some months hold four weekly checks worth $4,000, and twice a year a biweekly schedule drops three checks worth $6,000 into one month. Plan rent and bills around the average so a light month doesn’t catch you short.'
     ],
     [
       'How much is $25 an hour after taxes?',
-      'A single filer using the 2026 standard deduction keeps an estimated $43,962 after federal income tax of $4,060 and FICA of $3,978 come out of the $52,000. That’s before state tax, health premiums, or any 401(k) money, so expect a real paycheck to land lower. The estimate also assumes no other income and no credits.'
+      'A single filer using the 2027 standard deduction keeps an estimated $44,030 after federal income tax of $3,992 and FICA of $3,978 come out of the $52,000. That’s before state tax, health premiums, or any 401(k) money, so expect a real paycheck to land lower. The estimate also assumes no other income and no credits.'
     ],
     [
       'Is $25 an hour a good wage?',
@@ -101,7 +102,7 @@ export const article37 = {
             </tbody>
           </table>
         </div>
-        <p>Watch the paid-hours definition in any offer letter. If your day includes a half-hour unpaid lunch, you might be paid for 37.5 hours while spending 40 at work, and that pays $48,750 a year, a full $3,250 short of the headline figure. The jump from 30 to 40 hours is also worth pricing after tax: the extra $13,000 of gross becomes $10,445.50 of take-home, or $870.46 a month, because those added dollars face your 12% marginal rate plus FICA rather than your 7.8% average federal rate. And since part-time roles often skip benefits that full-time roles include, weigh the whole package. Our <a href="/articles/how-many-hours-is-full-time/">full-time hours guide</a> explains where the 40-hour line comes from.</p>
+        <p>Watch the paid-hours definition in any offer letter. If your day includes a half-hour unpaid lunch, you might be paid for 37.5 hours while spending 40 at work, and that pays $48,750 a year, a full $3,250 short of the headline figure. The jump from 30 to 40 hours is also worth pricing after tax: the extra $13,000 of gross becomes $10,445.50 of take-home, or $870.46 a month, because those added dollars face your 12% marginal rate plus FICA rather than your 7.7% average federal rate. And since part-time roles often skip benefits that full-time roles include, weigh the whole package. Our <a href="/articles/how-many-hours-is-full-time/">full-time hours guide</a> explains where the 40-hour line comes from.</p>
         <p><strong>Worked scenario, four 10-hour days versus five 8-hour days:</strong> both schedules pay the same base, 40 hours × $25 = $1,000 a week and $52,000 a year. The difference shows up when you pick up an extra day. On a 4×10 schedule, a fifth day is a 10-hour day, and all 10 hours sit past 40 for the week, so at time-and-a-half they pay 10 × $37.50 = $375 for that week. On a 5×8 schedule, an extra Saturday is 8 hours past 40, paying 8 × $37.50 = $300. The hourly overtime rate is identical; the 4×10 worker simply sells two more overtime hours in that extra day, which is $75 more for the week. If that extra day happened every week, the 4×10 version would add $375 × 52 = $19,500 a year, against $300 × 52 = $15,600 for the 5×8 version, though few people can sustain either pace all year.</p>
       </section>
 
@@ -149,21 +150,21 @@ export const article37 = {
           <img src="/assets/images/how-much-is-25-an-hour-a-year-paycheck.jpg" alt="Electrician in a navy work shirt reviewing a pay stub at his kitchen table next to a laptop and a calculator" width="1280" height="720" loading="lazy">
           <figcaption>Your pay stub tells the real story: what federal tax and FICA left behind from the $25 rate.</figcaption>
         </figure>
-        <p>You don't get to spend the gross. For a single filer in 2026 who takes the standard deduction, here's the federal-only picture. State tax, retirement contributions, and health premiums aren't in it, so your actual check will be smaller:</p>
+        <p>You don't get to spend the gross. For a single filer in 2027 who takes the standard deduction, here's the federal-only picture. State tax, retirement contributions, and health premiums aren't in it, so your actual check will be smaller:</p>
         <div class="table-wrap">
           <table class="pay-table worked-table">
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
             <tbody>
               <tr><td>Step 1 — Gross pay</td><td>$25 × 2,080 hours</td><td>$52,000.00</td></tr>
-              <tr><td>Step 2 — Standard deduction</td><td>Single filer, 2026</td><td>− $16,100.00</td></tr>
-              <tr><td>Step 3 — Taxable income</td><td>$52,000 − $16,100</td><td>$35,900.00</td></tr>
-              <tr><td>Step 4 — Federal income tax</td><td>10% × $12,400 + 12% × $23,500</td><td>$4,060.00</td></tr>
+              <tr><td>Step 2 — Standard deduction</td><td>Single filer, 2027</td><td>− $16,600.00</td></tr>
+              <tr><td>Step 3 — Taxable income</td><td>$52,000 − $16,600</td><td>$35,400.00</td></tr>
+              <tr><td>Step 4 — Federal income tax</td><td>10% × $12,800 + 12% × $22,600</td><td>$3,992.00</td></tr>
               <tr><td>Step 5 — FICA</td><td>$52,000 × 7.65% (SS $3,224.00 + Medicare $754.00)</td><td>$3,978.00</td></tr>
-              <tr><td><strong>Take-home (federal only)</strong></td><td><strong>$52,000 − $4,060.00 − $3,978.00</strong></td><td><strong>$43,962.00</strong></td></tr>
+              <tr><td><strong>Take-home (federal only)</strong></td><td><strong>$52,000 − $3,992.00 − $3,978.00</strong></td><td><strong>$44,030.00</strong></td></tr>
             </tbody>
           </table>
         </div>
-        <p>Spread across the year, that's $3,663.50 a month or $1,690.85 on each biweekly check, before any state tax. Another way to feel it: about $21.14 of take-home for every hour you work. Keep two tax rates separate in your head. Your <em>marginal</em> bracket is 12%, which is what your last dollars face, while your <em>effective</em> federal rate is just 7.8% ($4,060 ÷ $52,000), since the first $12,400 of taxable income is taxed at 10%. After federal taxes alone you keep 84.5% of gross. The 7.65% FICA line is explained in our <a href="/articles/what-is-fica-tax/">FICA guide</a>, and the annual-liability approach here matches our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck tax guide</a>. If another calculator shows a slightly different figure, it's probably annualizing one check's withholding instead of settling the whole year's bill. Our <a href="/articles/how-to-read-your-pay-stub/">pay stub guide</a> maps each of these lines onto a real stub.</p>
+        <p>Spread across the year, that's $3,669.17 a month or $1,693.46 on each biweekly check, before any state tax. Another way to feel it: about $21.17 of take-home for every hour you work. Keep two tax rates separate in your head. Your <em>marginal</em> bracket is 12%, which is what your last dollars face, while your <em>effective</em> federal rate is just 7.7% ($3,992 ÷ $52,000), since the first $12,800 of taxable income is taxed at 10%. After federal taxes alone you keep 84.7% of gross. The 7.65% FICA line is explained in our <a href="/articles/what-is-fica-tax/">FICA guide</a>, and the annual-liability approach here matches our <a href="/articles/how-to-calculate-taxes-on-paycheck/">paycheck tax guide</a>. If another calculator shows a slightly different figure, it's probably annualizing one check's withholding instead of settling the whole year's bill. Our <a href="/articles/how-to-read-your-pay-stub/">pay stub guide</a> maps each of these lines onto a real stub.</p>
         <p><em>One honest caveat:</em> the estimate treats the full $52,000 as wages for both income tax and FICA, with nothing taken out pre-tax. A 401(k) contribution would shrink the income-tax lines while leaving FICA untouched, and cafeteria-plan health premiums would shrink both. The retirement section below prices the 401(k) case to the dollar.</p>
       </section>
 
@@ -205,7 +206,7 @@ export const article37 = {
               <tr><td>Step 1 — $50,000 as an hourly rate</td><td>$50,000 ÷ 2,080 hours</td><td>$24.04 per hour</td></tr>
               <tr><td>Step 2 — Margin per hour</td><td>$25.00 − $24.04</td><td>$0.96 per hour</td></tr>
               <tr><td>Step 3 — Margin per year</td><td>$0.96 × 2,080 hours (rounded)</td><td>$2,000.00 per year</td></tr>
-              <tr><td>Step 4 — The raise that got you here</td><td>$25 vs $24 take-home ($43,962.00 vs $42,290.72)</td><td>+$1,671.28 take-home</td></tr>
+              <tr><td>Step 4 — The raise that got you here</td><td>$25 vs $24 take-home ($44,030.00 vs $42,358.72)</td><td>+$1,671.28 take-home</td></tr>
             </tbody>
           </table>
         </div>
@@ -220,10 +221,10 @@ export const article37 = {
             <thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead>
             <tbody>
               <tr><td>Step 1 — Annual contribution</td><td>5% × $52,000</td><td>$2,600.00 into retirement</td></tr>
-              <tr><td>Step 2 — New taxable income</td><td>$52,000 − $2,600 − $16,100</td><td>$33,300.00</td></tr>
-              <tr><td>Step 3 — New federal income tax</td><td>10% × $12,400 + 12% × $20,900</td><td>$3,748.00 (was $4,060.00)</td></tr>
+              <tr><td>Step 2 — New taxable income</td><td>$52,000 − $2,600 − $16,600</td><td>$32,800.00</td></tr>
+              <tr><td>Step 3 — New federal income tax</td><td>10% × $12,800 + 12% × $20,000</td><td>$3,680.00 (was $3,992.00)</td></tr>
               <tr><td>Step 4 — FICA (unchanged)</td><td>$52,000 × 7.65%</td><td>$3,978.00</td></tr>
-              <tr><td><strong>New take-home</strong></td><td><strong>$52,000 − $2,600 − $3,748.00 − $3,978.00</strong></td><td><strong>$41,674.00</strong></td></tr>
+              <tr><td><strong>New take-home</strong></td><td><strong>$52,000 − $2,600 − $3,680.00 − $3,978.00</strong></td><td><strong>$41,742.00</strong></td></tr>
             </tbody>
           </table>
         </div>
@@ -232,15 +233,15 @@ export const article37 = {
 
       <section class="article-section" id="milestone">
         <h2>How Long $10,000 Takes to Earn</h2>
-        <p>Annual totals can feel abstract, but hours don't. Here's how long common milestones take to earn at $25 an hour, first in gross terms and then in take-home terms using the $21.14 net rate from the tax section:</p>
+        <p>Annual totals can feel abstract, but hours don't. Here's how long common milestones take to earn at $25 an hour, first in gross terms and then in take-home terms using the $21.17 net rate from the tax section:</p>
         <div class="table-wrap">
           <table class="pay-table">
             <thead><tr><th>Milestone</th><th>Gross hours</th><th>Gross time (40-hr weeks)</th><th>Take-home hours</th><th>Take-home time</th></tr></thead>
             <tbody>
-              <tr><td>$1,000</td><td>40.0</td><td>1.0 week</td><td>47.3</td><td>1.2 weeks</td></tr>
-              <tr><td>$10,000</td><td>400.0</td><td>10.0 weeks</td><td>473.1</td><td>11.8 weeks</td></tr>
-              <tr><td>$50,000</td><td>2,000.0</td><td>50.0 weeks</td><td>2,365.7</td><td>59.1 weeks</td></tr>
-              <tr><td>$100,000</td><td>4,000.0</td><td>100.0 weeks</td><td>4,731.4</td><td>118.3 weeks</td></tr>
+              <tr><td>$1,000</td><td>40.0</td><td>1.0 week</td><td>47.2</td><td>1.2 weeks</td></tr>
+              <tr><td>$10,000</td><td>400.0</td><td>10.0 weeks</td><td>472.4</td><td>11.8 weeks</td></tr>
+              <tr><td>$50,000</td><td>2,000.0</td><td>50.0 weeks</td><td>2,362.0</td><td>59.1 weeks</td></tr>
+              <tr><td>$100,000</td><td>4,000.0</td><td>100.0 weeks</td><td>4,724.1</td><td>118.1 weeks</td></tr>
             </tbody>
           </table>
         </div>
@@ -250,8 +251,8 @@ export const article37 = {
       <section class="article-section" id="good-salary">
         <h2>Is $25 an Hour a Good Wage?</h2>
         <p>Measured against the country as a whole, yes. Bureau of Labor Statistics data puts the median hourly wage at $24.51, so $25 an hour pays $0.49 more than the worker in the middle. That gap is worth $19.60 a week and $1,019.20 over a full-time year ($0.49 × 2,080 hours), putting you at $52,000 against a median full-time year of $50,980.80. It's also about 3.4 times the $7.25 federal minimum wage, and it clears $50,000, the point where plenty of job postings stop sounding entry-level.</p>
-        <p>Whether it feels good where you live comes down to rent and benefits, same as any rate. In a low-cost area, $3,663.50 of monthly federal-only take-home can cover a modest life and still leave room to save. In a high-rent city, that same check can feel tight once state tax and health premiums come out. Judge any offer on the full package, paid weeks, premiums, retirement match, and schedule control, not on the hourly figure by itself.</p>
-        <p><strong>Worked scenario, saving 15% of take-home:</strong> say you save 15% of the $43,962 federal-only take-home. That's 0.15 × $43,962 = $6,594.30 a year, or $549.53 in an average month and $253.63 from each biweekly check. You'd live on the remaining $37,367.70 a year, about $3,113.98 a month, before state tax and premiums. Framed against gross pay, that savings habit is $6,594.30 ÷ $52,000, or about 12.7% of everything you earn. Whether 15% is realistic depends on your rent, but the math shows what the target actually asks of each paycheck, which is the only version of the goal you can act on.</p>
+        <p>Whether it feels good where you live comes down to rent and benefits, same as any rate. In a low-cost area, $3,669.17 of monthly federal-only take-home can cover a modest life and still leave room to save. In a high-rent city, that same check can feel tight once state tax and health premiums come out. Judge any offer on the full package, paid weeks, premiums, retirement match, and schedule control, not on the hourly figure by itself.</p>
+        <p><strong>Worked scenario, saving 15% of take-home:</strong> say you save 15% of the $44,030 federal-only take-home. That's 0.15 × $44,030 = $6,604.50 a year, or $550.38 in an average month and $254.02 from each biweekly check. You'd live on the remaining $37,425.50 a year, about $3,118.79 a month, before state tax and premiums. Framed against gross pay, that savings habit is $6,604.50 ÷ $52,000, or about 12.7% of everything you earn. Whether 15% is realistic depends on your rent, but the math shows what the target actually asks of each paycheck, which is the only version of the goal you can act on.</p>
       </section>
 
       <section class="article-section" id="how-to-use">
@@ -269,7 +270,7 @@ export const article37 = {
       <section class="article-section" id="limitations">
         <h2>Limitations</h2>
         <ol>
-          <li><strong>Federal only:</strong> the take-home estimate uses 2026 federal rules for a single filer taking the standard deduction. State and local income taxes aren't included, so your real take-home will be lower.</li>
+          <li><strong>Federal only:</strong> the take-home estimate uses 2027 federal rules for a single filer taking the standard deduction. State and local income taxes aren't included, so your real take-home will be lower.</li>
           <li><strong>Benefits excluded:</strong> 401(k) contributions, health premiums, and other deductions still come out of your check. They're only counted where a section prices them directly, as the retirement section does.</li>
           <li><strong>Overtime isn't guaranteed:</strong> the $61,750 figure assumes non-exempt status, real overtime hours on the schedule, and an employer that pays time-and-a-half past 40.</li>
           <li><strong>Schedule matters:</strong> every figure assumes the hours stated in its section. Fewer hours or unpaid weeks change the results.</li>
@@ -293,14 +294,14 @@ export const article37 = {
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Each unpaid week costs $1,000,</strong> so ask how many weeks are paid before you accept an hourly offer.</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$25 an hour beats a $50,000 salary by $2,000 gross,</strong> and the $1 raise from $24 is worth $1,671.28 of take-home.</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>A 5% 401(k) costs $2,288 of take-home</strong> to save $2,600, because $312 of federal tax disappears along the way.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$10,000 of spending money takes about 473 hours,</strong> roughly 11.8 weeks, not the 10 weeks gross pay suggests.</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Federal-only take-home is $43,962</strong> for a single filer, a 12% marginal bracket but only a 7.8% effective federal rate.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>$10,000 of spending money takes about 472 hours,</strong> roughly 11.8 weeks, not the 10 weeks gross pay suggests.</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Federal-only take-home is $44,030</strong> for a single filer, a 12% marginal bracket but only a 7.7% effective federal rate.</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:middle;margin-right:6px;color:var(--primary)"><polyline points="20 6 9 17 4 12"/></svg><strong>Compare offers in order:</strong> annual gross first, then take-home, then benefits and paid weeks.</li>
           </ul>
         </div>
         <div class="methodology-box">
           <h3>Sources &amp; Method</h3>
-          <p>Gross pay uses the standard 2,080-hour full-time year (40 hours × 52 weeks). Monthly figures are the annual total divided by 12, and biweekly figures assume 26 paychecks. The tax estimate follows 2026 federal rules for a single filer taking the standard deduction of $16,100, with brackets of 10% to $12,400, 12% to $50,400, and 22% to $105,700 of taxable income, per IRS Revenue Procedure 2025-32. FICA is 7.65% (Social Security 6.2% up to the $184,500 wage base, Medicare 1.45%), and the full $52,000 sits below that wage base. The median comparison uses Bureau of Labor Statistics data showing a $24.51 median hourly wage. State tax, retirement contributions, health premiums, bonuses, and tips are left out except where a section says otherwise. This is general information, not tax advice.</p>
+          <p>Gross pay uses the standard 2,080-hour full-time year (40 hours × 52 weeks). Monthly figures are the annual total divided by 12, and biweekly figures assume 26 paychecks. The tax estimate follows 2027 federal rules for a single filer taking the standard deduction of $16,600, with brackets of 10% to $12,800, 12% to $52,025, and 22% to $109,125 of taxable income, per IRS Revenue Procedure 2026-35. FICA is 7.65% (Social Security 6.2% up to the $192,300 wage base, Medicare 1.45%), and the full $52,000 sits below that wage base. The median comparison uses Bureau of Labor Statistics data showing a $24.51 median hourly wage. State tax, retirement contributions, health premiums, bonuses, and tips are left out except where a section says otherwise. This is general information, not tax advice.</p>
         </div>
       </section>
       <div class="article-hero-cta" style="margin-top:40px">
